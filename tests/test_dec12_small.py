@@ -2,6 +2,7 @@
 from fractions import Fraction
 from itertools import product
 from math import gcd, prod
+from pathlib import Path
 import json
 import random
 
@@ -15,8 +16,9 @@ from cwschemes._engine.rectangular_square import Recipe
 from cwschemes._engine.sources import lita_rect_current as fam
 
 P = 2 ** 31 - 1
-CHANGED = json.loads((_resources.DATA.parent.parent.parent / 'checks/dec12_small.json').read_text()) \
-    if (_resources.DATA.parent.parent.parent / 'checks/dec12_small.json').exists() else None
+# Receipts live in the repository checkout, next to tests/ (not in the installed package).
+REPO = Path(__file__).resolve().parents[1]
+CHANGED = json.loads((REPO / 'checks' / 'dec12_small.json').read_text())
 
 
 def _primes(count, start=(1 << 20) - 1):
@@ -198,7 +200,7 @@ def test_small_uneven_strassen_recipe_with_family_leaves():
 
 def test_changed_entries_load_and_have_family_leaves():
     assert CHANGED is not None
-    merge = _resources.DATA.parent.parent.parent / 'checks/dec12_final/merge_summary.json'
+    merge = REPO / 'checks' / 'dec12_final' / 'merge_summary.json'
     winner = {t['n']: t['winner'] for t in json.loads(merge.read_text())['table']}
     for rec in CHANGED['entries']:
         n = int(rec['n'])

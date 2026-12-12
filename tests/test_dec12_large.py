@@ -2,6 +2,7 @@
 from fractions import Fraction
 import itertools
 import json
+from pathlib import Path
 import random
 
 import numpy as np
@@ -131,12 +132,11 @@ def test_catalogue_ranks_and_thresholds():
     assert e[240619650] == e[240945152] and e[536870912] == e[528108169]
     for n in (240619650, 240945152):
         assert e[n] ** 10 < n ** 27
-    build = json.loads((cwschemes._resources.DATA.parents[2] / 'checks/dec12_large/build.json').read_text()) \
-        if (cwschemes._resources.DATA.parents[2] / 'checks/dec12_large/build.json').exists() else None
-    if build is not None:
-        thr = build['sub_2_7_threshold_for_242121642_rank']
-        n, r = int(thr['smallest_n']), int(thr['rank'])
-        assert r == e[240619650] and (n - 1) ** 27 <= r ** 10 < n ** 27
+    # the receipt lives in the repository checkout, next to tests/ (not in the installed package)
+    build = json.loads((Path(__file__).resolve().parents[1] / 'checks' / 'dec12_large' / 'build.json').read_text())
+    thr = build['sub_2_7_threshold_for_242121642_rank']
+    n, r = int(thr['smallest_n']), int(thr['rank'])
+    assert r == e[240619650] and (n - 1) ** 27 <= r ** 10 < n ** 27
 
 
 def test_new_supports_load_and_audit():
