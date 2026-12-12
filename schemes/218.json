@@ -1,14 +1,13 @@
 {
   "format": "cwschemes-catalogue-entry-v1",
   "n": "218",
-  "rank": "3172036",
+  "rank": "3144108",
   "field": "Q",
-  "root_object": "062526726cc9ae807505f697b1bdde611049e62b3889c10c500f5075626a80e0",
-  "effective_exponent": 2.7801834780074484,
+  "root_object": "ea260d63bd56614207adcb427ee2f966ec5cb2c098cbf8d806f9f60a3e7ab2f4",
+  "effective_exponent": 2.778541090413163,
   "provenance": {
-    "construction": "Extended asymmetric rectangular Strassen composition with recursive feedback",
-    "primitive_revision": "LITA 472a79fbc8248423a97bebb3aacbc89e769b9b3e",
-    "comparison_revision": "b647d9537f4de857164ced14bbefb16c9f65c784"
+    "construction": "Rectangular LITA family leaves in the L=1024 rational rectangular closure (incremental re-closure, root: uneven2)",
+    "primitive_revision": "LITA even 472a79fbc8248423a97bebb3aacbc89e769b9b3e + unbounded LITA odd + rectangular LITA family (restrictions of odd LITA, sources/lita_rect_current.py) + CRT-certified exact Q corpus"
   },
-  "verification": "Complete independent integer composition DAG and snapshot audit, hash-checked rational primitives, inherited exhaustive asymmetric wiring checks, and pinned LITA construction theorem. See checks/extended_rectangular.json and docs/rectangular.md."
+  "verification": "Complete recipe DAG down to certified primitives; family leaves regenerated and counted; end-to-end mod-(2^31-1) matmul evaluation with product count equal to the rank. See checks/dec12_small.json."
 }

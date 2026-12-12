@@ -1,12 +1,12 @@
 {
   "format": "cwschemes-catalogue-entry-v1",
   "n": "685",
-  "rank": "70079906",
+  "rank": "69959573",
   "field": "Q",
-  "root_object": "ff62fa1b1e29cfc91d1ebe8d11d00ffcc2da9a62b7d260e89ebb1cfa3a17bb66",
-  "effective_exponent": 2.7667311763500324,
+  "root_object": "0164764169a97ed089c1d1ddd8becda4b91f47eb3e17d1f789565fd5dd55d29a",
+  "effective_exponent": 2.7664679739576696,
   "provenance": {
-    "construction": "CW finite exact restriction and compressed fixed-sector quotient with L=1024 uneven/serendipitous remainder closure"
+    "construction": "Second-order packet closure: 9 one-step borderings of the size-676 scheme (second-order A_4 packet (power 6) at q=13, one multiplication per group orbit)"
   },
-  "verification": "Exact compressed quotient witnesses plus hash-checked remainder DAG; see checks/nov16_below1024.json."
+  "verification": "Support audit (group, free rows, outer tensor of every block triple, kernels, Moebius coefficients, Burnside = partition-class count), exact twisted tensor at q=2, standard-coordinate random products and exact sampled tensor entries at the entry q; Z4 units: support/relation audit, exact packet entries, orbit lemma. See docs/dec12_mid.md."
 }

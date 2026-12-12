@@ -108,9 +108,10 @@ def test_coord8_refined_z4_q3_unit_and_gauged_square():
 
 def test_new_milestone_thresholds():
     e = {int(r['n']): int(r['rank']) for r in cwschemes.catalogue()}
-    n27, r27 = 240619650, e[240619650]
+    n27, r27 = 240256665, e[240256665]
     assert (n27 - 1) ** 27 <= r27 ** 10 < n27 ** 27
-    n265 = 58481954604699954390651197457640736657662025144749186797412271422
+    assert e[240619650] == r27 and r27 ** 10 < 240619650 ** 27
+    n265 = 96819914811227532080841019732136683281618700090492637004359062
     r265 = e[n265]
     assert (n265 - 1) ** 53 <= r265 ** 20 < n265 ** 53
 
@@ -136,7 +137,7 @@ def test_current_odd_lita_indexed_matches_generator():
 
 
 def test_general_uneven_and_below1024_entries():
-    for n, exp_rank in ((81, 200124), (125, 675304), (330, 10010139), (488, 28101649), (686, 70079906), (844, 122067978)):
+    for n, exp_rank in ((81, 195252), (125, 664094), (330, 10010139), (488, 26771008), (686, 70074681), (844, 122067978)):
         s = cwschemes.load(n)
         assert s.rank == exp_rank
         assert isinstance(s.coefficient('U', 0, 0, 0), Fraction)

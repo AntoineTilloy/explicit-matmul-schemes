@@ -1,12 +1,12 @@
 {
   "format": "cwschemes-catalogue-entry-v1",
   "n": "5324",
-  "rank": "15457832516",
+  "rank": "14369200350",
   "field": "Q",
-  "root_object": "933184fdf83b40f8ee78249db7738b24815a8db935617a22c8945a3dd2738e26",
-  "effective_exponent": 2.734433084916576,
+  "root_object": "e5f00963229bb29cd70bfe646a35489f457c81e5bd2ac4cb2bb02f3c89cb08d2",
+  "effective_exponent": 2.725921552143891,
   "provenance": {
-    "construction": "Padding of the size-5,488 Z4-quotient CW packet, power 9 at q=14, with coordinate-8 label refinement, Z4-invariant pair-(0,2) rational elimination, odd real input characters, and 210 exact square-only cancellations after a permuted signed Strassen embedding"
+    "construction": "Second-order packet closure: Padding of the size-5,488 scheme (second-order S_3 x S_3 packet (power 9) at q=14, one multiplication per group orbit)"
   },
-  "verification": "Exact finite-q coordinate-8 refined rational relations, lazy coefficient access, outer MM2 identity and all 210 physical zero-factor polynomials replayed by cwschemes verify."
+  "verification": "Support audit (group, free rows, outer tensor of every block triple, kernels, Moebius coefficients, Burnside = partition-class count), exact twisted tensor at q=2, standard-coordinate random products and exact sampled tensor entries at the entry q; Z4 units: support/relation audit, exact packet entries, orbit lemma. See docs/dec12_mid.md."
 }

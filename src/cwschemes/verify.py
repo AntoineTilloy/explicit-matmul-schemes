@@ -174,6 +174,44 @@ def verify_strassen(engine):
     return [check(p,samples=12,seed=p.q) for _,p in sorted(distinct.items(),key=lambda x:x[0][:2])]
 
 
+def verify_sq_quotient(engine):
+    """S_q quotient units: support, invariance, freeness, downsets, exact Burnside counts, orbit-index
+    round trips and sampled exact unit entries at the unit's q; complete exact tensor of the same
+    support and group at q = 1 through the unit's own coefficient reader."""
+    from ._engine.sq_quotient import units,check,end_to_end,StrassenQuotientUnit
+    distinct={}
+    for u in units(engine):distinct.setdefault((u.q,u.m,tuple(u.support_rows),tuple(map(tuple,u.generators))),u)
+    out=[]
+    for (q,m,rows,gens),u in sorted(distinct.items(),key=lambda x:x[0][:2]):
+        rec=check(u,samples=12,seed=q)
+        rec['end_to_end_q1']=end_to_end(StrassenQuotientUnit(1,list(rows),m,[list(g) for g in gens]))
+        assert rec['end_to_end_q1']['passed'],'S_q quotient unit fails the complete q=1 check'
+        out.append(rec)
+    return out
+
+
+def verify_second_order(engine,small_q=2):
+    """Second-order packets: support audit and rank at q, exact sampled entries of the full standard tensor at q;
+    once per support, every coefficient of the twisted tensor at small_q and standard-coordinate random products."""
+    from ._engine.second_order_packet import squares,packet
+    from ._engine import second_order_checks as so
+    distinct={}
+    for x in squares(engine):distinct.setdefault((x.support_path,x.q),x)
+    out=[];small={}
+    for (path,q),x in sorted(distinct.items()):
+        p=x.packet;cf=p.sup.d['closed_form']
+        rec=dict(support=path,audit=so.audit(p,(cf['numerator_t_descending'],cf['denominator'])))
+        rec['exact_packet_entries']=so.packet_entries(p,samples=6,seed=q)
+        assert rec['exact_packet_entries']['passed'],'second-order packet entries fail'
+        if path not in small:
+            ps=packet(path,small_q)
+            small[path]=dict(full_twisted_identity=so.full_twisted_identity(ps),standard_random=so.standard_random(ps,seed=small_q))
+            assert small[path]['full_twisted_identity']['exact'] and small[path]['standard_random']['passed'],'second-order small-q identity fails'
+            rec['small_q_checks']=small[path]
+        out.append(rec)
+    return out
+
+
 def exact_proof(path,threads=1):
     path=Path(path);digest=hashlib.sha256(path.read_bytes()).hexdigest()
     if digest in _EXACT:return
@@ -226,7 +264,14 @@ def verify(n,*,exact=False,threads=1):
         z4=verify_z4(s._engine,exact,threads)
     from ._engine.strassen_packet import packets as strassen_packets
     strassen=verify_strassen(s._engine) if strassen_packets(s._engine) else None
+    from ._engine.sq_quotient import units as sq_quotient_units
+    sq_quotient=verify_sq_quotient(s._engine) if sq_quotient_units(s._engine) else None
+    from ._engine.second_order_packet import squares as so_squares
+    second_order=verify_second_order(s._engine) if so_squares(s._engine) else None
     rectangular=s._engine.audit() if read(path).get('format')=='exact-rectangular-recipe-v1' else None
+    if rectangular is None and read(path).get('replacement_ordinary_recipes'):  # CW square with recipe remainders
+        from ._engine.rectangular_square import Recipe
+        rectangular=[Recipe(r,allow_rectangular=True).audit() for r in read(path)['replacement_ordinary_recipes']]
     from ._engine.gauged_z4_square import gauged_squares
     gsqs=gauged_squares(s._engine)
     if read(path).get('format')=='cw-z4-gauged-square-v1':
@@ -243,5 +288,5 @@ def verify(n,*,exact=False,threads=1):
             queries.append(str(s.coefficient(factor,term,i,j)))
     return dict(n=str(s.n),rank=str(s.rank),mode='exact reduction replay' if exact else 'integrity, support, count and coefficient checks',
                 dependencies=len(visited),new_support_audits=supports,reduction_proofs=proofs,coefficient_queries=queries,
-                sub_2_7=s.rank**10<s.n**27,**({'explicit_checks':explicit} if explicit else {}),**({'z4_quotient_checks':z4} if z4 else {}),**({'strassen_packet_checks':strassen} if strassen else {}),**({'rectangular_composition_checks':rectangular} if rectangular else {}),**({'gauged_square_zero_factor_checks':gauged} if gauged else {}),seconds=time.monotonic()-start,
+                sub_2_7=s.rank**10<s.n**27,**({'explicit_checks':explicit} if explicit else {}),**({'z4_quotient_checks':z4} if z4 else {}),**({'strassen_packet_checks':strassen} if strassen else {}),**({'strassen_quotient_checks':sq_quotient} if sq_quotient else {}),**({'rectangular_composition_checks':rectangular} if rectangular else {}),**({'second_order_packet_checks':second_order} if second_order else {}),**({'gauged_square_zero_factor_checks':gauged} if gauged else {}),seconds=time.monotonic()-start,
                 proof_basis='Documented base identities and published primitive schemes; see docs/verification.md')

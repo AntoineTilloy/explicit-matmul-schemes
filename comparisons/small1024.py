@@ -38,6 +38,19 @@ def main():
     merged[1024]=dict(field='Q',n=1024,rank=int(nov16_1024['new_rank']),
                       baseline_rank=merged[1024]['baseline_rank'],
                       construction='coordinate-8 refined odd Z4 compression and gauged square cancellation')
+    # December 2026: merged winners through size 1,024 (checks/dec12_final), ranks read from the catalogue;
+    # the reference is the earliest stated one, or the pinned comparison of comparisons/counts.csv for new sizes.
+    catalogue={int(e['n']):e for e in json.loads((ROOT/'catalogue.json').read_text())}
+    with (ROOT/'comparisons/counts.csv').open() as f:
+        comparison={int(r['n']):int(r['comparison_rank']) for r in csv.DictReader(f)}
+    labels={'small':'December 2026 rectangular LITA family closure','mid':'December 2026 second-order packet closure'}
+    for t in json.loads((ROOT/'checks/dec12_final/merge_summary.json').read_text())['table']:
+        n=int(t['n'])
+        if n>1024 or t['winner'] not in labels:continue
+        previous=merged.get(n)
+        merged[n]=dict(field='Q',n=n,rank=int(catalogue[n]['rank']),
+                       baseline_rank=previous['baseline_rank'] if previous else comparison[n],
+                       construction=labels[t['winner']])
     rational=list(merged.values())
     binary=[]
     for n in (61,243,969):
@@ -75,7 +88,7 @@ def main():
                     ha='left',va='center',fontsize=8.5,color=color)
         ax.set_yticks(x,[str(p['n'])+(' (LITA refresh)' if p['n']==432 else '') for p in rows])
         ax.set_ylabel('Square matrix size n',labelpad=9)
-        ax.set_ylim(len(rows)-.4,-.6);ax.set_xlim(0,5.5 if field=='Q' else 3.0);ax.grid(axis='x',color='#edf0f3');ax.set_axisbelow(True)
+        ax.set_ylim(len(rows)-.4,-.6);ax.set_xlim(0,max(5.5,1.65*max(p['saving_percent'] for p in rows)) if field=='Q' else 3.0);ax.grid(axis='x',color='#edf0f3');ax.set_axisbelow(True)
         ax.set_xlabel('Products saved against the stated reference (%)')
         fig.suptitle(title,x=.10,y=.98,ha='left',fontsize=18,weight='bold')
         subtitle=('16 largest relative savings + size 1,024 • Exact rational coefficients' if field=='Q'

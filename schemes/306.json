@@ -1,13 +1,13 @@
 {
   "format": "cwschemes-catalogue-entry-v1",
   "n": "306",
-  "rank": "8107558",
+  "rank": "8064116",
   "field": "Q",
-  "root_object": "d88560ea607e2dbbbd715cf44fed59aa977be481e5e73be6abb30867a522acb6",
-  "effective_exponent": 2.7794305470502025,
+  "root_object": "7a81977a57874fe56af26403ec4f8ead106bbfe0cbde18dbc9486cf494b0cc00",
+  "effective_exponent": 2.7784918666948424,
   "provenance": {
-    "construction": "L=1024 rational rectangular, generalized uneven, and serendipitous block closure (root: rect_sq)",
-    "primitive_revision": "LITA even 472a79fbc8248423a97bebb3aacbc89e769b9b3e + unbounded LITA odd + CRT-certified exact Q corpus"
+    "construction": "Rectangular LITA family leaves in the L=1024 rational rectangular closure (incremental re-closure, root: uneven2)",
+    "primitive_revision": "LITA even 472a79fbc8248423a97bebb3aacbc89e769b9b3e + unbounded LITA odd + rectangular LITA family (restrictions of odd LITA, sources/lita_rect_current.py) + CRT-certified exact Q corpus"
   },
-  "verification": "100% C++ multi-prime CRT leaf proof, complete 641M-node DAG audit, and end-to-end mod-(2^31-1) matmul evaluation. See checks/nov16_below1024.json."
+  "verification": "Complete recipe DAG down to certified primitives; family leaves regenerated and counted; end-to-end mod-(2^31-1) matmul evaluation with product count equal to the rank. See checks/dec12_small.json."
 }

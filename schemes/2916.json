@@ -1,12 +1,12 @@
 {
   "format": "cwschemes-catalogue-entry-v1",
   "n": "2916",
-  "rank": "3235458492",
+  "rank": "3122132608",
   "field": "Q",
-  "root_object": "24bba083e66ed0f3d3ff4caf0624d2721fbaf74f86ad646b6fa8c3e4dc487d73",
-  "effective_exponent": 2.7447385384143828,
+  "root_object": "5f437a87218f946741c7a7fe59da609d177467e6eb315a751dc247cee0f50e18",
+  "effective_exponent": 2.7402694368135605,
   "provenance": {
-    "construction": "CW finite exact restriction and coordinate-refined rational composition (power 9, 24 rows, coordinates [6, 7, 8] at q=9)"
+    "construction": "Second-order A_4 packet (power 6) at q=27, one multiplication per group orbit"
   },
-  "verification": "Exact witnesses included; see docs/verification.md for check levels."
+  "verification": "Support audit (group, free rows, outer tensor of every block triple, kernels, Moebius coefficients, Burnside = partition-class count), exact twisted tensor at q=2, standard-coordinate random products and exact sampled tensor entries at the entry q; Z4 units: support/relation audit, exact packet entries, orbit lemma. See docs/dec12_mid.md."
 }

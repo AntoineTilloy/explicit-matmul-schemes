@@ -1,12 +1,12 @@
 {
   "format": "cwschemes-catalogue-entry-v1",
   "n": "2025",
-  "rank": "1303338368",
+  "rank": "1220496130",
   "field": "Q",
-  "root_object": "cacdc70c8f17645dc865f358f9ffa9984d2a5aa1e3d78017436f98330b91c406",
-  "effective_exponent": 2.7567711665514727,
+  "root_object": "ee43241ba49fffce49790355c0e321b583b2df0ed49c35b39b3e799e57172148",
+  "effective_exponent": 2.7481453022412587,
   "provenance": {
-    "construction": "Exact finite CW composition update (October 2026): packed rebuild"
+    "construction": "Second-order packet closure: Padding of the size-2,048 scheme (Strassen <2;7> tensored with the size-1,024 scheme (second-order A_4 packet (power 6) at q=16, one multiplication per group orbit))"
   },
-  "verification": "Exact finite witnesses and rational coefficient access included; independent support/composition checks recorded in checks/oct10.json. See docs/verification.md for check scope."
+  "verification": "Support audit (group, free rows, outer tensor of every block triple, kernels, Moebius coefficients, Burnside = partition-class count), exact twisted tensor at q=2, standard-coordinate random products and exact sampled tensor entries at the entry q; Z4 units: support/relation audit, exact packet entries, orbit lemma. See docs/dec12_mid.md."
 }

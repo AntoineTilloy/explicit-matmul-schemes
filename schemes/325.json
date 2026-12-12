@@ -1,13 +1,12 @@
 {
   "format": "cwschemes-catalogue-entry-v1",
   "n": "325",
-  "rank": "9502861",
+  "rank": "8873501",
   "field": "Q",
-  "root_object": "4c992a50d605c251f3c45b943bada3d886c7bd151c198f12804371c21ea3966a",
-  "effective_exponent": 2.7779372582375848,
+  "root_object": "d5f694a71fb7d704b48b47371061a0d9a3ab942041d33b4250e33409cfaec9ad",
+  "effective_exponent": 2.7660898234838402,
   "provenance": {
-    "construction": "L=1024 rational rectangular, generalized uneven, and serendipitous block closure (root: uneven_strassen_sq)",
-    "primitive_revision": "LITA even 472a79fbc8248423a97bebb3aacbc89e769b9b3e + unbounded LITA odd + CRT-certified exact Q corpus"
+    "construction": "Second-order packet closure: one-step bordering of the size-324 scheme (second-order A_4 packet (power 6) at q=9, one multiplication per group orbit)"
   },
-  "verification": "100% C++ multi-prime CRT leaf proof, complete 641M-node DAG audit, and end-to-end mod-(2^31-1) matmul evaluation. See checks/nov16_below1024.json."
+  "verification": "Support audit (group, free rows, outer tensor of every block triple, kernels, Moebius coefficients, Burnside = partition-class count), exact twisted tensor at q=2, standard-coordinate random products and exact sampled tensor entries at the entry q; Z4 units: support/relation audit, exact packet entries, orbit lemma. See docs/dec12_mid.md."
 }

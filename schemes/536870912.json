@@ -1,12 +1,13 @@
 {
   "format": "cwschemes-catalogue-entry-v1",
   "n": "536870912",
-  "rank": "355833665201619305486442",
+  "rank": "318929108606472998092800",
   "field": "Q",
-  "root_object": "943a351a37a31746b709e2feefd4a85be6ef83eb335a53f4d70eb3d7dd355ce7",
-  "effective_exponent": 2.6977775583431565,
+  "root_object": "b6bf477fe36ce09bde3f962f3ecdec45aacf5ea0d8723119c2490bca68997e22",
+  "effective_exponent": 2.69233041243256,
   "provenance": {
-    "construction": "Exact finite CW composition: explicit size-32 outer (rank 14,196) with 9 power-18 packets (q=16, 1,569 rows) and 75 improved size-16,777,216 leaves"
+    "construction": "Strassen-tensor S_q packets: explicit size-32 outer (rank 14,196) in 3 full and 1 boundary-pruned zero-trimmed power-24 S_8 packets (3,550-product RS support)",
+    "packet_support": "Tripartite Ruzsa-Szemeredi sets per weight class (RS(28)=272, RS(56)=806, RS(70)=1328) with zero-trimmed-v1"
   },
-  "verification": "Exact finite witnesses and rational coefficient access included; independent support/composition checks recorded in checks/oct10.json. See docs/verification.md for check scope."
+  "verification": "Exact finite S_q packet supports and rational coefficient access included; cwschemes verify replays the support audit, exact local identity, packet counts and sampled exact packet entries. Independent checks recorded in checks/dec12_large.json. See docs/dec12_large.md for check scope."
 }

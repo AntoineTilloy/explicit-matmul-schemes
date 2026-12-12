@@ -156,7 +156,7 @@ def bits(mask, N=K9):
 
 
 class Support:
-    """28 rows (A, B, C zero masks), the group Z4 on the 9 coordinates, row orbits in stored order
+    """28 (or 32) rows (A, B, C zero masks), the group Z4 on the 9 coordinates, row orbits in stored order
     (so outer product r <-> row orbit r)."""
 
     def __init__(self, d, sha256):
@@ -172,7 +172,7 @@ class Support:
         for r in self.rows:
             assert all(bin(x).count('1') == self.m for x in r) and (r[0] | r[1] | r[2]) == full
             assert not (r[0] & r[1]) and not (r[0] & r[2]) and not (r[1] & r[2])
-        assert len(rs) == len(self.rows) == 28
+        assert len(rs) == len(self.rows) in (28, 32)  # 7 or 8 free Z4-orbits (seven- or eight-product unit)
         self.orbs = []
         seen = set()
         for r in self.rows:
@@ -182,13 +182,13 @@ class Support:
             seen.update(o)
             self.orbs.append(o)
             assert len(o) == len(self.G)
-        assert len(self.orbs) == 7 and seen == rs
+        assert len(self.orbs) == len(self.rows) // 4 and seen == rs
         self.reps = [o[0] for o in self.orbs]
         self.rowinfo = {}
         for r, o in enumerate(self.orbs):
             for g in self.G:
                 self.rowinfo.setdefault(tuple(app(g, z) for z in self.reps[r]), (r, g))
-        assert len(self.rowinfo) == 28
+        assert len(self.rowinfo) == len(self.rows)
         self.rowlist = sorted(self.rowinfo)
         order = lambda g: next(k for k in range(1, 9) if _power(g, k) == tuple(range(N)))
         self.gen4 = [g for g in self.G if order(g) == 4]
@@ -704,7 +704,7 @@ class JointPacket(CompactOrbitPacket):
 
 # ------------------------------------------------------------------------------------------ the unit
 class Z4QuotientUnit:
-    """Scheme for 7 independent <q^3> products, using matching even or odd input characters.
+    """Scheme for 7 (or 8, from a 32-row support) independent <q^3> products, using matching even or odd input characters.
 
     ``matrix_variable(h, mode, i1, i2)`` and ``factor_entry(mode, term, variable)`` follow the packet interface
     of ``general_square.MixedSquare``."""
@@ -732,7 +732,7 @@ class Z4QuotientUnit:
 
     def matrix_variable(self, h, mode, row, col):
         s = self.q ** self.m
-        if not 0 <= h < 7 or mode not in (0, 1, 2) or not (0 <= row < s and 0 <= col < s):
+        if not 0 <= h < len(self.rows) or mode not in (0, 1, 2) or not (0 <= row < s and 0 <= col < s):
             raise IndexError((h, mode, row, col))
         return (h, row, col)
 

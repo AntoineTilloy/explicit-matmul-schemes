@@ -1,12 +1,12 @@
 {
   "format": "cwschemes-catalogue-entry-v1",
   "n": "1372",
-  "rank": "458311287",
+  "rank": "444086400",
   "field": "Q",
-  "root_object": "f973f5ebcc3efa834263b6c32a783f21d7aab02bce226d229c7422fa7872e7d2",
-  "effective_exponent": 2.760657625964226,
+  "root_object": "257f950da3cfb4067b7a94dabd73daf6d06d7cf1a036690f4670538ee2a1f6ee",
+  "effective_exponent": 2.756293094844005,
   "provenance": {
-    "construction": "CW finite exact restriction and rational composition"
+    "construction": "Second-order packet closure: Padding of the size-1,444 scheme (second-order A_4 packet (power 6) at q=19, one multiplication per group orbit)"
   },
-  "verification": "Exact witnesses included; see docs/verification.md for check levels."
+  "verification": "Support audit (group, free rows, outer tensor of every block triple, kernels, Moebius coefficients, Burnside = partition-class count), exact twisted tensor at q=2, standard-coordinate random products and exact sampled tensor entries at the entry q; Z4 units: support/relation audit, exact packet entries, orbit lemma. See docs/dec12_mid.md."
 }

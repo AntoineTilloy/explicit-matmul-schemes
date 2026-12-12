@@ -28,6 +28,10 @@ class Node:
             assert self.d==(self.d[0],)*3
             self.lita=CurrentOddLITA(self.d[0],spec['source_sha256'])
             assert self.rank==self.lita.rank
+        elif self.op=='lita_rect_family':
+            from .rect_lita_family import RectLITAFamily
+            self.lita=RectLITAFamily(spec['D'],spec['t'],spec['source_sha256'],spec['odd_source_sha256'],self.rank)
+            assert self.d==self.lita.dims
         elif self.op=='classical':assert self.rank==np.prod(self.d)
         elif self.op=='product':
             a,b=self.children;assert self.d==tuple(x*y for x,y in zip(a.d,b.d)) and self.rank==a.rank*b.rank
@@ -106,7 +110,7 @@ class Node:
 
     def term(self,t):
         assert 0<=t<self.rank
-        if self.op in ('lita_current','lita_odd_current'):return self.lita.term(t)
+        if self.op in ('lita_current','lita_odd_current','lita_rect_family'):return self.lita.term(t)
         if self.op=='qcsr':
             out=[]
             for axis,edge in zip('uvw',EDGES):
@@ -184,7 +188,9 @@ class Recipe:
     def certificate(self):return self.spec
 
     def audit(self):
-        return dict(nodes=len(self.cache),primitive_objects=sum(x.op=='qcsr' for x in self.cache.values()),
+        family=[x for x in self.cache.values() if x.op=='lita_rect_family']
+        extra=dict(rectangular_lita_family_objects=len(family),rectangular_lita_family_ranks_counted=all(x.lita.count()==x.rank for x in family)) if family else {}
+        return dict(**extra,nodes=len(self.cache),primitive_objects=sum(x.op=='qcsr' for x in self.cache.values()),
                     indexed_current_lita_objects=sum(x.op=='lita_current' for x in self.cache.values()),
                     indexed_current_odd_lita_objects=sum(x.op=='lita_odd_current' for x in self.cache.values()),
                     general_uneven_nodes=sum(x.op=='general_uneven' for x in self.cache.values()),

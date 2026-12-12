@@ -1,0 +1,13 @@
+{
+  "format": "cwschemes-catalogue-entry-v1",
+  "n": "65",
+  "rank": "106284",
+  "field": "Q",
+  "root_object": "a55bd1956c80bbf69824edab5277de84baa88db7db0070d1493bc84e5fc469c1",
+  "effective_exponent": 2.7725913498885646,
+  "provenance": {
+    "construction": "Rectangular LITA family leaves in the L=1024 rational rectangular closure (incremental re-closure, root: uneven_strassen_sq)",
+    "primitive_revision": "LITA even 472a79fbc8248423a97bebb3aacbc89e769b9b3e + unbounded LITA odd + rectangular LITA family (restrictions of odd LITA, sources/lita_rect_current.py) + CRT-certified exact Q corpus"
+  },
+  "verification": "Complete recipe DAG down to certified primitives; family leaves regenerated and counted; end-to-end mod-(2^31-1) matmul evaluation with product count equal to the rank. See checks/dec12_small.json."
+}

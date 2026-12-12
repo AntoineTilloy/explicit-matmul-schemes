@@ -1,13 +1,13 @@
 {
   "format": "cwschemes-catalogue-entry-v1",
   "n": "61824963926467154607577478621859448520988554355302234359653728256",
-  "rank": "4291488768477930188119997595867713358415626323641259113571383993655225059698523903278879399177106477773277785507677161528544284181796738426159799199459802292779854449224900",
+  "rank": "2020842845454905931868446629098900842656910604640025746763838283579438069156543718633561866328921035429058419892047976809336897999040105930527487533476966602047826983179785",
   "field": "Q",
-  "root_object": "bb748b3a87e2ddf68687e1b86722a48b7bcead8d5d0011490ea9081ff44cd27c",
-  "effective_exponent": 2.6490125770898625,
+  "root_object": "9f40d427f5e8bb267dad00b1f0f7e1728539e87d915954339edd49fefd4a1d5c",
+  "effective_exponent": 2.643964428244,
   "provenance": {
-    "construction": "Explicit finite positively graded CW tensor power with all balanced row tuples, optimal degree-203 grading on the (14,6) puzzle, rational interpolation, and a single zero-trimmed power-36 S_9 outer scheme",
+    "construction": "Explicit finite positively graded CW tensor power with all balanced row tuples, optimal degree-203 grading on the (14,6) puzzle, rational interpolation at 3155 nodes certified by exact balanced-shape multipliers (total grade <= 3154, was 3td+1 = 6700), and a single zero-trimmed power-36 S_9 outer scheme",
     "selection": "best_natural"
   },
-  "verification": "Exact grading/capacity/rank/crop replay and small end-to-end rational tensor controls in checks/graded. Large coefficients are explicit finite slot sums, generally computationally prohibitive; the large square tensor was not expanded."
+  "verification": "Exact grading/capacity/rank/crop replay, exact replay of the degree certificate from the puzzle rows and potentials, and small end-to-end rational tensor controls in checks/graded and tests/test_dec12_graded.py. Large coefficients are explicit finite slot sums, generally computationally prohibitive; the large square tensor was not expanded."
 }

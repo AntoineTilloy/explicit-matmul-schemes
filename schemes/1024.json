@@ -1,12 +1,12 @@
 {
   "format": "cwschemes-catalogue-entry-v1",
   "n": "1024",
-  "rank": "198674072",
+  "rank": "174356590",
   "field": "Q",
-  "root_object": "979cf3b005640311502cc0ba82a64190a1c442cc42d7e9bc3c3955acff6fef98",
-  "effective_exponent": 2.7565828364762646,
+  "root_object": "bd09946819f0096be6eca3d5324202de8d4a011a014d72e9136ebfdf695afcf7",
+  "effective_exponent": 2.737746565249741,
   "provenance": {
-    "construction": "Z4-quotient CW packet, power 9 at q=8, with coordinate-8 label refinement, Z4-invariant pair-(0,2) rational elimination, odd real input characters, and 72 exact square-only cancellations after a permuted signed Strassen embedding"
+    "construction": "Second-order A_4 packet (power 6) at q=16, one multiplication per group orbit"
   },
-  "verification": "Exact finite-q coordinate-8 refined rational relations, lazy coefficient access, outer MM2 identity and all 72 physical zero-factor polynomials replayed by cwschemes verify."
+  "verification": "Support audit (group, free rows, outer tensor of every block triple, kernels, Moebius coefficients, Burnside = partition-class count), exact twisted tensor at q=2, standard-coordinate random products and exact sampled tensor entries at the entry q; Z4 units: support/relation audit, exact packet entries, orbit lemma. See docs/dec12_mid.md."
 }

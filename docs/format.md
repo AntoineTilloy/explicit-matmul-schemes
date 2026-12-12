@@ -39,3 +39,11 @@ verification scope.
 For a catalogue entry `s`, `s.coefficient("U", t, i, j)`, and similarly V or W, returns a `fractions.Fraction`. Indices are zero-based; `0 <= t < s.rank` and `0 <= i,j < s.n`. W describes the output directly, without transposing C. A requested batch is bounded by `max_queries`; full-array export is intentionally not automatic.
 
 The inner data formats are documented by the reference coefficient implementations and the construction note. They are versioned by their `format` tags. Unknown versions must fail rather than silently change the decomposition.
+
+December 2026 formats (details in the `docs/dec12_*.md` notes):
+
+- **`lita_rect_family`** is an `exact-rectangular-recipe-v1` node with fields `D`, `t` (one of −1, 0, 1 per leg), `tensor`, `rank` and the SHA-256 digests of the odd LITA source; it restricts odd LITA of size `2D+1` to `⟨2D+t_I, 2D+t_J, 2D+t_K⟩` ([dec12_small.md](dec12_small.md)).
+- **`cw-second-order-square-v1`** stores `n` (at most `full_n`, so padded sizes are the same object restricted), `full_n`, `q`, `rank` and the path of a `cw-second-order-support-v1` object (generators, base row, sheet splitting, sign functionals, declared group order, correction kernels and count polynomial, all recomputed at load). Composite sizes are `cw-mixed-square-v1` objects whose leaves use the existing `pad`, `peel`, `product` and `cw` recipe nodes ([dec12_mid.md](dec12_mid.md)).
+- **32-row Z4 unit.** `z4q/support-<sha16>.json` may hold 32 rows (eight Z4-orbits) as well as 28; its relation object has a single zero-pattern removal step and no Gram step. An outer scheme of rank 8b feeds b units ([dec12_mid.md](dec12_mid.md)).
+- **`zero-trimmed-quotient-v1`** is a packet compression inside `cw-mixed-square-v1`: `{"local_tensor": "strassen-completion-v1", "compression": "zero-trimmed-quotient-v1", "q", "m", "group", "rows", "rank"}`, with `rows` the whole G-invariant support and unit product h the h-th orbit ([dec12_large.md](dec12_large.md)).
+- **`balanced-shape-multipliers-v1`** is an optional `degree_certificate` in the packet section of a `graded-cw-square-v1` object: rational multipliers `lam`, `mu`, `nu`, `orientation_bounds` and `total_grade_bound`; without it the packet uses `3td + 1` nodes as before ([dec12_graded.md](dec12_graded.md)).

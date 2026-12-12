@@ -100,7 +100,10 @@ gauged Strassen embedding (`assignment = [1, 0, 5, 2, 3, 4, 6]`), certified by
 separate finite-q rational witnesses for `q in {3, 8, 9, ..., 20}`. At `q = 8`
 (`n = 1,024`) the odd unit rank is **198,674,144** and the gauged square rank
 is **198,674,072** (saving **5,120** further products); at `q = 17` (`n = 9,826`)
-the gauged square rank is **74,352,302,450** (saving **182,376**). At `q = 3`
+the gauged square rank is **74,352,302,450** (saving **182,376**). (These were the
+November 2026 catalogue entries; since December 2026, sizes 1,024 and 9,826 use
+second-order packets, see [dec12_mid.md](dec12_mid.md). The two gauged objects
+remain bundled and are tested by hash.) At `q = 3`
 (`n = 54`, rank 203,307 with 12 gauged deletions), all `54^6` tensor entries
 were verified modulo `1,048,573` alongside 3-prime CRT matrix checks; see
 [checks/nov16_above1024.json](../checks/nov16_above1024.json).

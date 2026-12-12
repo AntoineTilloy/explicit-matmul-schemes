@@ -1,0 +1,12 @@
+{
+  "format": "cwschemes-catalogue-entry-v1",
+  "n": "484",
+  "rank": "23936640",
+  "field": "Q",
+  "root_object": "398152663e4527eb07eb1e7b2762548d30023d7736b17b1bf3f06c608c438a26",
+  "effective_exponent": 2.748412736762435,
+  "provenance": {
+    "construction": "Second-order A_4 packet (power 6) at q=11, one multiplication per group orbit"
+  },
+  "verification": "Support audit (group, free rows, outer tensor of every block triple, kernels, Moebius coefficients, Burnside = partition-class count), exact twisted tensor at q=2, standard-coordinate random products and exact sampled tensor entries at the entry q; Z4 units: support/relation audit, exact packet entries, orbit lemma. See docs/dec12_mid.md."
+}

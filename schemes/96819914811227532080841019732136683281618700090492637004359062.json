@@ -1,0 +1,13 @@
+{
+  "format": "cwschemes-catalogue-entry-v1",
+  "n": "96819914811227532080841019732136683281618700090492637004359062",
+  "rank": "183149798370039942341716575348341820129977896552776663868159724348076504807156326468306926953702029591648903639751229122707197942741297962897691163082719247459755912",
+  "field": "Q",
+  "root_object": "d47a397defc42cbc42d21fb010d4734ae17224141e628d2e834217895d09e79d",
+  "effective_exponent": 2.65,
+  "provenance": {
+    "construction": "Explicit finite positively graded CW tensor power with all balanced row tuples, degree-1056 grading on the (23,7) puzzle, rational interpolation at 17308 nodes certified by exact balanced-shape multipliers (total grade <= 17307, was 3td+1 = 28513), over current LITA(138) served by 3 zero-trimmed power-36 S_8 packets",
+    "selection": "best_padded"
+  },
+  "verification": "Exact grading/capacity/rank/crop replay, exact replay of the degree certificate from the puzzle rows and potentials, and small end-to-end rational tensor controls in checks/graded and tests/test_dec12_graded.py. Large coefficients are explicit finite slot sums, generally computationally prohibitive; the large square tensor was not expanded."
+}

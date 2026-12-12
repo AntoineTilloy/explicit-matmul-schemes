@@ -1,12 +1,12 @@
 {
   "format": "cwschemes-catalogue-entry-v1",
   "n": "65536",
-  "rank": "14329410937002",
+  "rank": "13298526769110",
   "field": "Q",
-  "root_object": "514558bbdf438f253e3d07d8d97ff9c457b2ea98f0e5cba578880d026e1b939e",
-  "effective_exponent": 2.7315027835676986,
+  "root_object": "0c20798ba02d40882f96aac074789a70a9491a7f222241308a2a8e3959f03ebc",
+  "effective_exponent": 2.7247707290111065,
   "provenance": {
-    "construction": "Z4-quotient CW composition: current LITA size-24 outer (rank 6,488) with 927 coordinate-8 refined odd-character Z4 units (q=14)"
+    "construction": "Second-order S_3 x S_3 packet (power 9) at q=32, one multiplication per group orbit"
   },
-  "verification": "Exact finite witnesses and rational coefficient access included; independent support/composition checks recorded in checks/oct10.json. See docs/verification.md for check scope."
+  "verification": "Support audit (group, free rows, outer tensor of every block triple, kernels, Moebius coefficients, Burnside = partition-class count), exact twisted tensor at q=2, standard-coordinate random products and exact sampled tensor entries at the entry q; Z4 units: support/relation audit, exact packet entries, orbit lemma. See docs/dec12_mid.md."
 }

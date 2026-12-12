@@ -1,13 +1,13 @@
 {
   "format": "cwschemes-catalogue-entry-v1",
   "n": "13468840704",
-  "rank": "1999777625038419124331158713",
+  "rank": "1999532761836534411962432202",
   "field": "Q",
-  "root_object": "a6a22436b4cd1f5dee435911dad8ab67b83d49092bc447b51ade7b5c23bc7579",
-  "effective_exponent": 2.695240565884229,
+  "root_object": "986ec36b3e022ad278abbe3f4be5ebece25e5e2fd9502c5bad9bf43b0ecc665d",
+  "effective_exponent": 2.6952353157308497,
   "provenance": {
-    "construction": "Padding of the size-13,947,137,604 Strassen-tensor S_q packets: current LITA size-36 outer scheme (rank 19,666) with 1 full (10,172-product) and 1 boundary-pruned (9,494-product) zero-trimmed power-27 S_9 packets",
-    "packet_support": "Tripartite Ruzsa-Szemeredi sets per weight class with exact zero-factor trimming (zero-trimmed-v1)"
+    "construction": "Padding of the size-13,947,137,604 Strassen-tensor S_q packets: current LITA size-36 outer (rank 19,666) in 2 boundary-pruned zero-trimmed power-27 S_9 packets of 9,833 products (from the 12,314-product RS support)",
+    "packet_support": "Tripartite Ruzsa-Szemeredi sets per weight class (RS(36)=372, RS(84)=1716, RS(126)=4032) with zero-trimmed-v1"
   },
-  "verification": "Exact finite S_q packet supports and rational coefficient access included; cwschemes verify replays the support audit, exact local identity, packet counts and sampled exact packet entries. Independent checks recorded in checks/sq/. See docs/verification.md for check scope."
+  "verification": "Exact finite S_q packet supports and rational coefficient access included; cwschemes verify replays the support audit, exact local identity, packet counts and sampled exact packet entries. Independent checks recorded in checks/dec12_large.json. See docs/dec12_large.md for check scope."
 }

@@ -75,6 +75,46 @@ class DeferredProofOuter:
     def binding(self):return dict(kind='deferred_proof_outer',proof=self.proof,side=self.n,rank=self.rank)
 
 
+class ReferencedMixedOuter:
+    """A cw-mixed-square outer whose packets are taken by reference.
+
+    Each packet is named as (proof, index): packet number `index` of the
+    hash-checked cw-mixed-square-v1 proof object `proof`. Nothing is copied.
+    The square is rebuilt by general_square.MixedSquare, which replays the
+    outer recipe rank, every packet's support audit and trimmed rank, the
+    covered calls and the leaf charge; the S_q local identity is checked
+    exactly here. Counts must equal the stored ones.
+    """
+    def __init__(self,spec):
+        from .general_square import MixedSquare
+        from .strassen_packet import LOCAL_TENSOR,verify_local
+        self.spec=spec;self.n=_positive_int(spec['n'],'mixed outer side');self.rank=_positive_int(spec['rank'],'mixed outer rank')
+        sources={};packets=[];self.references=[]
+        for ref in spec['packets']:
+            digest=_proof_digest(ref['proof']);index=_nonnegative_int(ref['index'],'packet index')
+            if digest not in sources:
+                data=json.loads(_resources.raw_object(digest))
+                if data.get('format')!='cw-mixed-square-v1' or data.get('coefficient_field')!='Q':
+                    raise ValueError('Packet source must be a rational cw-mixed-square-v1 proof')
+                sources[digest]=data['packets']
+            packet=sources[digest][index]
+            if packet.get('local_tensor')!=LOCAL_TENSOR:raise ValueError('Only S_q packets may be referenced')
+            packets.append(packet);self.references.append(dict(proof=ref['proof'],index=index,q=packet['q'],m=packet['m'],rows=len(packet['rows']),rank=packet['rank']))
+        self.local_checks={q:verify_local(q) for q in sorted({p['q'] for p in packets})}
+        self.square=MixedSquare(spec['outer_recipe'],spec['leaf_recipe'],packets,None,
+            _nonnegative_int(spec['leftover_products'],'leftover products'))
+        if(self.square.n,self.square.rank)!=(self.n,self.rank):raise ValueError('Mixed outer counts do not replay')
+        if self.square.used!=spec['packet_products_used']:raise ValueError('Mixed outer packet usage mismatch')
+    def coefficient(self,mode,term,row,col):return Fraction(self.square.factor_entry(mode,term,row,col))
+    def audit(self):
+        return dict(kind='referenced_mixed_outer',n=self.n,rank=self.rank,outer_recipe_rank=self.square.outer.rank,
+            leaf_side=self.square.inner,packets=self.references,packet_products_used=self.square.used,
+            leftover_products=self.square.leaves,local_identity_coefficients_checked=self.local_checks,
+            replay='PASS outer rank, packet support audits, trimmed packet ranks, coverage')
+    def binding(self):return dict(kind='referenced_mixed_outer',side=self.n,rank=self.rank,
+        packets=[dict(proof=r['proof'],index=r['index']) for r in self.references])
+
+
 class GradedPackageEngine:
     finite_slot_sum=True
     def __init__(self,data):
@@ -82,7 +122,8 @@ class GradedPackageEngine:
         if data.get('coefficient_field')!='Q':raise ValueError('Rational coefficient field required')
         self.data=data;p=data['packet']
         self.packet=GradedPacket(p['rows'],p['potentials'],_positive_int(p['q'],'q'),
-            p.get('frequencies'),family=p['family'],t=p.get('t'))
+            p.get('frequencies'),family=p['family'],t=p.get('t'),
+            degree_certificate=p.get('degree_certificate'))
         expected=p['expected']
         if(self.packet.n,self.packet.rank,self.packet.capacity)!=(
                 _positive_int(expected['inner_side'],'packet side'),
@@ -93,8 +134,12 @@ class GradedPackageEngine:
         if 'interpolation_factor' in expected and self.packet.evaluations!=expected['interpolation_factor']:
             raise ValueError('Interpolation factor mismatch')
         outer=data['outer'];factors=[];self.base_proofs=[];memo={}
+        self.mixed_outers=[]
         for entry in outer.get('bases',[]):
             copies=_positive_int(entry['copies'],'base copies')
+            if 'mixed_square' in entry:
+                mixed=ReferencedMixedOuter(entry['mixed_square']);self.mixed_outers.append(mixed)
+                factors.extend([mixed]*copies);continue
             key=(entry['proof'],_positive_int(entry['n'],'base side'),_positive_int(entry['rank'],'base rank'))
             if key not in memo:
                 memo[key]=DeferredProofOuter(*key);self.base_proofs.append(memo[key])
@@ -138,6 +183,7 @@ class GradedPackageEngine:
         return dict(format='graded-cw-square-audit-v1',n=self.n,rank=self.rank,
             natural_n=self.square.natural_n,packet=self.packet.binding(),
             outer=self.outer.binding(),base_references=references,
+            **({'mixed_outers':[m.audit() for m in self.mixed_outers]} if self.mixed_outers else {}),
             batches=self.square.batches,strict_sub265=self.rank**20<self.n**53,
             coefficient_field='Q',block_recursive=True,
             limits='Exact construction replay and referenced base metadata; no expansion of the large square tensor; coefficient evaluation may require an enormous finite slot sum')

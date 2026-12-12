@@ -5,7 +5,9 @@ They improve the strengthened rational composition reference counts 431,011
 and 1,063,741 by 1.47% and 1.79%. Size 432 now uses **19,665,128** products,
 through the routine product of the current published LITA size-18 and size-24
 schemes, with ranks 3,031 and 6,488. This refresh is distinct from the new
-uneven rectangular compositions.
+uneven rectangular compositions. Since December 2026, sizes 106 and 146 use
+417,893 and 1,023,190 products (rectangular LITA family leaves,
+[dec12_small.md](dec12_small.md)).
 
 The subsequent [extended rectangular search](extended_rectangular.md) lowers
 size 146 to **1,040,656** products and updates several other entries below.

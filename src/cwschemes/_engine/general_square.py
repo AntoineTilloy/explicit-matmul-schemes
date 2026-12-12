@@ -124,7 +124,11 @@ class MixedSquare:
             else:
                 if 'local_tensor' in spec:
                     assert spec['local_tensor'] == LOCAL_TENSOR, 'unknown local tensor'
-                    p = StrassenPacket(spec['q'], spec['rows'], spec['m'], spec.get('compression'))
+                    if spec.get('compression') == 'zero-trimmed-quotient-v1':
+                        from .sq_quotient import unit_from_spec as sq_unit_from_spec
+                        p = sq_unit_from_spec(spec)
+                    else:
+                        p = StrassenPacket(spec['q'], spec['rows'], spec['m'], spec.get('compression'))
                 elif spec.get('compression') == 'z4-quotient-v1':
                     from .z4_quotient import unit_from_spec
                     p = unit_from_spec(spec)
@@ -215,6 +219,9 @@ def load_certificate(value):
     if data['format'] == 'exact-rectangular-recipe-v1':
         from .rectangular_square import load_certificate as load_rectangular
         return load_rectangular(data)
+    if data['format'] == 'cw-second-order-square-v1':
+        from .second_order_packet import load_certificate as load_second_order
+        return load_second_order(data)
     if data['format'] == 'cw-z4-gauged-square-v1':
         from .gauged_z4_square import load_certificate as load_gauged
         return load_gauged(data)

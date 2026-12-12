@@ -9,7 +9,7 @@ Scientific checks must run on Atlas after review.
 from collections import Counter
 from fractions import Fraction
 from math import comb, factorial, prod
-import hashlib,json
+import hashlib,json,re
 
 
 def zero_masks(rows):
@@ -33,6 +33,69 @@ def replay_grading(rows,potentials):
             elif grade<=0:raise ValueError('unwanted nonpositive grade')
             degree=max(degree,grade)
     return dict(degree=degree,structural_edges=edges,mode_injective=True)
+
+
+DEGREE_CERTIFICATE='balanced-shape-multipliers-v1'
+
+
+def _exact_fraction(value,label):
+    if isinstance(value,bool) or not isinstance(value,(int,str)):raise ValueError(label+' must be an integer or a decimal fraction string')
+    if isinstance(value,str) and not re.fullmatch(r'-?[0-9]+(/[0-9]+)?',value):raise ValueError(label+' must be a fraction string p/q')
+    return Fraction(value)
+
+
+def certify_total_grade(rows,potentials,t,certificate):
+    """Exact replay of a sharper total-grade bound for all-balanced packets.
+
+    For orientation o the mode-h zero mask of a row is its letter ((h+o)%3)+1
+    and a component triple (i,j,k) carries grade pot[o][i]+pot[o+1][j]+pot[o+2][k].
+    Put delta_h(r) = (count of that letter in row r) - w/3. Every selected
+    tuple is balanced, so the deltas of its t components per orientation sum
+    to zero in each mode. Hence for ANY rational multipliers lam, mu, nu the
+    total grade of a surviving block triple equals the sum over its 3t
+    components of g - lam.delta(i) - mu.delta(j) - nu.delta(k), and is at most
+    floor(t*(b_0+b_1+b_2)), with b_o the maximum of that bracket over all
+    orientation-o surviving component triples (diagonal included). This
+    function recomputes every b_o from the rows and potentials by enumerating
+    the surviving triples; the stored values must agree exactly.
+    """
+    if not isinstance(certificate,dict) or certificate.get('kind')!=DEGREE_CERTIFICATE:raise ValueError('unknown degree certificate')
+    replay=replay_grading(rows,potentials)
+    if type(t)is not int or t<1:raise ValueError('positive t')
+    s=len(rows);w=len(rows[0]);masks=zero_masks(rows)
+    names=('lam','mu','nu');mult=certificate.get('multipliers')
+    if not isinstance(mult,dict) or set(mult)!=set(names) or any(not isinstance(mult[k],list) or len(mult[k])!=3 for k in names):
+        raise ValueError('degree certificate needs three rational 3-vectors lam, mu, nu')
+    lam,mu,nu=([_exact_fraction(x,'multiplier') for x in mult[k]] for k in names)
+    stored=certificate.get('orientation_bounds')
+    if not isinstance(stored,list) or len(stored)!=3:raise ValueError('three orientation bounds required')
+    stored=[_exact_fraction(x,'orientation bound') for x in stored]
+    third=Fraction(w,3);bounds=[];survivors=[]
+    for o in range(3):
+        delta=[[Fraction(row.count(str((h+o)%3+1)))-third for h in range(3)] for row in rows]
+        X=[sum(a*b for a,b in zip(lam,d)) for d in delta]
+        Y=[sum(a*b for a,b in zip(mu,d)) for d in delta]
+        Z=[sum(a*b for a,b in zip(nu,d)) for d in delta]
+        MA,MB,MC=masks[o],masks[(o+1)%3],masks[(o+2)%3]
+        P0,P1,P2=potentials[o],potentials[(o+1)%3],potentials[(o+2)%3]
+        best=None;count=0
+        for i in range(s):
+          for j in range(s):
+            AB=MA[i]&MB[j]
+            for k in range(s):
+              if AB==MA[i]&MC[k]==MB[j]&MC[k]:
+                count+=1;value=P0[i]+P1[j]+P2[k]-X[i]-Y[j]-Z[k]
+                if best is None or value>best:best=value
+        bounds.append(best);survivors.append(count)
+    if bounds!=stored:raise ValueError('degree certificate orientation bounds do not replay')
+    total=t*sum(bounds);bound=total.numerator//total.denominator
+    if certificate.get('total_grade_bound')!=bound:raise ValueError('degree certificate total bound does not replay')
+    crude=3*t*replay['degree']
+    if bound>crude:raise ValueError('degree certificate weaker than the crude bound 3td')
+    if bound<1:raise ValueError('degree certificate bound must be positive')
+    return dict(kind=DEGREE_CERTIFICATE,multipliers={k:list(mult[k]) for k in names},
+        orientation_bounds=[str(b) for b in bounds],surviving_component_triples=survivors,
+        total_grade_bound=bound,crude_bound=crude,evaluations=bound+1,replay='PASS exact Fractions')
 
 
 class FrequencySequences:
@@ -159,7 +222,7 @@ class FullBalancedSelection:
 
 class GradedPacket:
     """Direct sum of explicitly selected square products; direct-output W."""
-    def __init__(self,rows,potentials,q,frequencies=None,family='profile_interpolation',*,t=None,allow_q1_control=False):
+    def __init__(self,rows,potentials,q,frequencies=None,family='profile_interpolation',*,t=None,allow_q1_control=False,degree_certificate=None):
         if type(q)is not int or q<(1 if allow_q1_control else 2):raise ValueError('q>=2 required')
         self.rows=tuple(rows);self.potentials=tuple(tuple(x) for x in potentials);self.q=q
         self.replay=replay_grading(self.rows,self.potentials);self.degree=self.replay['degree'];self.width=len(rows[0])
@@ -180,13 +243,20 @@ class GradedPacket:
         self.copies=3*self.t;self.power=self.width*self.copies;self.axis=self.width*self.t
         self.n=q**self.axis;self.capacity=self.aggregate.capacity if self.aggregate is not None else self.sequences.count**3
         self.interpolation_degree=self.copies*self.degree if self.interpolate else 0
+        self.degree_certificate=None
+        if degree_certificate is not None:
+            # Only valid when every selected tuple is balanced (shape terms cancel).
+            if family!='full_balanced_interpolation':raise ValueError('degree certificate requires full_balanced_interpolation')
+            self.degree_certificate=certify_total_grade(self.rows,self.potentials,self.t,degree_certificate)
+            self.interpolation_degree=self.degree_certificate['total_grade_bound']
         self.evaluations=self.interpolation_degree+1;self.column_count=(q+1)**self.power
         self.rank=self.evaluations*self.column_count
     def binding(self):
         return dict(format='graded-cw-packet-frequency-v1',rows=list(self.rows),potentials=[list(x) for x in self.potentials],
             q=self.q,family=self.family,selection=self.aggregate.binding() if self.aggregate is not None else
                 dict(kind='fixed_type_frequencies',frequencies=list(self.sequences.frequencies),types=self.sequences.types,sequence_count=self.sequences.count),t=self.t,power=self.power,inner_side=self.n,
-            capacity=self.capacity,rank=self.rank,interpolation_factor=self.evaluations,grading_replay=self.replay)
+            capacity=self.capacity,rank=self.rank,interpolation_factor=self.evaluations,grading_replay=self.replay,
+            **({} if self.degree_certificate is None else dict(degree_certificate=self.degree_certificate)))
     def slot_rows(self,slot):
         if not 0<=slot<self.capacity:raise IndexError('slot')
         if self.aggregate is not None:return self.aggregate.slot_rows(slot)

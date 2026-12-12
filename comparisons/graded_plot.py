@@ -58,7 +58,7 @@ def classify(entry, n):
         return 'strassen'
     if n <= 32:
         return 'small'
-    if 'z4-quotient' in provenance:
+    if 'z4-quotient' in provenance or 'z4 unit' in provenance or 'second-order' in provenance:
         return 'z4'
     if 'rectangular' in provenance or 'upstream primitive refresh' in provenance:
         return 'rectangular'

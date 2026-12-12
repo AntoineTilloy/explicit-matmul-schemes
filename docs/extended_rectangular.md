@@ -165,4 +165,7 @@ include **488** (`29,249,283 -> 28,101,649`, **3.92%**), **844**
 (`85,303,764 -> 83,038,886`, **2.66%**). All 217 packaged certificates pass
 end-to-end dense random matrix multiplication modulo `2^31 - 1` with exact
 runtime multiplication count checks; full counts and receipts are in
-[checks/nov16_below1024.json](../checks/nov16_below1024.json).
+[checks/nov16_below1024.json](../checks/nov16_below1024.json). These are the
+November 2026 values; in December 2026 the rectangular LITA family and the
+second-order packets lowered many of these sizes again (488: 26,771,008; 686:
+70,074,681), see [dec12_small.md](dec12_small.md) and [dec12_mid.md](dec12_mid.md).

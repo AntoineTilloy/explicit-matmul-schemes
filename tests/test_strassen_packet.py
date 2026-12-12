@@ -4,7 +4,10 @@ from itertools import combinations, product
 import numpy as np
 import pytest
 
+import json
+
 import cwschemes
+from cwschemes import _resources
 from cwschemes._engine import strassen_packet as sp
 from cwschemes._engine.general_square import MixedSquare, load_certificate
 
@@ -12,6 +15,9 @@ from cwschemes._engine.general_square import MixedSquare, load_certificate
 RS = {1: [(0, 0, 0)], 2: [(0, 0, 0), (1, 1, 1)],
       3: [(0, 0, 0), (0, 1, 1), (1, 0, 2), (1, 2, 1), (2, 1, 2), (2, 2, 0)]}
 
+
+NOV_SQ_8388608 = 'fba1f62dac1b36e9cc8dcd24d3ca2bf20afb9223dba24f304ca15e5c283e4c85'
+NOV_SQ_13468840704 = 'a6a22436b4cd1f5dee435911dad8ab67b83d49092bc447b51ade7b5c23bc7579'
 
 LATIN = [(a, b, -(a + b) % 3) for a in range(3) for b in range(3)]
 
@@ -138,16 +144,22 @@ def test_unknown_local_tensor_rejected():
 
 def test_published_strassen_entries():
     e = {r['n']: r for r in cwschemes.catalogue()}
-    assert int(e['8388608']['rank']) == 5840735512742068224 < 40 * 9 ** 18
-    assert int(e['13947137604']['rank']) == int(e['13468840704']['rank']) == 1999777625038419124331158713 < 2 * 10 ** 27
-    s = cwschemes.load(8388608)
-    engine = s._engine
+    # December: one F21-quotient unit at 8,388,608; two 9,833-row power-27 packets at 13,947,137,604
+    assert int(e['8388608']['rank']) == 5204923958729694208 < 5840735512742068224 < 40 * 9 ** 18
+    assert int(e['13947137604']['rank']) == int(e['13468840704']['rank']) == 1999532761836534411962432202 < 1999777625038419124331158713
+    new = cwschemes.load(13468840704)._engine
+    assert new.full_n == 13947137604 and new.used == [9833, 9833] and new.outer.rank == 19666
+    # November packet squares: no longer catalogue roots, still bundled, loaded by object hash
+    engine = load_certificate(json.loads(_resources.prepare(NOV_SQ_8388608).read_text()))
+    s = cwschemes.Scheme({}, engine)
+    assert engine.n == 8388608 and engine.rank == 5840735512742068224
     assert [len(p.rows) for p in engine.packets] == [364] * 39 and engine.leaves == 0
     assert sum(engine.used) == 14196 == 39 * 364
     packet = engine.packets[-1]
     assert packet.compression == 'zero-trimmed-v1'
     assert packet.witness['weight_classes'] == [1, 18, 90, 146, 90, 18, 1]
     assert isinstance(s.coefficient('U', 0, 0, 0), Fraction)
-    padded = cwschemes.load(13468840704)._engine
+    padded = load_certificate(json.loads(_resources.prepare(NOV_SQ_13468840704).read_text()))
+    assert padded.n == 13468840704 and padded.rank == 1999777625038419124331158713
     assert padded.full_n == 13947137604 == 36 * 9 ** 9 and padded.used == [10172, 9494]
     assert padded.outer.rank == 19666 and padded.rank ** 10 < padded.n ** 27

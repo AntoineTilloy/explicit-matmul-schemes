@@ -9,10 +9,19 @@ from cwschemes import _resources
 
 def test_catalogue_and_exact_threshold():
     entries=cwschemes.catalogue()
-    assert len(entries)==305 and len({r['n'] for r in entries})==305
-    d=next(r for r in entries if r['n']=='240619650')
+    assert len(entries)==323 and len({r['n'] for r in entries})==323
+    d=next(r for r in entries if r['n']=='240256665')
     n,r=int(d['n']),int(d['rank'])
     assert (n-1)**27<=r**10<n**27
+    # the November threshold size 240,619,650 is still strictly below 2.7 (same scheme, padded less)
+    d=next(r for r in entries if r['n']=='240619650')
+    assert int(d['rank'])==r and int(d['rank'])**10<int(d['n'])**27
+
+
+def _load_object(digest):
+    """Load a bundled proof object by hash (November roots kept in the index for these tests)."""
+    from cwschemes._engine.general_square import load_certificate
+    return load_certificate(json.loads(_resources.prepare(digest).read_text()))
 
 
 def test_corrupt_object_is_rejected(tmp_path,monkeypatch):
@@ -66,23 +75,31 @@ def test_explicit_small_scheme_is_exact():
     assert s._engine.exact_check()['exact']
 
 
+NOV_Z4_1024='979cf3b005640311502cc0ba82a64190a1c442cc42d7e9bc3c3955acff6fef98'
+NOV_Z4_9826='ea1b1a830e806dbf119fa3a60ee7bacb7a492256fc1596b8dcf41a8acb0264c2'
 Z4_SUPPORT='z4q/support-5c5e8a6df88dc849.json'
 Z4_RELATIONS='z4q/relations-304e9d51f14f180e.json'
 
 
 def test_z4_quotient_catalogue_counts():
     from cwschemes._engine.z4_checks import closed_form_rank
+    from cwschemes._engine.z4_quotient import units
     e={r['n']:int(r['rank']) for r in cwschemes.catalogue()}
-    gauged=cwschemes.load(1024)
-    relation=gauged._engine.unit.packet.proof
+    # November gauged Z4 squares at 1,024 and 9,826: no longer catalogue roots, still bundled, loaded by hash
+    gauged=_load_object(NOV_Z4_1024)
+    relation=gauged.unit.packet.proof
     assert relation['certified_q']==8 and relation['coordinates']==[8]
-    assert e['1024']==closed_form_rank(8,'odd',relation['rank_polynomials'])-72==198674072
-    assert gauged._engine.unit.rank==198674144
-    assert gauged._engine.audit_deletions()['deleted_terms']==72
-    s9826=cwschemes.load(9826)
-    assert e['9826']==s9826.rank==74352302450
-    assert e['16384']==7*45396170352 and e['32768']==48*45396170352
-    assert e['65536']==927*15457832726
+    assert gauged.n==1024 and gauged.rank==closed_form_rank(8,'odd',relation['rank_polynomials'])-72==198674072
+    assert gauged.unit.rank==198674144
+    assert gauged.audit_deletions()['deleted_terms']==72
+    s9826=_load_object(NOV_Z4_9826)
+    assert s9826.n==9826 and s9826.rank==74352302450
+    # December: second-order packets give 1,024, 9,826 and 65,536 with strictly fewer products
+    assert e['1024']==174356590<198674072 and e['9826']==68616517500<74352302450
+    assert e['65536']==13298526769110<927*15457832726
+    # Z4 composite outers now use the eight-product unit at q=16: 6 units in <4;48>, 42 in <8;336>
+    u=units(cwschemes.load(16384)._engine)[0].rank
+    assert e['16384']==6*u==291745663488<7*45396170352 and e['32768']==42*u<48*45396170352
 
 
 def test_z4_quotient_small_exact():
@@ -172,7 +189,7 @@ def test_split_with_shared_child_full_tensor():
 
 
 def test_new_rectangular_catalogue_entries():
-    for n,rank in ((106,424690),(146,1038699),(432,19665128)):
+    for n,rank in ((106,417893),(146,1023190),(432,19665128)):  # Nov 424,690 and 1,038,699; Dec rectangular LITA family leaves
         s=cwschemes.load(n)
         assert s.rank==rank and s._engine.audit()['exact_dimensions_and_counts']
         assert isinstance(s.coefficient('W',rank-1,n-1,n-1),Fraction)

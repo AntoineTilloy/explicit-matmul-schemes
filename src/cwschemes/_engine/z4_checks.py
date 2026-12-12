@@ -234,7 +234,7 @@ def orbit_lemma(unit, samples=6, seed=1):
         term = rng.randrange(unit.rank)
         H, lab = unit.orbits.unrank(term)
         for mode in (0, 1):
-            h, i1, i2 = rng.randrange(7), rng.randrange(s), rng.randrange(s)
+            h, i1, i2 = rng.randrange(len(unit.rows)), rng.randrange(s), rng.randrange(s)
             base = unit.factor_entry(mode, term, unit.matrix_variable(h, mode, i1, i2))
             for g in sup.G:
                 H2, lab2 = hact(g, H, pk.digits, pk.code_map), lact(g, lab)

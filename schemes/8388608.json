@@ -1,13 +1,13 @@
 {
   "format": "cwschemes-catalogue-entry-v1",
   "n": "8388608",
-  "rank": "5840735512742068224",
+  "rank": "5204923958729694208",
   "field": "Q",
-  "root_object": "fba1f62dac1b36e9cc8dcd24d3ca2bf20afb9223dba24f304ca15e5c283e4c85",
-  "effective_exponent": 2.710471989755097,
+  "root_object": "d543c3028269f4ac086ed56e054f5a6b00fbc68d77c7bd79af57c5eac2573588",
+  "effective_exponent": 2.7032427302007105,
   "provenance": {
-    "construction": "Strassen-tensor S_q packets: explicit size-32 outer scheme (14,196 products) covered with zero waste by 39 zero-trimmed power-18 S_8 packets of 364 independent products (RS(20)=146)",
-    "packet_support": "Tripartite Ruzsa-Szemeredi sets per weight class with exact zero-factor trimming (zero-trimmed-v1)"
+    "construction": "Strassen-tensor S_q quotient unit: <4;48> outer on one F21-quotient unit of the power-21 S_8 packet (1,050-row F21-invariant support, 50 orbit products), no leaf",
+    "packet_support": "F21-invariant tripartite RS support (weight classes 147, 378, 378, 147) with free row action, zero-trimmed Burnside count (zero-trimmed-quotient-v1)"
   },
-  "verification": "Exact finite S_q packet supports and rational coefficient access included; cwschemes verify replays the support audit, exact local identity, packet counts and sampled exact packet entries. Independent checks recorded in checks/sq/. See docs/verification.md for check scope."
+  "verification": "Exact finite S_q quotient units and rational coefficient access included; cwschemes verify replays the support audit, group invariance and freeness, exact Burnside counts, orbit-index round trips, sampled exact unit entries and the complete q=1 unit tensor. See docs/dec12_large.md."
 }

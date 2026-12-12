@@ -1,12 +1,13 @@
 {
   "format": "cwschemes-catalogue-entry-v1",
   "n": "16777216",
-  "rank": "38504147814171982542",
+  "rank": "34823836618237487104",
   "field": "Q",
-  "root_object": "d1f5f0969c35e5e6279b28705fe84554ef4a36559008d054a36c5c47a0333bb3",
-  "effective_exponent": 2.7109019862362658,
+  "root_object": "50c9b326373707d0519bbb046180c7ff60d5719412adac6b89430a426241ed7e",
+  "effective_exponent": 2.704862873311372,
   "provenance": {
-    "construction": "Exact finite CW composition: explicit size-16 outer (rank 2,236) with 5 Pair-Schur power-15 packets (q=16, 405 rows) and 211 size-1,048,576 leaves"
+    "construction": "Strassen-tensor S_q quotient units: <8;336> outer with two Z7-quotient units of the power-21 S_8 packet (1,092-row Z7-invariant support, 156 orbit products each) and 24 size-2,097,152 leaves (<8;336> x one pruned power-18 S_8 packet (336 of 364 rows))",
+    "packet_support": "Z7-invariant tripartite RS support (weight classes 21, 147, 378, 378, 147, 21) with free row action, zero-trimmed Burnside count (zero-trimmed-quotient-v1)"
   },
-  "verification": "Exact finite witnesses and rational coefficient access included; independent support/composition checks recorded in checks/oct10.json. See docs/verification.md for check scope."
+  "verification": "Exact finite S_q quotient units and rational coefficient access included; cwschemes verify replays the support audit, group invariance and freeness, exact Burnside counts, orbit-index round trips, sampled exact unit entries and the complete q=1 unit tensor. See docs/dec12_large.md."
 }

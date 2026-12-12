@@ -1,0 +1,12 @@
+{
+  "format": "cwschemes-catalogue-entry-v1",
+  "n": "968",
+  "rank": "167556480",
+  "field": "Q",
+  "root_object": "0525d828445ad8cffb7b119328c1a49b0b1173e7b3074af5942718bfccc7f55b",
+  "effective_exponent": 2.7543551702737337,
+  "provenance": {
+    "construction": "Second-order packet closure: Strassen <2;7> tensored with the size-484 scheme (second-order A_4 packet (power 6) at q=11, one multiplication per group orbit)"
+  },
+  "verification": "Support audit (group, free rows, outer tensor of every block triple, kernels, Moebius coefficients, Burnside = partition-class count), exact twisted tensor at q=2, standard-coordinate random products and exact sampled tensor entries at the entry q; Z4 units: support/relation audit, exact packet entries, orbit lemma. See docs/dec12_mid.md."
+}

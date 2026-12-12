@@ -1,14 +1,12 @@
 {
   "format": "cwschemes-catalogue-entry-v1",
   "n": "321",
-  "rank": "9173184",
+  "rank": "8557600",
   "field": "Q",
-  "root_object": "a16867b050ef69d978a79afc58a77cd21355469223d3bf5a62f40c6df6668137",
-  "effective_exponent": 2.7777802218078484,
+  "root_object": "079067a6720cbcae35af1b04266b0edc86fd8808cc4c44494f6e6517fe787edd",
+  "effective_exponent": 2.7657442906248058,
   "provenance": {
-    "construction": "Extended asymmetric rectangular Strassen composition with recursive feedback",
-    "primitive_revision": "LITA 472a79fbc8248423a97bebb3aacbc89e769b9b3e",
-    "comparison_revision": "b647d9537f4de857164ced14bbefb16c9f65c784"
+    "construction": "Second-order packet closure: Padding of the size-324 scheme (second-order A_4 packet (power 6) at q=9, one multiplication per group orbit)"
   },
-  "verification": "Complete independent integer composition DAG and snapshot audit, hash-checked rational primitives, inherited exhaustive asymmetric wiring checks, and pinned LITA construction theorem. See checks/extended_rectangular.json and docs/rectangular.md."
+  "verification": "Support audit (group, free rows, outer tensor of every block triple, kernels, Moebius coefficients, Burnside = partition-class count), exact twisted tensor at q=2, standard-coordinate random products and exact sampled tensor entries at the entry q; Z4 units: support/relation audit, exact packet entries, orbit lemma. See docs/dec12_mid.md."
 }

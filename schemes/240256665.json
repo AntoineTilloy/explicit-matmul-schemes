@@ -1,0 +1,13 @@
+{
+  "format": "cwschemes-catalogue-entry-v1",
+  "n": "240256665",
+  "rank": "42444722434461570067565",
+  "field": "Q",
+  "root_object": "e69a8180621d7e47a4f5d767c293c11a324f724b7b94a0e6461b122772ec4001",
+  "effective_exponent": 2.6999999997792647,
+  "provenance": {
+    "construction": "Padding of the size-242,121,642 Strassen-tensor S_q packet scheme: current LITA size-42 outer (rank 30,251) in 8 full and 1 boundary-pruned zero-trimmed power-24 S_7 packets (3,550-product RS support)",
+    "packet_support": "Tripartite Ruzsa-Szemeredi sets per weight class (RS(28)=272, RS(56)=806, RS(70)=1328) with zero-trimmed-v1"
+  },
+  "verification": "Exact finite S_q packet supports and rational coefficient access included; cwschemes verify replays the support audit, exact local identity, packet counts and sampled exact packet entries. Independent checks recorded in checks/dec12_large.json. See docs/dec12_large.md for check scope."
+}

@@ -1,0 +1,6564 @@
+{
+ "campaign": "dec12_mid",
+ "coefficient_field": "Q",
+ "limit": 65536,
+ "summary": {
+  "entries": 125,
+  "improved_existing": 114,
+  "new_parent_sizes": [
+   256,
+   324,
+   400,
+   484,
+   576,
+   676,
+   784,
+   800,
+   900,
+   968,
+   1444
+  ],
+  "verify_passed": 125,
+  "unparsable_lines": []
+ },
+ "primitives": {
+  "A4": {
+   "statement": "R(<4q^2>) <= B(q) = (16t^6 + 96t^5 + 6t^4 + 12t^3 + 8t^2)/3, t = q+1, every q >= 1",
+   "support": "so2/support-a4-8b20dcf4a2b7a6b9.json"
+  },
+  "S3S3": {
+   "statement": "R(<2q^3>) <= C(q) = (2t^9 + 18t^8 + 36t^7 + 9t^6 + 63t^5 + 54t^4 + 7t^3 + 9t^2)/9, t = q+1, every q >= 1",
+   "support": "so2/support-s3s3_0-dc3dd41094783396.json"
+  },
+  "Z4_eight_unit": {
+   "statement": "8 independent <q^3> with R8'(q) = (q^9+18q^8+144q^7+528q^6+881q^5+474q^4+70q^3-4q^2)/4 products (odd character); R(4q^3) <= 6R8'(q), R(8q^3) <= 42R8'(q)",
+   "support": "z4q/support-71d6493087c071f4.json",
+   "relations": "z4q/relations-32row-zero-ce086c46434a7594.json"
+  }
+ },
+ "closure": "min(catalogue, closure of B(q)@4q^2, C(q)@2q^3, 6R8'(q)@4q^3, 42R8'(q)@8q^3 under padding, one-step bordering R(n+1) <= R(n)+3n^2+3n+1 and Strassen doubling R(2n) <= 7R(n)), exact integers, checks/dec12_mid_build.py",
+ "extra_checks": {
+  "z4_relation_object": {
+   "zero_set_computation": "engine ExactState at q=2 and q=3 on the 32-row support (perm [2,0,1]): 4,599 allowed, 2,508 zero, 2,091 kept patterns; identical sets",
+   "exact_replays_certified_q": {
+    "2": "REPLAY q=2 exact unquotiented rank 93376 seconds 213.8",
+    "3": "REPLAY q=3 exact unquotiented rank 1090557 seconds 189.9",
+    "14": {
+     "command": "python -m cwschemes verify 10976 --exact",
+     "outcome": "passed",
+     "q": 14,
+     "unit_rank": "16718153200",
+     "relation_replay": {
+      "exact": true,
+      "unquotiented_rank": "66871653184",
+      "seconds": 183.02587841500645
+     },
+     "exact_packet_entries_passed": true,
+     "orbit_lemma": {
+      "checks": 4,
+      "passed": true
+     }
+    },
+    "16": {
+     "command": "python -m cwschemes verify 16384 --exact",
+     "outcome": "passed",
+     "q": 16,
+     "unit_rank": "48624277248",
+     "relation_replay": {
+      "exact": true,
+      "unquotiented_rank": "194495348736",
+      "seconds": 189.99859039500006
+     },
+     "exact_packet_entries_passed": true,
+     "orbit_lemma": {
+      "checks": 4,
+      "passed": true
+     }
+    }
+   },
+   "pruned_packet_polynomial": "q^9+18q^8+144q^7+528q^6+880q^5+464q^4+56q^3 (unquotiented; 93,376 at q=2 and 1,090,557 at q=3 as replayed)"
+  },
+  "pytest_full_suite": {
+   "command": "python -m pytest -q (repository root, atlas core 37)",
+   "result": "3 failed, 83 passed in 622.13s (0:10:22)",
+   "failures_explained": {
+    "tests/test_release.py::test_catalogue_and_exact_threshold": "hard-codes 305 catalogue entries; this branch has 316 (11 new parent sizes)",
+    "tests/test_release.py::test_z4_quotient_catalogue_counts": "hard-codes the replaced Z4 ranks at 1024, 16384, 32768, 65536 and reads load(1024)._engine.unit (1024 is now the A4 packet)",
+    "tests/test_nov16_improvements.py::test_general_uneven_and_below1024_entries": "hard-codes the replaced rank 28,101,649 at n=488 (now 26,771,008)"
+   }
+  },
+  "pytest_new_file": {
+   "command": "python -m pytest -q tests/test_dec12_mid.py",
+   "result": "8 passed in 38.81s (slowest test 22.3 s)"
+  }
+ },
+ "entries": [
+  {
+   "n": 253,
+   "old_rank": 4755112,
+   "new_rank": 4740174,
+   "recipe": "pad<-256:A4(q=8)",
+   "construction": "Second-order packet closure: Padding of the size-256 scheme (second-order A_4 packet (power 6) at q=8, one multiplication per group orbit)",
+   "root_object": "f4ec3a54f82d18f0f29914f97bc3dd9a3bcde9bb91cace197c2b8d769a42f1a1",
+   "verify_command": "python -m cwschemes verify 253",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "4740174",
+    "seconds": 5.8,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 8,
+      "unit_rank": "4740174",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 256,
+   "old_rank": null,
+   "new_rank": 4740174,
+   "recipe": "A4(q=8)",
+   "construction": "Second-order A_4 packet (power 6) at q=8, one multiplication per group orbit",
+   "root_object": "f910effc3082cd51311297e6cf77bf47d11c762f799f42def23691167d41b042",
+   "verify_command": "python -m cwschemes verify 256",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "4740174",
+    "seconds": 5.8,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 8,
+      "unit_rank": "4740174",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 257,
+   "old_rank": 4967232,
+   "new_rank": 4937551,
+   "recipe": "border1[A4(q=8)]",
+   "construction": "Second-order packet closure: one-step bordering of the size-256 scheme (second-order A_4 packet (power 6) at q=8, one multiplication per group orbit)",
+   "root_object": "04a46fab36ecbd8ef4982618df2599c1b2e6ec331db248ffe193c340ed5563a5",
+   "verify_command": "python -m cwschemes verify 257",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "4937551",
+    "seconds": 5.9,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 8,
+      "unit_rank": "4740174",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 313,
+   "old_rank": 8666008,
+   "new_rank": 8557600,
+   "recipe": "pad<-324:A4(q=9)",
+   "construction": "Second-order packet closure: Padding of the size-324 scheme (second-order A_4 packet (power 6) at q=9, one multiplication per group orbit)",
+   "root_object": "d8d73323c90e2118c8cc3477d5672ed675070482fae54899597d93a3f830c961",
+   "verify_command": "python -m cwschemes verify 313",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "8557600",
+    "seconds": 5.8,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 9,
+      "unit_rank": "8557600",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 314,
+   "old_rank": 8792400,
+   "new_rank": 8557600,
+   "recipe": "pad<-324:A4(q=9)",
+   "construction": "Second-order packet closure: Padding of the size-324 scheme (second-order A_4 packet (power 6) at q=9, one multiplication per group orbit)",
+   "root_object": "f328178c30f6a20deb364d85cd68d94714fcba989797f1ca9e58de774bd09613",
+   "verify_command": "python -m cwschemes verify 314",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "8557600",
+    "seconds": 5.8,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "-1/100",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 9,
+      "unit_rank": "8557600",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 315,
+   "old_rank": 8848521,
+   "new_rank": 8557600,
+   "recipe": "pad<-324:A4(q=9)",
+   "construction": "Second-order packet closure: Padding of the size-324 scheme (second-order A_4 packet (power 6) at q=9, one multiplication per group orbit)",
+   "root_object": "8726f973a90c49826e10f2549dc9de586d59e2f0a44be43a0f638033bb1d8f90",
+   "verify_command": "python -m cwschemes verify 315",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "8557600",
+    "seconds": 5.7,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 9,
+      "unit_rank": "8557600",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 316,
+   "old_rank": 8848992,
+   "new_rank": 8557600,
+   "recipe": "pad<-324:A4(q=9)",
+   "construction": "Second-order packet closure: Padding of the size-324 scheme (second-order A_4 packet (power 6) at q=9, one multiplication per group orbit)",
+   "root_object": "2448287bdab7ca6a1fc41db9f6edd7a99c708782c04da7f2c150d255053c8280",
+   "verify_command": "python -m cwschemes verify 316",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "8557600",
+    "seconds": 5.7,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 9,
+      "unit_rank": "8557600",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 321,
+   "old_rank": 9173184,
+   "new_rank": 8557600,
+   "recipe": "pad<-324:A4(q=9)",
+   "construction": "Second-order packet closure: Padding of the size-324 scheme (second-order A_4 packet (power 6) at q=9, one multiplication per group orbit)",
+   "root_object": "079067a6720cbcae35af1b04266b0edc86fd8808cc4c44494f6e6517fe787edd",
+   "verify_command": "python -m cwschemes verify 321",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "8557600",
+    "seconds": 5.8,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 9,
+      "unit_rank": "8557600",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 324,
+   "old_rank": null,
+   "new_rank": 8557600,
+   "recipe": "A4(q=9)",
+   "construction": "Second-order A_4 packet (power 6) at q=9, one multiplication per group orbit",
+   "root_object": "477a3fb356113c34ef398321ff91db75bcd1aaa1cec33484e3fe88e5aec655a8",
+   "verify_command": "python -m cwschemes verify 324",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "8557600",
+    "seconds": 5.8,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 9,
+      "unit_rank": "8557600",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 325,
+   "old_rank": 9502861,
+   "new_rank": 8873501,
+   "recipe": "border1[A4(q=9)]",
+   "construction": "Second-order packet closure: one-step bordering of the size-324 scheme (second-order A_4 packet (power 6) at q=9, one multiplication per group orbit)",
+   "root_object": "d5f694a71fb7d704b48b47371061a0d9a3ab942041d33b4250e33409cfaec9ad",
+   "verify_command": "python -m cwschemes verify 325",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "8873501",
+    "seconds": 5.7,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 9,
+      "unit_rank": "8557600",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 326,
+   "old_rank": 9672506,
+   "new_rank": 9191352,
+   "recipe": "border1[border1[A4(q=9)]]",
+   "construction": "Second-order packet closure: 2 one-step borderings of the size-324 scheme (second-order A_4 packet (power 6) at q=9, one multiplication per group orbit)",
+   "root_object": "7f22f4926d0a36c3cc6216ab173c15d6ce685501322fb38d0257c545430d0173",
+   "verify_command": "python -m cwschemes verify 326",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "9191352",
+    "seconds": 5.8,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 9,
+      "unit_rank": "8557600",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 385,
+   "old_rank": 14950688,
+   "new_rank": 14636886,
+   "recipe": "pad<-400:A4(q=10)",
+   "construction": "Second-order packet closure: Padding of the size-400 scheme (second-order A_4 packet (power 6) at q=10, one multiplication per group orbit)",
+   "root_object": "f4c774836d4b59e0712b37254f6944b6f2652d593ff2a59aad33a2b6c96f8b19",
+   "verify_command": "python -m cwschemes verify 385",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "14636886",
+    "seconds": 5.8,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 10,
+      "unit_rank": "14636886",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 386,
+   "old_rank": 15188366,
+   "new_rank": 14636886,
+   "recipe": "pad<-400:A4(q=10)",
+   "construction": "Second-order packet closure: Padding of the size-400 scheme (second-order A_4 packet (power 6) at q=10, one multiplication per group orbit)",
+   "root_object": "54a2b4aa7fe658a30e1127ab372fcee2f515df2d3978f90cb2c80b10d8535a93",
+   "verify_command": "python -m cwschemes verify 386",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "14636886",
+    "seconds": 5.8,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 10,
+      "unit_rank": "14636886",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 387,
+   "old_rank": 15473003,
+   "new_rank": 14636886,
+   "recipe": "pad<-400:A4(q=10)",
+   "construction": "Second-order packet closure: Padding of the size-400 scheme (second-order A_4 packet (power 6) at q=10, one multiplication per group orbit)",
+   "root_object": "56cf43263f4e7b12c5233e68cc9fe65f753f69ac92eca8082dcef3c936c28cda",
+   "verify_command": "python -m cwschemes verify 387",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "14636886",
+    "seconds": 5.8,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 10,
+      "unit_rank": "14636886",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 388,
+   "old_rank": 15563025,
+   "new_rank": 14636886,
+   "recipe": "pad<-400:A4(q=10)",
+   "construction": "Second-order packet closure: Padding of the size-400 scheme (second-order A_4 packet (power 6) at q=10, one multiplication per group orbit)",
+   "root_object": "0b34d1c4c500a760d9a39b98c55d01c0e74cd4c7e6bacbe425191cc58f80ff21",
+   "verify_command": "python -m cwschemes verify 388",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "14636886",
+    "seconds": 6.0,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 10,
+      "unit_rank": "14636886",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 400,
+   "old_rank": null,
+   "new_rank": 14636886,
+   "recipe": "A4(q=10)",
+   "construction": "Second-order A_4 packet (power 6) at q=10, one multiplication per group orbit",
+   "root_object": "a0a2b97325b5704533b9a0a268842eeed2c71c51f8735987da58d9e4519c87e2",
+   "verify_command": "python -m cwschemes verify 400",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "14636886",
+    "seconds": 5.7,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 10,
+      "unit_rank": "14636886",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 401,
+   "old_rank": 16433236,
+   "new_rank": 15118087,
+   "recipe": "border1[A4(q=10)]",
+   "construction": "Second-order packet closure: one-step bordering of the size-400 scheme (second-order A_4 packet (power 6) at q=10, one multiplication per group orbit)",
+   "root_object": "be588c56cf1184f40d95a77e15052f98e4dc1124f77a16c5700b909328bf4a50",
+   "verify_command": "python -m cwschemes verify 401",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "15118087",
+    "seconds": 5.7,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 10,
+      "unit_rank": "14636886",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 402,
+   "old_rank": 16691018,
+   "new_rank": 15601694,
+   "recipe": "border1[border1[A4(q=10)]]",
+   "construction": "Second-order packet closure: 2 one-step borderings of the size-400 scheme (second-order A_4 packet (power 6) at q=10, one multiplication per group orbit)",
+   "root_object": "ed0e11af7ad3603250ae923e3acf205ae0b156b4ca1d7fbb3be7d0cc2e89b84f",
+   "verify_command": "python -m cwschemes verify 402",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "15601694",
+    "seconds": 5.8,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 10,
+      "unit_rank": "14636886",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 403,
+   "old_rank": 17000536,
+   "new_rank": 16087713,
+   "recipe": "border1[border1[border1[A4(q=10)]]]",
+   "construction": "Second-order packet closure: 3 one-step borderings of the size-400 scheme (second-order A_4 packet (power 6) at q=10, one multiplication per group orbit)",
+   "root_object": "6dcbefc8ae341dabaf9f7ba30a7d98016477262bb9396ef6950653f40cac9ae1",
+   "verify_command": "python -m cwschemes verify 403",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "16087713",
+    "seconds": 5.7,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 10,
+      "unit_rank": "14636886",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 404,
+   "old_rank": 17096549,
+   "new_rank": 16576150,
+   "recipe": "border1[border1[border1[border1[A4(q=10)]]]]",
+   "construction": "Second-order packet closure: 4 one-step borderings of the size-400 scheme (second-order A_4 packet (power 6) at q=10, one multiplication per group orbit)",
+   "root_object": "3e80f593dacaeb2b8ce551d5c1361c63a33210fc0bba67dc229a01c0bc9e0656",
+   "verify_command": "python -m cwschemes verify 404",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "16576150",
+    "seconds": 5.7,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 10,
+      "unit_rank": "14636886",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 405,
+   "old_rank": 17442322,
+   "new_rank": 17067011,
+   "recipe": "border1[border1[border1[border1[border1[A4(q=10)]]]]]",
+   "construction": "Second-order packet closure: 5 one-step borderings of the size-400 scheme (second-order A_4 packet (power 6) at q=10, one multiplication per group orbit)",
+   "root_object": "f1ca76e1f831afd9e4c312a6616753c74da68b3c471797eb2ee89b7c4470e9db",
+   "verify_command": "python -m cwschemes verify 405",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "17067011",
+    "seconds": 5.7,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 10,
+      "unit_rank": "14636886",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 469,
+   "old_rank": 25061057,
+   "new_rank": 23936640,
+   "recipe": "pad<-484:A4(q=11)",
+   "construction": "Second-order packet closure: Padding of the size-484 scheme (second-order A_4 packet (power 6) at q=11, one multiplication per group orbit)",
+   "root_object": "97e039fbb6050090567feec280f9c32ed3026c4817d1bc73166ed47a99c9a6fd",
+   "verify_command": "python -m cwschemes verify 469",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "23936640",
+    "seconds": 5.7,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 11,
+      "unit_rank": "23936640",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 470,
+   "old_rank": 25413510,
+   "new_rank": 23936640,
+   "recipe": "pad<-484:A4(q=11)",
+   "construction": "Second-order packet closure: Padding of the size-484 scheme (second-order A_4 packet (power 6) at q=11, one multiplication per group orbit)",
+   "root_object": "db87ba22ad3a5d57a9ff25e12b4df053f7907b0d60099e8bcda1055249ca1e98",
+   "verify_command": "python -m cwschemes verify 470",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "23936640",
+    "seconds": 5.7,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 11,
+      "unit_rank": "23936640",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 471,
+   "old_rank": 25835112,
+   "new_rank": 23936640,
+   "recipe": "pad<-484:A4(q=11)",
+   "construction": "Second-order packet closure: Padding of the size-484 scheme (second-order A_4 packet (power 6) at q=11, one multiplication per group orbit)",
+   "root_object": "c30a13e93fea14d56cb8e050c0f93dba09fcf5905f202d9c7634cf2134c9cc38",
+   "verify_command": "python -m cwschemes verify 471",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "23936640",
+    "seconds": 5.8,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 11,
+      "unit_rank": "23936640",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 484,
+   "old_rank": null,
+   "new_rank": 23936640,
+   "recipe": "A4(q=11)",
+   "construction": "Second-order A_4 packet (power 6) at q=11, one multiplication per group orbit",
+   "root_object": "398152663e4527eb07eb1e7b2762548d30023d7736b17b1bf3f06c608c438a26",
+   "verify_command": "python -m cwschemes verify 484",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "23936640",
+    "seconds": 5.6,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 11,
+      "unit_rank": "23936640",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 485,
+   "old_rank": 27134101,
+   "new_rank": 24640861,
+   "recipe": "border1[A4(q=11)]",
+   "construction": "Second-order packet closure: one-step bordering of the size-484 scheme (second-order A_4 packet (power 6) at q=11, one multiplication per group orbit)",
+   "root_object": "3c67eab205e8201ba58f14bb1b66525138aa95aec71ef71210f06ca9b729a6ba",
+   "verify_command": "python -m cwschemes verify 485",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "24640861",
+    "seconds": 5.6,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 11,
+      "unit_rank": "23936640",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 486,
+   "old_rank": 27510947,
+   "new_rank": 25347992,
+   "recipe": "border1[border1[A4(q=11)]]",
+   "construction": "Second-order packet closure: 2 one-step borderings of the size-484 scheme (second-order A_4 packet (power 6) at q=11, one multiplication per group orbit)",
+   "root_object": "1d2a1635b35effe37051448f9f1187617c33b59f8b5fb14d7586ee56c552e7f9",
+   "verify_command": "python -m cwschemes verify 486",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "25347992",
+    "seconds": 5.7,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 11,
+      "unit_rank": "23936640",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 487,
+   "old_rank": 27960949,
+   "new_rank": 26058039,
+   "recipe": "border1[border1[border1[A4(q=11)]]]",
+   "construction": "Second-order packet closure: 3 one-step borderings of the size-484 scheme (second-order A_4 packet (power 6) at q=11, one multiplication per group orbit)",
+   "root_object": "e949f9c8369f040c34f0705b67dbc71487b3b94ac13e6bc18800da681e5e4c82",
+   "verify_command": "python -m cwschemes verify 487",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "26058039",
+    "seconds": 5.6,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 11,
+      "unit_rank": "23936640",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 488,
+   "old_rank": 28101649,
+   "new_rank": 26771008,
+   "recipe": "border1[border1[border1[border1[A4(q=11)]]]]",
+   "construction": "Second-order packet closure: 4 one-step borderings of the size-484 scheme (second-order A_4 packet (power 6) at q=11, one multiplication per group orbit)",
+   "root_object": "299eddf27ddacb0165fb082ef87d583bb711d3f7d6ed43bf226ddb3d367f3ee0",
+   "verify_command": "python -m cwschemes verify 488",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "26771008",
+    "seconds": 5.7,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 11,
+      "unit_rank": "23936640",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 489,
+   "old_rank": 28601166,
+   "new_rank": 27486905,
+   "recipe": "border1[border1[border1[border1[border1[A4(q=11)]]]]]",
+   "construction": "Second-order packet closure: 5 one-step borderings of the size-484 scheme (second-order A_4 packet (power 6) at q=11, one multiplication per group orbit)",
+   "root_object": "0b86ec56a89f00bbcbaaf46c1501fa704d7e4efc08887a6e3e27d63faacafc4c",
+   "verify_command": "python -m cwschemes verify 489",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "27486905",
+    "seconds": 5.7,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 11,
+      "unit_rank": "23936640",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 490,
+   "old_rank": 28839930,
+   "new_rank": 28205736,
+   "recipe": "border1[border1[border1[border1[border1[border1[A4(q=11)]]]]]]",
+   "construction": "Second-order packet closure: 6 one-step borderings of the size-484 scheme (second-order A_4 packet (power 6) at q=11, one multiplication per group orbit)",
+   "root_object": "0805491faf558a9a38bcfb366c85c061db51e24ab4ad824770499720c8826e1d",
+   "verify_command": "python -m cwschemes verify 490",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "28205736",
+    "seconds": 5.6,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 11,
+      "unit_rank": "23936640",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 491,
+   "old_rank": 29108287,
+   "new_rank": 28927507,
+   "recipe": "border1[border1[border1[border1[border1[border1[border1[A4(q=11)]]]]]]]",
+   "construction": "Second-order packet closure: 7 one-step borderings of the size-484 scheme (second-order A_4 packet (power 6) at q=11, one multiplication per group orbit)",
+   "root_object": "a78740cbe1faa80b9348461e23a9792620eb3cc9736dab3608b44296d07319d5",
+   "verify_command": "python -m cwschemes verify 491",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "28927507",
+    "seconds": 5.7,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 11,
+      "unit_rank": "23936640",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 561,
+   "old_rank": 40267404,
+   "new_rank": 37690718,
+   "recipe": "pad<-576:A4(q=12)",
+   "construction": "Second-order packet closure: Padding of the size-576 scheme (second-order A_4 packet (power 6) at q=12, one multiplication per group orbit)",
+   "root_object": "ca3ba8fb775992e78706014583706a098c9d3b4f07999cd43b74261de24a464e",
+   "verify_command": "python -m cwschemes verify 561",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "37690718",
+    "seconds": 5.7,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 12,
+      "unit_rank": "37690718",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 562,
+   "old_rank": 40771107,
+   "new_rank": 37690718,
+   "recipe": "pad<-576:A4(q=12)",
+   "construction": "Second-order packet closure: Padding of the size-576 scheme (second-order A_4 packet (power 6) at q=12, one multiplication per group orbit)",
+   "root_object": "c4d01d24f36190f08af3ac71ae6e026b02c66209b77b100d66226e5b27f411fe",
+   "verify_command": "python -m cwschemes verify 562",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "37690718",
+    "seconds": 5.7,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 12,
+      "unit_rank": "37690718",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 563,
+   "old_rank": 41371383,
+   "new_rank": 37690718,
+   "recipe": "pad<-576:A4(q=12)",
+   "construction": "Second-order packet closure: Padding of the size-576 scheme (second-order A_4 packet (power 6) at q=12, one multiplication per group orbit)",
+   "root_object": "dc20e73180574c167feaaab215c090f67466e9ceb96f710e4354460b60b724d2",
+   "verify_command": "python -m cwschemes verify 563",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "37690718",
+    "seconds": 5.7,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "-1/169",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 12,
+      "unit_rank": "37690718",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 576,
+   "old_rank": null,
+   "new_rank": 37690718,
+   "recipe": "A4(q=12)",
+   "construction": "Second-order A_4 packet (power 6) at q=12, one multiplication per group orbit",
+   "root_object": "f8c6100734812f1f321670250edef29a5626309263744b96eda7dca224f35bf8",
+   "verify_command": "python -m cwschemes verify 576",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "37690718",
+    "seconds": 5.7,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 12,
+      "unit_rank": "37690718",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 577,
+   "old_rank": 43091200,
+   "new_rank": 38687775,
+   "recipe": "border1[A4(q=12)]",
+   "construction": "Second-order packet closure: one-step bordering of the size-576 scheme (second-order A_4 packet (power 6) at q=12, one multiplication per group orbit)",
+   "root_object": "74dc3602208c3ddf94b180272331a868bfe0e94bf5765eeb545d6c4479d48eba",
+   "verify_command": "python -m cwschemes verify 577",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "38687775",
+    "seconds": 5.6,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 12,
+      "unit_rank": "37690718",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 578,
+   "old_rank": 43623982,
+   "new_rank": 39688294,
+   "recipe": "border1[border1[A4(q=12)]]",
+   "construction": "Second-order packet closure: 2 one-step borderings of the size-576 scheme (second-order A_4 packet (power 6) at q=12, one multiplication per group orbit)",
+   "root_object": "ce0f74e845c73a6b7fb7f04fc58d18d955ac8d611a8e3d68ffbfa2466b1bc9a7",
+   "verify_command": "python -m cwschemes verify 578",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "39688294",
+    "seconds": 5.8,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 12,
+      "unit_rank": "37690718",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 579,
+   "old_rank": 44258434,
+   "new_rank": 40692281,
+   "recipe": "border1[border1[border1[A4(q=12)]]]",
+   "construction": "Second-order packet closure: 3 one-step borderings of the size-576 scheme (second-order A_4 packet (power 6) at q=12, one multiplication per group orbit)",
+   "root_object": "2cf6a68153d9a3cf408f1bd5b8372db3014197975acb324b7417d821ed9ab436",
+   "verify_command": "python -m cwschemes verify 579",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "40692281",
+    "seconds": 5.7,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 12,
+      "unit_rank": "37690718",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 580,
+   "old_rank": 44458082,
+   "new_rank": 41699742,
+   "recipe": "border1[border1[border1[border1[A4(q=12)]]]]",
+   "construction": "Second-order packet closure: 4 one-step borderings of the size-576 scheme (second-order A_4 packet (power 6) at q=12, one multiplication per group orbit)",
+   "root_object": "9edba5a9025ace41c100c1bd93353ca9973b94636283b645f789b11f2d3836e1",
+   "verify_command": "python -m cwschemes verify 580",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "41699742",
+    "seconds": 5.6,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 12,
+      "unit_rank": "37690718",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 581,
+   "old_rank": 45149996,
+   "new_rank": 42710683,
+   "recipe": "border1[border1[border1[border1[border1[A4(q=12)]]]]]",
+   "construction": "Second-order packet closure: 5 one-step borderings of the size-576 scheme (second-order A_4 packet (power 6) at q=12, one multiplication per group orbit)",
+   "root_object": "45172afc539e92cea7ef952d4fb1654d7fd7e14b6af2b0d0722e089c4d004bd7",
+   "verify_command": "python -m cwschemes verify 581",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "42710683",
+    "seconds": 5.7,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 12,
+      "unit_rank": "37690718",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 582,
+   "old_rank": 45494845,
+   "new_rank": 43725110,
+   "recipe": "border1[border1[border1[border1[border1[border1[A4(q=12)]]]]]]",
+   "construction": "Second-order packet closure: 6 one-step borderings of the size-576 scheme (second-order A_4 packet (power 6) at q=12, one multiplication per group orbit)",
+   "root_object": "f909a91e8eb7c7a027f3bde3b3335d663c139ef7f34875aca50b3a729f22fd7d",
+   "verify_command": "python -m cwschemes verify 582",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "43725110",
+    "seconds": 5.7,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 12,
+      "unit_rank": "37690718",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 583,
+   "old_rank": 45838822,
+   "new_rank": 44743029,
+   "recipe": "border1[border1[border1[border1[border1[border1[border1[A4(q=12)]]]]]]]",
+   "construction": "Second-order packet closure: 7 one-step borderings of the size-576 scheme (second-order A_4 packet (power 6) at q=12, one multiplication per group orbit)",
+   "root_object": "43dc0b34da3d444c497ac61bcd15891dc82d1d919b12f28076979e26cbfe0eaa",
+   "verify_command": "python -m cwschemes verify 583",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "44743029",
+    "seconds": 5.7,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 12,
+      "unit_rank": "37690718",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 584,
+   "old_rank": 45851653,
+   "new_rank": 45764446,
+   "recipe": "border1[border1[border1[border1[border1[border1[border1[border1[A4(q=12)]]]]]]]]",
+   "construction": "Second-order packet closure: 8 one-step borderings of the size-576 scheme (second-order A_4 packet (power 6) at q=12, one multiplication per group orbit)",
+   "root_object": "3b6995bdbc21c9003f71f38f67a1f124fcd57f7c3b4e2c05b596f78575a62b25",
+   "verify_command": "python -m cwschemes verify 584",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "45764446",
+    "seconds": 5.8,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 12,
+      "unit_rank": "37690718",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 641,
+   "old_rank": 57929544,
+   "new_rank": 57456224,
+   "recipe": "pad<-676:A4(q=13)",
+   "construction": "Second-order packet closure: Padding of the size-676 scheme (second-order A_4 packet (power 6) at q=13, one multiplication per group orbit)",
+   "root_object": "9a18ed03df8bd9f1ca7494af26d0b1ea62998e95f2c09f826761057e92356c09",
+   "verify_command": "python -m cwschemes verify 641",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "57456224",
+    "seconds": 5.7,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 13,
+      "unit_rank": "57456224",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 642,
+   "old_rank": 58586806,
+   "new_rank": 57456224,
+   "recipe": "pad<-676:A4(q=13)",
+   "construction": "Second-order packet closure: Padding of the size-676 scheme (second-order A_4 packet (power 6) at q=13, one multiplication per group orbit)",
+   "root_object": "5fa32579e31044e609290ef3f9ff5e2c7babb0468d9dd69bbc7d335e7a0e2d38",
+   "verify_command": "python -m cwschemes verify 642",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "57456224",
+    "seconds": 5.7,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 13,
+      "unit_rank": "57456224",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 661,
+   "old_rank": 62430129,
+   "new_rank": 57456224,
+   "recipe": "pad<-676:A4(q=13)",
+   "construction": "Second-order packet closure: Padding of the size-676 scheme (second-order A_4 packet (power 6) at q=13, one multiplication per group orbit)",
+   "root_object": "7713745688b4ae6f001cb24594ab407347f0125b99bc35bb58d0a92b58bfb4a2",
+   "verify_command": "python -m cwschemes verify 661",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "57456224",
+    "seconds": 5.7,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 13,
+      "unit_rank": "57456224",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 662,
+   "old_rank": 63129142,
+   "new_rank": 57456224,
+   "recipe": "pad<-676:A4(q=13)",
+   "construction": "Second-order packet closure: Padding of the size-676 scheme (second-order A_4 packet (power 6) at q=13, one multiplication per group orbit)",
+   "root_object": "c0b001e75ab2b871c0387198cc7d960bd3cbc6ab5a874fe0de0693aeb94e6f9e",
+   "verify_command": "python -m cwschemes verify 662",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "57456224",
+    "seconds": 5.7,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "-1/196",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 13,
+      "unit_rank": "57456224",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 676,
+   "old_rank": null,
+   "new_rank": 57456224,
+   "recipe": "A4(q=13)",
+   "construction": "Second-order A_4 packet (power 6) at q=13, one multiplication per group orbit",
+   "root_object": "34b49f100a92eab3813fa38fe09db555663221398bcdb66654549b7608840d95",
+   "verify_command": "python -m cwschemes verify 676",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "57456224",
+    "seconds": 5.6,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 13,
+      "unit_rank": "57456224",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 677,
+   "old_rank": 66191557,
+   "new_rank": 58829181,
+   "recipe": "border1[A4(q=13)]",
+   "construction": "Second-order packet closure: one-step bordering of the size-676 scheme (second-order A_4 packet (power 6) at q=13, one multiplication per group orbit)",
+   "root_object": "0ccf5f93cb2202f129e55c5e74413bb043da3e4500d3d6d71a96a9dd45791ad2",
+   "verify_command": "python -m cwschemes verify 677",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "58829181",
+    "seconds": 5.7,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 13,
+      "unit_rank": "57456224",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 678,
+   "old_rank": 66924755,
+   "new_rank": 60206200,
+   "recipe": "border1[border1[A4(q=13)]]",
+   "construction": "Second-order packet closure: 2 one-step borderings of the size-676 scheme (second-order A_4 packet (power 6) at q=13, one multiplication per group orbit)",
+   "root_object": "426ab238bd9d18c65b96d0ed270899f85f57bc6505f3f356b301be0277796b66",
+   "verify_command": "python -m cwschemes verify 678",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "60206200",
+    "seconds": 5.7,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 13,
+      "unit_rank": "57456224",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 681,
+   "old_rank": 68420542,
+   "new_rank": 64361689,
+   "recipe": "border1[border1[border1[border1[border1[A4(q=13)]]]]]",
+   "construction": "Second-order packet closure: 5 one-step borderings of the size-676 scheme (second-order A_4 packet (power 6) at q=13, one multiplication per group orbit)",
+   "root_object": "bad0402aa3dede1e9e024f44a34784a0da9ac79a7dc442a5ca12d748149d8ff3",
+   "verify_command": "python -m cwschemes verify 681",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "64361689",
+    "seconds": 5.6,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 13,
+      "unit_rank": "57456224",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 685,
+   "old_rank": 70079906,
+   "new_rank": 69959573,
+   "recipe": "border1[border1[border1[border1[border1[border1[border1[border1[border1[A4(q=13)]]]]]]]]]",
+   "construction": "Second-order packet closure: 9 one-step borderings of the size-676 scheme (second-order A_4 packet (power 6) at q=13, one multiplication per group orbit)",
+   "root_object": "0164764169a97ed089c1d1ddd8becda4b91f47eb3e17d1f789565fd5dd55d29a",
+   "verify_command": "python -m cwschemes verify 685",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "69959573",
+    "seconds": 5.7,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 13,
+      "unit_rank": "57456224",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 735,
+   "old_rank": 85223653,
+   "new_rank": 85165350,
+   "recipe": "pad<-784:A4(q=14)",
+   "construction": "Second-order packet closure: Padding of the size-784 scheme (second-order A_4 packet (power 6) at q=14, one multiplication per group orbit)",
+   "root_object": "4ba8c1e11e4973bc368a3f7976206e7532712516874423129491e008a9e68824",
+   "verify_command": "python -m cwschemes verify 735",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "85165350",
+    "seconds": 5.7,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 14,
+      "unit_rank": "85165350",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 736,
+   "old_rank": 85248714,
+   "new_rank": 85165350,
+   "recipe": "pad<-784:A4(q=14)",
+   "construction": "Second-order packet closure: Padding of the size-784 scheme (second-order A_4 packet (power 6) at q=14, one multiplication per group orbit)",
+   "root_object": "fbace565b5ba34c9d9257687d22f0d8254ef15cf4d144ccbc6fe5ffe061212e8",
+   "verify_command": "python -m cwschemes verify 736",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "85165350",
+    "seconds": 5.6,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 14,
+      "unit_rank": "85165350",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 749,
+   "old_rank": 87962159,
+   "new_rank": 85165350,
+   "recipe": "pad<-784:A4(q=14)",
+   "construction": "Second-order packet closure: Padding of the size-784 scheme (second-order A_4 packet (power 6) at q=14, one multiplication per group orbit)",
+   "root_object": "6733f361b705662e7ef6957e357732ac6962cbafad5eccc96cad9c879ab91423",
+   "verify_command": "python -m cwschemes verify 749",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "85165350",
+    "seconds": 5.7,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 14,
+      "unit_rank": "85165350",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 750,
+   "old_rank": 88858911,
+   "new_rank": 85165350,
+   "recipe": "pad<-784:A4(q=14)",
+   "construction": "Second-order packet closure: Padding of the size-784 scheme (second-order A_4 packet (power 6) at q=14, one multiplication per group orbit)",
+   "root_object": "a0447658b64adcaffa19df4143c6cc10805b24ca02b9fc26a48d8faadaf6239c",
+   "verify_command": "python -m cwschemes verify 750",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "85165350",
+    "seconds": 5.7,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 14,
+      "unit_rank": "85165350",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 751,
+   "old_rank": 89927908,
+   "new_rank": 85165350,
+   "recipe": "pad<-784:A4(q=14)",
+   "construction": "Second-order packet closure: Padding of the size-784 scheme (second-order A_4 packet (power 6) at q=14, one multiplication per group orbit)",
+   "root_object": "6262ce6ad4ab780654908f6d8629c34f06a7a538c155abc01b5f3188d02fb8d7",
+   "verify_command": "python -m cwschemes verify 751",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "85165350",
+    "seconds": 5.6,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 14,
+      "unit_rank": "85165350",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 769,
+   "old_rank": 93875424,
+   "new_rank": 85165350,
+   "recipe": "pad<-784:A4(q=14)",
+   "construction": "Second-order packet closure: Padding of the size-784 scheme (second-order A_4 packet (power 6) at q=14, one multiplication per group orbit)",
+   "root_object": "d9289784d6d579d51a97d9b2202ea1bd49a149d2f19aa3905c61f21c5e25caca",
+   "verify_command": "python -m cwschemes verify 769",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "85165350",
+    "seconds": 5.7,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "-1/225",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 14,
+      "unit_rank": "85165350",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 770,
+   "old_rank": 94820814,
+   "new_rank": 85165350,
+   "recipe": "pad<-784:A4(q=14)",
+   "construction": "Second-order packet closure: Padding of the size-784 scheme (second-order A_4 packet (power 6) at q=14, one multiplication per group orbit)",
+   "root_object": "172c874c909107845e4257c86d8008be2727a709bce58d8e1c1e136caa984018",
+   "verify_command": "python -m cwschemes verify 770",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "85165350",
+    "seconds": 5.7,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 14,
+      "unit_rank": "85165350",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 784,
+   "old_rank": null,
+   "new_rank": 85165350,
+   "recipe": "A4(q=14)",
+   "construction": "Second-order A_4 packet (power 6) at q=14, one multiplication per group orbit",
+   "root_object": "d74c61f83373778ea0809e6ecee308c21c504946d6c847d941bb1fcc85f4540b",
+   "verify_command": "python -m cwschemes verify 784",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "85165350",
+    "seconds": 5.7,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 14,
+      "unit_rank": "85165350",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 785,
+   "old_rank": 98790036,
+   "new_rank": 87011671,
+   "recipe": "border1[A4(q=14)]",
+   "construction": "Second-order packet closure: one-step bordering of the size-784 scheme (second-order A_4 packet (power 6) at q=14, one multiplication per group orbit)",
+   "root_object": "8cf7745fceefa94b23ebd376ff84a1a2b18889929a530eec933b70f117a0e773",
+   "verify_command": "python -m cwschemes verify 785",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "87011671",
+    "seconds": 5.7,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 14,
+      "unit_rank": "85165350",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 786,
+   "old_rank": 99775114,
+   "new_rank": 88862702,
+   "recipe": "border1[border1[A4(q=14)]]",
+   "construction": "Second-order packet closure: 2 one-step borderings of the size-784 scheme (second-order A_4 packet (power 6) at q=14, one multiplication per group orbit)",
+   "root_object": "06293b638c5f288bca4f6db955f1fbd05aa84e43236efd1c2165f7114d4db1ec",
+   "verify_command": "python -m cwschemes verify 786",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "88862702",
+    "seconds": 5.7,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 14,
+      "unit_rank": "85165350",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 787,
+   "old_rank": 100949680,
+   "new_rank": 90718449,
+   "recipe": "border1[border1[border1[A4(q=14)]]]",
+   "construction": "Second-order packet closure: 3 one-step borderings of the size-784 scheme (second-order A_4 packet (power 6) at q=14, one multiplication per group orbit)",
+   "root_object": "dea04778872e9ca7a5da3cad403f61e4bf584f6c3fa1aa6ecd64dec050ea3752",
+   "verify_command": "python -m cwschemes verify 787",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "90718449",
+    "seconds": 5.7,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 14,
+      "unit_rank": "85165350",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 793,
+   "old_rank": 102987074,
+   "new_rank": 101952303,
+   "recipe": "border1[border1[border1[border1[border1[border1[border1[border1[border1[A4(q=14)]]]]]]]]]",
+   "construction": "Second-order packet closure: 9 one-step borderings of the size-784 scheme (second-order A_4 packet (power 6) at q=14, one multiplication per group orbit)",
+   "root_object": "d58b6bf214b268c55e1be54e079aa7c0383b0e3eb01ada48eb87e10aaadbc450",
+   "verify_command": "python -m cwschemes verify 793",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "101952303",
+    "seconds": 5.8,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 14,
+      "unit_rank": "85165350",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 794,
+   "old_rank": 103992654,
+   "new_rank": 102458202,
+   "recipe": "pad<-800:Strassen x [A4(q=10)]",
+   "construction": "Second-order packet closure: Padding of the size-800 scheme (Strassen <2;7> tensored with the size-400 scheme (second-order A_4 packet (power 6) at q=10, one multiplication per group orbit))",
+   "root_object": "a8113c95754b08edf616a17f69c69a44f638b061e893cb8affc4b2ad0fd05051",
+   "verify_command": "python -m cwschemes verify 794",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "102458202",
+    "seconds": 5.8,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 10,
+      "unit_rank": "14636886",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 795,
+   "old_rank": 105190457,
+   "new_rank": 102458202,
+   "recipe": "pad<-800:Strassen x [A4(q=10)]",
+   "construction": "Second-order packet closure: Padding of the size-800 scheme (Strassen <2;7> tensored with the size-400 scheme (second-order A_4 packet (power 6) at q=10, one multiplication per group orbit))",
+   "root_object": "293f1caa31764f10777123e92b451c1fa705529bd020cc6e4052cd6bc1be1bb4",
+   "verify_command": "python -m cwschemes verify 795",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "102458202",
+    "seconds": 5.7,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 10,
+      "unit_rank": "14636886",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 800,
+   "old_rank": null,
+   "new_rank": 102458202,
+   "recipe": "Strassen x [A4(q=10)]",
+   "construction": "Second-order packet closure: Strassen <2;7> tensored with the size-400 scheme (second-order A_4 packet (power 6) at q=10, one multiplication per group orbit)",
+   "root_object": "7380a903c0c1cec206e636c020b056099b9698006ca0f17a229384342f2bf661",
+   "verify_command": "python -m cwschemes verify 800",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "102458202",
+    "seconds": 5.7,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 10,
+      "unit_rank": "14636886",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 801,
+   "old_rank": 107300096,
+   "new_rank": 104380603,
+   "recipe": "border1[Strassen x [A4(q=10)]]",
+   "construction": "Second-order packet closure: one-step bordering of the size-800 scheme (Strassen <2;7> tensored with the size-400 scheme (second-order A_4 packet (power 6) at q=10, one multiplication per group orbit))",
+   "root_object": "e6a474aeb6a9217a6d29c8040393af817471c83138c827e74092eb9fc93e4a96",
+   "verify_command": "python -m cwschemes verify 801",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "104380603",
+    "seconds": 5.7,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 10,
+      "unit_rank": "14636886",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 845,
+   "old_rank": 123535841,
+   "new_rank": 123181056,
+   "recipe": "pad<-900:A4(q=15)",
+   "construction": "Second-order packet closure: Padding of the size-900 scheme (second-order A_4 packet (power 6) at q=15, one multiplication per group orbit)",
+   "root_object": "e6035e745f09bb8b4ba69b3d1cb5ac10440137955b3989267c7907d699910a56",
+   "verify_command": "python -m cwschemes verify 845",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "123181056",
+    "seconds": 5.7,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 15,
+      "unit_rank": "123181056",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 846,
+   "old_rank": 124233023,
+   "new_rank": 123181056,
+   "recipe": "pad<-900:A4(q=15)",
+   "construction": "Second-order packet closure: Padding of the size-900 scheme (second-order A_4 packet (power 6) at q=15, one multiplication per group orbit)",
+   "root_object": "e1519d5d63e0db6e4ca39df1caade501e117059915ca6876b00009ef39d7b272",
+   "verify_command": "python -m cwschemes verify 846",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "123181056",
+    "seconds": 5.8,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 15,
+      "unit_rank": "123181056",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 847,
+   "old_rank": 124969649,
+   "new_rank": 123181056,
+   "recipe": "pad<-900:A4(q=15)",
+   "construction": "Second-order packet closure: Padding of the size-900 scheme (second-order A_4 packet (power 6) at q=15, one multiplication per group orbit)",
+   "root_object": "10bc6a1961030371977bbdb0161fdd458317e12031b71a2888230a5abdadf0c9",
+   "verify_command": "python -m cwschemes verify 847",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "123181056",
+    "seconds": 5.8,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 15,
+      "unit_rank": "123181056",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 848,
+   "old_rank": 124989468,
+   "new_rank": 123181056,
+   "recipe": "pad<-900:A4(q=15)",
+   "construction": "Second-order packet closure: Padding of the size-900 scheme (second-order A_4 packet (power 6) at q=15, one multiplication per group orbit)",
+   "root_object": "4b4429d20d754aef68abc2af14ad96134fe46b73cbc461112f0994ac3e2abb50",
+   "verify_command": "python -m cwschemes verify 848",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "123181056",
+    "seconds": 5.7,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 15,
+      "unit_rank": "123181056",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 865,
+   "old_rank": 129835088,
+   "new_rank": 123181056,
+   "recipe": "pad<-900:A4(q=15)",
+   "construction": "Second-order packet closure: Padding of the size-900 scheme (second-order A_4 packet (power 6) at q=15, one multiplication per group orbit)",
+   "root_object": "1d8898845c2a1fd2c69b48307f97d279a78ac51b53985ce7a05ec5c0d6d1742d",
+   "verify_command": "python -m cwschemes verify 865",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "123181056",
+    "seconds": 5.7,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 15,
+      "unit_rank": "123181056",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 866,
+   "old_rank": 131030846,
+   "new_rank": 123181056,
+   "recipe": "pad<-900:A4(q=15)",
+   "construction": "Second-order packet closure: Padding of the size-900 scheme (second-order A_4 packet (power 6) at q=15, one multiplication per group orbit)",
+   "root_object": "8b3228e1628f72593199b831ef15b928f6d3d32260e2e4edad3e2134f7ce39ea",
+   "verify_command": "python -m cwschemes verify 866",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "123181056",
+    "seconds": 5.8,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 15,
+      "unit_rank": "123181056",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 885,
+   "old_rank": 137466953,
+   "new_rank": 123181056,
+   "recipe": "pad<-900:A4(q=15)",
+   "construction": "Second-order packet closure: Padding of the size-900 scheme (second-order A_4 packet (power 6) at q=15, one multiplication per group orbit)",
+   "root_object": "82dc8a0ee0f8639a59ed36a49e399c09e0dac76f9df58215184d9cd7c8b4fbbe",
+   "verify_command": "python -m cwschemes verify 885",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "123181056",
+    "seconds": 5.7,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 15,
+      "unit_rank": "123181056",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 886,
+   "old_rank": 138718800,
+   "new_rank": 123181056,
+   "recipe": "pad<-900:A4(q=15)",
+   "construction": "Second-order packet closure: Padding of the size-900 scheme (second-order A_4 packet (power 6) at q=15, one multiplication per group orbit)",
+   "root_object": "ac228c41229ec0cdc022415039f682ed55c55b3d70296301047f8d0421dc60bc",
+   "verify_command": "python -m cwschemes verify 886",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "123181056",
+    "seconds": 5.8,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 15,
+      "unit_rank": "123181056",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 900,
+   "old_rank": null,
+   "new_rank": 123181056,
+   "recipe": "A4(q=15)",
+   "construction": "Second-order A_4 packet (power 6) at q=15, one multiplication per group orbit",
+   "root_object": "339ec9381b4bdb413b0ceaa1c93457e9ef6d41b5e0b6158b8443f97f7787a6be",
+   "verify_command": "python -m cwschemes verify 900",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "123181056",
+    "seconds": 5.8,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 15,
+      "unit_rank": "123181056",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 901,
+   "old_rank": 143781021,
+   "new_rank": 125613757,
+   "recipe": "border1[A4(q=15)]",
+   "construction": "Second-order packet closure: one-step bordering of the size-900 scheme (second-order A_4 packet (power 6) at q=15, one multiplication per group orbit)",
+   "root_object": "61b9db00b711a313cc216ba59217a484fe1f72a69f21d7ed8bd0a8bc65b0863d",
+   "verify_command": "python -m cwschemes verify 901",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "125613757",
+    "seconds": 5.7,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 15,
+      "unit_rank": "123181056",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 902,
+   "old_rank": 145078474,
+   "new_rank": 128051864,
+   "recipe": "border1[border1[A4(q=15)]]",
+   "construction": "Second-order packet closure: 2 one-step borderings of the size-900 scheme (second-order A_4 packet (power 6) at q=15, one multiplication per group orbit)",
+   "root_object": "68a60259f570f83b833c2567ac2b78181286e1fef3351f1ccff529b18ffece3e",
+   "verify_command": "python -m cwschemes verify 902",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "128051864",
+    "seconds": 5.7,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 15,
+      "unit_rank": "123181056",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 903,
+   "old_rank": 146622190,
+   "new_rank": 130495383,
+   "recipe": "border1[border1[border1[A4(q=15)]]]",
+   "construction": "Second-order packet closure: 3 one-step borderings of the size-900 scheme (second-order A_4 packet (power 6) at q=15, one multiplication per group orbit)",
+   "root_object": "5e8a20207099d93662891259dfe2a191a77d114db281d0153d106a427390821e",
+   "verify_command": "python -m cwschemes verify 903",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "130495383",
+    "seconds": 5.7,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 15,
+      "unit_rank": "123181056",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 904,
+   "old_rank": 147091219,
+   "new_rank": 132944320,
+   "recipe": "border1[border1[border1[border1[A4(q=15)]]]]",
+   "construction": "Second-order packet closure: 4 one-step borderings of the size-900 scheme (second-order A_4 packet (power 6) at q=15, one multiplication per group orbit)",
+   "root_object": "dc22bbc0ffb127df4cd805c206ddd235443a46b733b40e31e66cc59c8a0a5efd",
+   "verify_command": "python -m cwschemes verify 904",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "132944320",
+    "seconds": 5.6,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 15,
+      "unit_rank": "123181056",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 953,
+   "old_rank": 167967186,
+   "new_rank": 167556480,
+   "recipe": "pad<-968:Strassen x [A4(q=11)]",
+   "construction": "Second-order packet closure: Padding of the size-968 scheme (Strassen <2;7> tensored with the size-484 scheme (second-order A_4 packet (power 6) at q=11, one multiplication per group orbit))",
+   "root_object": "ebb55d6aae286a5636222aa6712fb5c3dc2214a9929bd3e2691ba99f81699573",
+   "verify_command": "python -m cwschemes verify 953",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "167556480",
+    "seconds": 5.7,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 11,
+      "unit_rank": "23936640",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 961,
+   "old_rank": 171543924,
+   "new_rank": 167556480,
+   "recipe": "pad<-968:Strassen x [A4(q=11)]",
+   "construction": "Second-order packet closure: Padding of the size-968 scheme (Strassen <2;7> tensored with the size-484 scheme (second-order A_4 packet (power 6) at q=11, one multiplication per group orbit))",
+   "root_object": "5a5fbdb99bad9bceeb2da37586fffa143559c0148b02e1cb9fcc06952a36e02d",
+   "verify_command": "python -m cwschemes verify 961",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "167556480",
+    "seconds": 5.7,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 11,
+      "unit_rank": "23936640",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 962,
+   "old_rank": 173019426,
+   "new_rank": 167556480,
+   "recipe": "pad<-968:Strassen x [A4(q=11)]",
+   "construction": "Second-order packet closure: Padding of the size-968 scheme (Strassen <2;7> tensored with the size-484 scheme (second-order A_4 packet (power 6) at q=11, one multiplication per group orbit))",
+   "root_object": "587b664500d20eed9637a61db94b627491d61514ec190dd3bb252a1851bbbafb",
+   "verify_command": "python -m cwschemes verify 962",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "167556480",
+    "seconds": 5.7,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 11,
+      "unit_rank": "23936640",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 963,
+   "old_rank": 174773075,
+   "new_rank": 167556480,
+   "recipe": "pad<-968:Strassen x [A4(q=11)]",
+   "construction": "Second-order packet closure: Padding of the size-968 scheme (Strassen <2;7> tensored with the size-484 scheme (second-order A_4 packet (power 6) at q=11, one multiplication per group orbit))",
+   "root_object": "f7b1b3132a84af65347f14e6171830388e3f26765252938cf601d61ddcf5b699",
+   "verify_command": "python -m cwschemes verify 963",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "167556480",
+    "seconds": 5.7,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 11,
+      "unit_rank": "23936640",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 964,
+   "old_rank": 175298509,
+   "new_rank": 167556480,
+   "recipe": "pad<-968:Strassen x [A4(q=11)]",
+   "construction": "Second-order packet closure: Padding of the size-968 scheme (Strassen <2;7> tensored with the size-484 scheme (second-order A_4 packet (power 6) at q=11, one multiplication per group orbit))",
+   "root_object": "022068d01cb12a159e8b902852f4e5fff085b618f7e31a14b1200f89f363a1ef",
+   "verify_command": "python -m cwschemes verify 964",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "167556480",
+    "seconds": 5.7,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 11,
+      "unit_rank": "23936640",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 965,
+   "old_rank": 177207286,
+   "new_rank": 167556480,
+   "recipe": "pad<-968:Strassen x [A4(q=11)]",
+   "construction": "Second-order packet closure: Padding of the size-968 scheme (Strassen <2;7> tensored with the size-484 scheme (second-order A_4 packet (power 6) at q=11, one multiplication per group orbit))",
+   "root_object": "0624f2f51c415a5b30d500cd99eda1e1b26ff4dd18af770cb25c95188b0b29d6",
+   "verify_command": "python -m cwschemes verify 965",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "167556480",
+    "seconds": 5.6,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 11,
+      "unit_rank": "23936640",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 968,
+   "old_rank": null,
+   "new_rank": 167556480,
+   "recipe": "Strassen x [A4(q=11)]",
+   "construction": "Second-order packet closure: Strassen <2;7> tensored with the size-484 scheme (second-order A_4 packet (power 6) at q=11, one multiplication per group orbit)",
+   "root_object": "0525d828445ad8cffb7b119328c1a49b0b1173e7b3074af5942718bfccc7f55b",
+   "verify_command": "python -m cwschemes verify 968",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "167556480",
+    "seconds": 5.6,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 11,
+      "unit_rank": "23936640",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 969,
+   "old_rank": 180065374,
+   "new_rank": 170370457,
+   "recipe": "border1[Strassen x [A4(q=11)]]",
+   "construction": "Second-order packet closure: one-step bordering of the size-968 scheme (Strassen <2;7> tensored with the size-484 scheme (second-order A_4 packet (power 6) at q=11, one multiplication per group orbit))",
+   "root_object": "8fd4a82cf127efb54ca7461fe5c4e623bc1c7ba201717422b33882f06fa03741",
+   "verify_command": "python -m cwschemes verify 969",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "170370457",
+    "seconds": 5.7,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 11,
+      "unit_rank": "23936640",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 970,
+   "old_rank": 181565954,
+   "new_rank": 172486027,
+   "recipe": "Strassen x [border1[A4(q=11)]]",
+   "construction": "Second-order packet closure: Strassen <2;7> tensored with the size-485 scheme (one-step bordering of the size-484 scheme (second-order A_4 packet (power 6) at q=11, one multiplication per group orbit))",
+   "root_object": "821e96b35382b548cb11e1e78948a79fecfd5834b0c6b88fd3dc8f3b7ed4f193",
+   "verify_command": "python -m cwschemes verify 970",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "172486027",
+    "seconds": 5.6,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 11,
+      "unit_rank": "23936640",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 989,
+   "old_rank": 186985307,
+   "new_rank": 174356590,
+   "recipe": "pad<-1024:A4(q=16)",
+   "construction": "Second-order packet closure: Padding of the size-1,024 scheme (second-order A_4 packet (power 6) at q=16, one multiplication per group orbit)",
+   "root_object": "06c2afc32498c2e8f5ca1dd022676bef125f1fa7e61f7083aab31471e7d9a6be",
+   "verify_command": "python -m cwschemes verify 989",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "174356590",
+    "seconds": 5.7,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 16,
+      "unit_rank": "174356590",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 990,
+   "old_rank": 188547699,
+   "new_rank": 174356590,
+   "recipe": "pad<-1024:A4(q=16)",
+   "construction": "Second-order packet closure: Padding of the size-1,024 scheme (second-order A_4 packet (power 6) at q=16, one multiplication per group orbit)",
+   "root_object": "12f4dccdd013420da36aca19544e77d6f7b9da184e9923ac95ba1700ed989299",
+   "verify_command": "python -m cwschemes verify 990",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "174356590",
+    "seconds": 5.7,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 16,
+      "unit_rank": "174356590",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 991,
+   "old_rank": 190406190,
+   "new_rank": 174356590,
+   "recipe": "pad<-1024:A4(q=16)",
+   "construction": "Second-order packet closure: Padding of the size-1,024 scheme (second-order A_4 packet (power 6) at q=16, one multiplication per group orbit)",
+   "root_object": "57c181f5bb3832b103d5e9cb40b7b3a754c2c3f09ea3fd4cfadf139e6d498954",
+   "verify_command": "python -m cwschemes verify 991",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "174356590",
+    "seconds": 5.6,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "16/289",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 16,
+      "unit_rank": "174356590",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 993,
+   "old_rank": 192983798,
+   "new_rank": 174356590,
+   "recipe": "pad<-1024:A4(q=16)",
+   "construction": "Second-order packet closure: Padding of the size-1,024 scheme (second-order A_4 packet (power 6) at q=16, one multiplication per group orbit)",
+   "root_object": "efd40a0e568d87b2ea0d6e3d53af8efcef542a4d30812aa08b49e7f4e1fe10df",
+   "verify_command": "python -m cwschemes verify 993",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "174356590",
+    "seconds": 5.7,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 16,
+      "unit_rank": "174356590",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 1009,
+   "old_rank": 196682652,
+   "new_rank": 174356590,
+   "recipe": "pad<-1024:A4(q=16)",
+   "construction": "Second-order packet closure: Padding of the size-1,024 scheme (second-order A_4 packet (power 6) at q=16, one multiplication per group orbit)",
+   "root_object": "a345a22f7beedea34abffa7c7e0d99b264390491c14e8f23d1c12cebff1e9754",
+   "verify_command": "python -m cwschemes verify 1009",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "174356590",
+    "seconds": 5.7,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 16,
+      "unit_rank": "174356590",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 1010,
+   "old_rank": 198309042,
+   "new_rank": 174356590,
+   "recipe": "pad<-1024:A4(q=16)",
+   "construction": "Second-order packet closure: Padding of the size-1,024 scheme (second-order A_4 packet (power 6) at q=16, one multiplication per group orbit)",
+   "root_object": "0d334e997077636d1364792de33667091871fbf567c188ee1ac17d23bd44fcd3",
+   "verify_command": "python -m cwschemes verify 1010",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "174356590",
+    "seconds": 5.7,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 16,
+      "unit_rank": "174356590",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 1024,
+   "old_rank": 198674072,
+   "new_rank": 174356590,
+   "recipe": "A4(q=16)",
+   "construction": "Second-order A_4 packet (power 6) at q=16, one multiplication per group orbit",
+   "root_object": "bd09946819f0096be6eca3d5324202de8d4a011a014d72e9136ebfdf695afcf7",
+   "verify_command": "python -m cwschemes verify 1024",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "174356590",
+    "seconds": 5.7,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 16,
+      "unit_rank": "174356590",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 1370,
+   "old_rank": 458311287,
+   "new_rank": 444086400,
+   "recipe": "pad<-1444:A4(q=19)",
+   "construction": "Second-order packet closure: Padding of the size-1,444 scheme (second-order A_4 packet (power 6) at q=19, one multiplication per group orbit)",
+   "root_object": "12e35b12a3ebe183af66aee3aaa476577fb4c2fd8216df301b112209c9e03c67",
+   "verify_command": "python -m cwschemes verify 1370",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "444086400",
+    "seconds": 5.8,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 19,
+      "unit_rank": "444086400",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 1372,
+   "old_rank": 458311287,
+   "new_rank": 444086400,
+   "recipe": "pad<-1444:A4(q=19)",
+   "construction": "Second-order packet closure: Padding of the size-1,444 scheme (second-order A_4 packet (power 6) at q=19, one multiplication per group orbit)",
+   "root_object": "257f950da3cfb4067b7a94dabd73daf6d06d7cf1a036690f4670538ee2a1f6ee",
+   "verify_command": "python -m cwschemes verify 1372",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "444086400",
+    "seconds": 5.6,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 19,
+      "unit_rank": "444086400",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 1444,
+   "old_rank": null,
+   "new_rank": 444086400,
+   "recipe": "A4(q=19)",
+   "construction": "Second-order A_4 packet (power 6) at q=19, one multiplication per group orbit",
+   "root_object": "e5141da0aaab281fa8dde43ebe73ef58439e72a43ce05c5f1ec9716926586cac",
+   "verify_command": "python -m cwschemes verify 1444",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "444086400",
+    "seconds": 5.7,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 19,
+      "unit_rank": "444086400",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 1458,
+   "old_rank": 485243046,
+   "new_rank": 463983100,
+   "recipe": "S3xS3(q=9)",
+   "construction": "Second-order S_3 x S_3 packet (power 9) at q=9, one multiplication per group orbit",
+   "root_object": "4254b87009a4acbb1a1e367d87c3bb1ad3ed11f1684d2bc0cd199e9fff684e32",
+   "verify_command": "python -m cwschemes verify 1458",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "463983100",
+    "seconds": 19.5,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-s3s3_0-dc3dd41094783396.json",
+      "q": 9,
+      "unit_rank": "463983100",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 29190,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 61137072.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 2000,
+   "old_rank": 1090629840,
+   "new_rank": 1033642742,
+   "recipe": "S3xS3(q=10)",
+   "construction": "Second-order S_3 x S_3 packet (power 9) at q=10, one multiplication per group orbit",
+   "root_object": "5687af2dfcf04b0f0c1f6fc0032120c38a3ec754848638e043ed990278768a9e",
+   "verify_command": "python -m cwschemes verify 2000",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "1033642742",
+    "seconds": 19.2,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-s3s3_0-dc3dd41094783396.json",
+      "q": 10,
+      "unit_rank": "1033642742",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 29190,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 61137072.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 2025,
+   "old_rank": 1303338368,
+   "new_rank": 1220496130,
+   "recipe": "pad<-2048:Strassen x [A4(q=16)]",
+   "construction": "Second-order packet closure: Padding of the size-2,048 scheme (Strassen <2;7> tensored with the size-1,024 scheme (second-order A_4 packet (power 6) at q=16, one multiplication per group orbit))",
+   "root_object": "ee43241ba49fffce49790355c0e321b583b2df0ed49c35b39b3e799e57172148",
+   "verify_command": "python -m cwschemes verify 2025",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "1220496130",
+    "seconds": 5.7,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 16,
+      "unit_rank": "174356590",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 2048,
+   "old_rank": 1303338368,
+   "new_rank": 1220496130,
+   "recipe": "Strassen x [A4(q=16)]",
+   "construction": "Second-order packet closure: Strassen <2;7> tensored with the size-1,024 scheme (second-order A_4 packet (power 6) at q=16, one multiplication per group orbit)",
+   "root_object": "d5338e3467b85f63f6aae2aaa1176d0b3ff3fa7690ad31e82e02a453a942bccf",
+   "verify_command": "python -m cwschemes verify 2048",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "1220496130",
+    "seconds": 5.7,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 16,
+      "unit_rank": "174356590",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 2662,
+   "old_rank": 2288780087,
+   "new_rank": 2154762192,
+   "recipe": "S3xS3(q=11)",
+   "construction": "Second-order S_3 x S_3 packet (power 9) at q=11, one multiplication per group orbit",
+   "root_object": "737f07a00b95a57fc31cd6571570e869011a1996c7a2538eafe3412e86076db5",
+   "verify_command": "python -m cwschemes verify 2662",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "2154762192",
+    "seconds": 19.7,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-s3s3_0-dc3dd41094783396.json",
+      "q": 11,
+      "unit_rank": "2154762192",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 29190,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 61137072.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 2916,
+   "old_rank": 3235458492,
+   "new_rank": 3122132608,
+   "recipe": "A4(q=27)",
+   "construction": "Second-order A_4 packet (power 6) at q=27, one multiplication per group orbit",
+   "root_object": "5f437a87218f946741c7a7fe59da609d177467e6eb315a751dc247cee0f50e18",
+   "verify_command": "python -m cwschemes verify 2916",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "3122132608",
+    "seconds": 5.8,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-a4-8b20dcf4a2b7a6b9.json",
+      "q": 27,
+      "unit_rank": "3122132608",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 11958,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 790500.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 3456,
+   "old_rank": 4534165500,
+   "new_rank": 4246610030,
+   "recipe": "S3xS3(q=12)",
+   "construction": "Second-order S_3 x S_3 packet (power 9) at q=12, one multiplication per group orbit",
+   "root_object": "4c88d1810bc5f830d6b087f3725c2c921e99151cc894fffd106c2c4986981b85",
+   "verify_command": "python -m cwschemes verify 3456",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "4246610030",
+    "seconds": 19.5,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-s3s3_0-dc3dd41094783396.json",
+      "q": 12,
+      "unit_rank": "4246610030",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 29190,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 61137072.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 4000,
+   "old_rank": 7373878600,
+   "new_rank": 7235499194,
+   "recipe": "Strassen x [S3xS3(q=10)]",
+   "construction": "Second-order packet closure: Strassen <2;7> tensored with the size-2,000 scheme (second-order S_3 x S_3 packet (power 9) at q=10, one multiplication per group orbit)",
+   "root_object": "549726aa8c6a779743460ea6be4e90dbdb55b9dbd7a179628adf5964431b538b",
+   "verify_command": "python -m cwschemes verify 4000",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "7235499194",
+    "seconds": 19.4,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-s3s3_0-dc3dd41094783396.json",
+      "q": 10,
+      "unit_rank": "1033642742",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 29190,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 61137072.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 4096,
+   "old_rank": 8551471812,
+   "new_rank": 7976102988,
+   "recipe": "pad<-4394:S3xS3(q=13)",
+   "construction": "Second-order packet closure: Padding of the size-4,394 scheme (second-order S_3 x S_3 packet (power 9) at q=13, one multiplication per group orbit)",
+   "root_object": "837c5bf48333c1936f4ef51de9fc62c41b629e85b40964dea8b74f811fe57489",
+   "verify_command": "python -m cwschemes verify 4096",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "7976102988",
+    "seconds": 19.3,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-s3s3_0-dc3dd41094783396.json",
+      "q": 13,
+      "unit_rank": "7976102988",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 29190,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 61137072.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 4394,
+   "old_rank": 8551471812,
+   "new_rank": 7976102988,
+   "recipe": "S3xS3(q=13)",
+   "construction": "Second-order S_3 x S_3 packet (power 9) at q=13, one multiplication per group orbit",
+   "root_object": "bd665980d592074824be3fdf05b079ca14909657af73157f9ba0723b89b66622",
+   "verify_command": "python -m cwschemes verify 4394",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "7976102988",
+    "seconds": 19.6,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-s3s3_0-dc3dd41094783396.json",
+      "q": 13,
+      "unit_rank": "7976102988",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 29190,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 61137072.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 5324,
+   "old_rank": 15457832516,
+   "new_rank": 14369200350,
+   "recipe": "pad<-5488:S3xS3(q=14)",
+   "construction": "Second-order packet closure: Padding of the size-5,488 scheme (second-order S_3 x S_3 packet (power 9) at q=14, one multiplication per group orbit)",
+   "root_object": "e5f00963229bb29cd70bfe646a35489f457c81e5bd2ac4cb2bb02f3c89cb08d2",
+   "verify_command": "python -m cwschemes verify 5324",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "14369200350",
+    "seconds": 19.2,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-s3s3_0-dc3dd41094783396.json",
+      "q": 14,
+      "unit_rank": "14369200350",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 29190,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 61137072.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 5488,
+   "old_rank": 15457832516,
+   "new_rank": 14369200350,
+   "recipe": "S3xS3(q=14)",
+   "construction": "Second-order S_3 x S_3 packet (power 9) at q=14, one multiplication per group orbit",
+   "root_object": "32b593b1c9c035e10f6bfd22cf9fce717ec7f255c9b1c557250d7b7a86959b34",
+   "verify_command": "python -m cwschemes verify 5488",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "14369200350",
+    "seconds": 19.3,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-s3s3_0-dc3dd41094783396.json",
+      "q": 14,
+      "unit_rank": "14369200350",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 29190,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 61137072.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 6750,
+   "old_rank": 26925758085,
+   "new_rank": 24959185152,
+   "recipe": "S3xS3(q=15)",
+   "construction": "Second-order S_3 x S_3 packet (power 9) at q=15, one multiplication per group orbit",
+   "root_object": "b6224dbb0824a9e90f270e6553c35de76fc6409eade82a2d253c65075bbdef3b",
+   "verify_command": "python -m cwschemes verify 6750",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "24959185152",
+    "seconds": 19.5,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-s3s3_0-dc3dd41094783396.json",
+      "q": 15,
+      "unit_rank": "24959185152",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 29190,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 61137072.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 6912,
+   "old_rank": 31354515936,
+   "new_rank": 29726270210,
+   "recipe": "Strassen x [S3xS3(q=12)]",
+   "construction": "Second-order packet closure: Strassen <2;7> tensored with the size-3,456 scheme (second-order S_3 x S_3 packet (power 9) at q=12, one multiplication per group orbit)",
+   "root_object": "61604466da22139c97cbbd007be3d16a99c71bb03d25f675573f9bdf709170c0",
+   "verify_command": "python -m cwschemes verify 6912",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "29726270210",
+    "seconds": 19.5,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-s3s3_0-dc3dd41094783396.json",
+      "q": 12,
+      "unit_rank": "4246610030",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 29190,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 61137072.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 8192,
+   "old_rank": 45396170352,
+   "new_rank": 41980312822,
+   "recipe": "S3xS3(q=16)",
+   "construction": "Second-order S_3 x S_3 packet (power 9) at q=16, one multiplication per group orbit",
+   "root_object": "0006d1946ad8fb51a8d2d89914f8899a30218dd9566d222bdd31e875f24eca08",
+   "verify_command": "python -m cwschemes verify 8192",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "41980312822",
+    "seconds": 19.6,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-s3s3_0-dc3dd41094783396.json",
+      "q": 16,
+      "unit_rank": "41980312822",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 29190,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 61137072.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 9826,
+   "old_rank": 74352302450,
+   "new_rank": 68616517500,
+   "recipe": "S3xS3(q=17)",
+   "construction": "Second-order S_3 x S_3 packet (power 9) at q=17, one multiplication per group orbit",
+   "root_object": "72d1037b43c70a7d3c157089b16e495c01b643ee3eb2b30de91b0d772c2dce32",
+   "verify_command": "python -m cwschemes verify 9826",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "68616517500",
+    "seconds": 19.8,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-s3s3_0-dc3dd41094783396.json",
+      "q": 17,
+      "unit_rank": "68616517500",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 29190,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 61137072.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 10976,
+   "old_rank": 108204827612,
+   "new_rank": 100308919200,
+   "recipe": "<4;48> x 6 Z4-8-units(q=14)",
+   "construction": "<4;48> outer with six eight-product Z4 units (32-row support, q=14, odd input character)",
+   "root_object": "6ea8af0986c77f7710120ab1435a3c0c43d251cb24de8e42f4a9b7ec974f87af",
+   "verify_command": "python -m cwschemes verify 10976",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "100308919200",
+    "seconds": 102.8,
+    "coefficient_queries": [
+     "-1/7529536",
+     "0",
+     "0",
+     "0",
+     "0",
+     "-75542625/481890304"
+    ],
+    "z4_units": [
+     {
+      "q": 14,
+      "unit_rank": "16718153200",
+      "support_rows": 32,
+      "row_orbits": 8,
+      "kept_patterns": 2091,
+      "counts": "orbit unranking = character-weighted Burnside = closed form",
+      "exact_packet_entries": {
+       "samples": 4,
+       "mismatches": 0,
+       "passed": true
+      },
+      "orbit_lemma": {
+       "checks": 4,
+       "passed": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 11664,
+   "old_rank": 118666666152,
+   "new_rank": 109316156518,
+   "recipe": "S3xS3(q=18)",
+   "construction": "Second-order S_3 x S_3 packet (power 9) at q=18, one multiplication per group orbit",
+   "root_object": "ed7a2ccde5d8aee85d32a33d58d38e510a0a8ad5679695b0c52d9c5808c701b8",
+   "verify_command": "python -m cwschemes verify 11664",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "109316156518",
+    "seconds": 19.7,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-s3s3_0-dc3dd41094783396.json",
+      "q": 18,
+      "unit_rank": "109316156518",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 29190,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 61137072.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 13500,
+   "old_rank": 185034820611,
+   "new_rank": 170185144400,
+   "recipe": "pad<-13718:S3xS3(q=19)",
+   "construction": "Second-order packet closure: Padding of the size-13,718 scheme (second-order S_3 x S_3 packet (power 9) at q=19, one multiplication per group orbit)",
+   "root_object": "83d916568969d6a7deec6f6f0df9bfb93e6ec9ae4ee67a5d057628974e4d113b",
+   "verify_command": "python -m cwschemes verify 13500",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "170185144400",
+    "seconds": 19.6,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-s3s3_0-dc3dd41094783396.json",
+      "q": 19,
+      "unit_rank": "170185144400",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 29190,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 61137072.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 13718,
+   "old_rank": 185034820611,
+   "new_rank": 170185144400,
+   "recipe": "S3xS3(q=19)",
+   "construction": "Second-order S_3 x S_3 packet (power 9) at q=19, one multiplication per group orbit",
+   "root_object": "f101a43885e9b4fb4626cda6539a25efd6601a1b30e08ea8bacbc04e8d5d9772",
+   "verify_command": "python -m cwschemes verify 13718",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "170185144400",
+    "seconds": 19.7,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-s3s3_0-dc3dd41094783396.json",
+      "q": 19,
+      "unit_rank": "170185144400",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 29190,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 61137072.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 16000,
+   "old_rank": 282511299380,
+   "new_rank": 259472279262,
+   "recipe": "S3xS3(q=20)",
+   "construction": "Second-order S_3 x S_3 packet (power 9) at q=20, one multiplication per group orbit",
+   "root_object": "00f342a877320f146fe3e6764783fee205f82ba46ab858efd6f7a6b26e2bc269",
+   "verify_command": "python -m cwschemes verify 16000",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "259472279262",
+    "seconds": 19.8,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-s3s3_0-dc3dd41094783396.json",
+      "q": 20,
+      "unit_rank": "259472279262",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 29190,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 61137072.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 16384,
+   "old_rank": 317773192464,
+   "new_rank": 291745663488,
+   "recipe": "<4;48> x 6 Z4-8-units(q=16)",
+   "construction": "<4;48> outer with six eight-product Z4 units (32-row support, q=16, odd input character)",
+   "root_object": "9f5e3576284c71792ce70190f1cfb606f274bced8267f94255d76d070bdc1afe",
+   "verify_command": "python -m cwschemes verify 16384",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "291745663488",
+    "seconds": 0.8,
+    "coefficient_queries": [
+     "-1/16777216",
+     "0",
+     "0",
+     "0",
+     "0",
+     "-165405971/1073741824"
+    ],
+    "z4_units": [
+     {
+      "q": 16,
+      "unit_rank": "48624277248",
+      "support_rows": 32,
+      "row_orbits": 8,
+      "kept_patterns": 2091,
+      "counts": "orbit unranking = character-weighted Burnside = closed form",
+      "exact_packet_entries": {
+       "samples": 4,
+       "mismatches": 0,
+       "passed": true
+      },
+      "orbit_lemma": {
+       "checks": 4,
+       "passed": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 32768,
+   "old_rank": 2179016176896,
+   "new_rank": 2042219644416,
+   "recipe": "<8;336> x 42 Z4-8-units(q=16)",
+   "construction": "<8;336> = Strassen x <4;48> outer with 42 eight-product Z4 units (32-row support, q=16, odd input character)",
+   "root_object": "4f56eec09e230e26b44ab93fe1978189f2484bc1d82c8bfdfd3015203a32c7d4",
+   "verify_command": "python -m cwschemes verify 32768",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "2042219644416",
+    "seconds": 0.8,
+    "coefficient_queries": [
+     "-1/16777216",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "z4_units": [
+     {
+      "q": 16,
+      "unit_rank": "48624277248",
+      "support_rows": 32,
+      "row_orbits": 8,
+      "kept_patterns": 2091,
+      "counts": "orbit unranking = character-weighted Burnside = closed form",
+      "exact_packet_entries": {
+       "samples": 4,
+       "mismatches": 0,
+       "passed": true
+      },
+      "orbit_lemma": {
+       "checks": 4,
+       "passed": true
+      }
+     }
+    ]
+   }
+  },
+  {
+   "n": 65536,
+   "old_rank": 14329410937002,
+   "new_rank": 13298526769110,
+   "recipe": "S3xS3(q=32)",
+   "construction": "Second-order S_3 x S_3 packet (power 9) at q=32, one multiplication per group orbit",
+   "root_object": "0c20798ba02d40882f96aac074789a70a9491a7f222241308a2a8e3959f03ebc",
+   "verify_command": "python -m cwschemes verify 65536",
+   "verify_outcome": "passed",
+   "verify": {
+    "rank": "13298526769110",
+    "seconds": 20.1,
+    "coefficient_queries": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "second_order": [
+     {
+      "support": "so2/support-s3s3_0-dc3dd41094783396.json",
+      "q": 32,
+      "unit_rank": "13298526769110",
+      "counts": "unranking = Burnside = partition classes = closed form",
+      "exact_entries": {
+       "samples": 6,
+       "targets_one": 2,
+       "mismatches": 0,
+       "passed": true
+      },
+      "small_q": {
+       "full_twisted_identity": {
+        "q": 2,
+        "rank": 29190,
+        "entries": 16777216,
+        "mismatches": 0,
+        "exactness_bound": 61137072.0,
+        "exact": true
+       },
+       "standard_random": {
+        "q": 2,
+        "random_products_ok": true,
+        "lazy_mismatches": 0,
+        "passed": true
+       }
+      }
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,12 +1,13 @@
 {
   "format": "cwschemes-catalogue-entry-v1",
   "n": "240945152",
-  "rank": "42618086121773987519250",
+  "rank": "42444722434461570067565",
   "field": "Q",
-  "root_object": "0306e2b84b39cb171b45795df50f1732c8bc35e1e7782a2aff9f08f284a048a8",
-  "effective_exponent": 2.6998108813824415,
+  "root_object": "1a20f86c4aa3833cb982f06f5233d91285e0c17970a3ff8f0f3fb750c4c30f01",
+  "effective_exponent": 2.699599683330463,
   "provenance": {
-    "construction": "Natural strict sub-2.7 CW composition: explicit size-32 outer (rank 14,196) with 9 power-18 CW packets (q=14, 1,569 rows) and 75 recursive size-7,529,536 leaves built over Pair-Schur m=4,5 packets and coordinate-8 refined Z4(14) units"
+    "construction": "Padding of the size-242,121,642 Strassen-tensor S_q packet scheme: current LITA size-42 outer (rank 30,251) in 8 full and 1 boundary-pruned zero-trimmed power-24 S_7 packets (3,550-product RS support)",
+    "packet_support": "Tripartite Ruzsa-Szemeredi sets per weight class (RS(28)=272, RS(56)=806, RS(70)=1328) with zero-trimmed-v1"
   },
-  "verification": "Exact support audits, Pair-Schur packet counts, Z4 unit checks and strict integer sub-2.7 check verified by cwschemes verify."
+  "verification": "Exact finite S_q packet supports and rational coefficient access included; cwschemes verify replays the support audit, exact local identity, packet counts and sampled exact packet entries. Independent checks recorded in checks/dec12_large.json. See docs/dec12_large.md for check scope."
 }

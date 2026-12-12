@@ -36,7 +36,7 @@ def test_graded_false_count_and_grade_rejected():
 
 def test_published_graded_threshold_and_query_guard():
     entries=[r for r in cwschemes.catalogue() if 'graded' in r['provenance']['construction'].lower()]
-    assert len(entries)==2
+    assert len(entries)==4  # two strict sub-2.65 crossings (padded) and their two natural sizes
     for record in entries:
         scheme=cwschemes.load(int(record['n']))
         audit=scheme._engine.audit()

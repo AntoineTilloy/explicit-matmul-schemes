@@ -1,0 +1,988 @@
+{
+  "format": "cwschemes-receipt-dec12-large-v1",
+  "status": "PASS",
+  "build_record": "checks/dec12_large/build.json",
+  "build_script_sha256": "063552ccab2de64d372bc2bedf60cdbc48e59a6321eeef91681a78ffcd48ac56",
+  "environment": {
+    "host": "atlas",
+    "python": "3.12.11",
+    "cores": "one core per job (taskset)",
+    "blas_threads": "1"
+  },
+  "entries": [
+    {
+      "n": "524288",
+      "old_rank": "3553475611226568",
+      "new_rank": "3426890305183713",
+      "research_target": "3426890305183713",
+      "source": "cw_large C3",
+      "recipe": "<8;336> x 3 x P120(16)",
+      "full_n": "524288",
+      "root_object": "49700430a946b1b32093da8bc0ee50903377c8bdbe2319e7c4f1f945505c4d28",
+      "old_exponent": 2.7188501168901,
+      "new_exponent": 2.716095865011269,
+      "verification": {
+        "command": "python -m cwschemes verify 524288",
+        "passed": true,
+        "wall_seconds": 0.9,
+        "summary": {
+          "n": "524288",
+          "rank": "3426890305183713",
+          "mode": "integrity, support, count and coefficient checks",
+          "dependencies": 1,
+          "new_support_audits": 1,
+          "sub_2_7": false,
+          "coefficient_queries": [
+            "-7/4294967296",
+            "0",
+            "1/536870912",
+            "0",
+            "15/34359738368",
+            "-2097152/81"
+          ]
+        },
+        "stderr_tail": ""
+      }
+    },
+    {
+      "n": "1048576",
+      "old_rank": "23632519764429112",
+      "new_rank": "21650377062314430",
+      "research_target": "21650377062314430",
+      "source": "cw_large C3",
+      "recipe": "<16;2236> x (18 x P120(16) + 76 x R(65536))",
+      "full_n": "1048576",
+      "root_object": "4122fae35f557a59c4c48f892a548c3459747ff4291491307ced80cdce179607",
+      "old_exponent": 2.719581148991726,
+      "new_exponent": 2.713262083465097,
+      "verification": {
+        "command": "python -m cwschemes verify 1048576",
+        "passed": true,
+        "wall_seconds": 111.7,
+        "summary": {
+          "n": "1048576",
+          "rank": "21650377062314430",
+          "mode": "integrity, support, count and coefficient checks",
+          "dependencies": 1,
+          "new_support_audits": 1,
+          "sub_2_7": false,
+          "coefficient_queries": [
+            "-83/103079215104",
+            "2126233/42641760",
+            "-173/154618822656",
+            "-9665357/6505519104000",
+            "-7/25769803776",
+            "1864923620331449453/75018523658158080000"
+          ],
+          "z4_quotient_checks": [
+            {
+              "q": 14,
+              "unit_rank": "15457832726",
+              "packet": true
+            }
+          ]
+        },
+        "stderr_tail": ""
+      }
+    },
+    {
+      "n": "8388608",
+      "old_rank": "5840735512742068224",
+      "new_rank": "5204923958729694208",
+      "research_target": "5204923958729694208",
+      "source": "wild_asymptotic C2",
+      "recipe": "<4;48> x U_F21(8)",
+      "full_n": "8388608",
+      "root_object": "d543c3028269f4ac086ed56e054f5a6b00fbc68d77c7bd79af57c5eac2573588",
+      "old_exponent": 2.710471989755097,
+      "new_exponent": 2.7032427302007105,
+      "verification": {
+        "command": "python -m cwschemes verify 8388608",
+        "passed": true,
+        "wall_seconds": 18.4,
+        "summary": {
+          "n": "8388608",
+          "rank": "5204923958729694208",
+          "mode": "integrity, support, count and coefficient checks",
+          "dependencies": 1,
+          "new_support_audits": 1,
+          "sub_2_7": false,
+          "coefficient_queries": [
+            "0",
+            "-1",
+            "0",
+            "4",
+            "0",
+            "0"
+          ],
+          "strassen_quotient_checks": [
+            {
+              "q": 8,
+              "m": 7,
+              "power": 21,
+              "group_order": 21,
+              "group_generators": [
+                [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  0
+                ],
+                [
+                  0,
+                  2,
+                  4,
+                  6,
+                  1,
+                  3,
+                  5
+                ]
+              ],
+              "support_rows": 1050,
+              "products": 50,
+              "inner_side": "2097152",
+              "weight_classes": [
+                0,
+                0,
+                147,
+                378,
+                378,
+                147,
+                0,
+                0
+              ],
+              "free_action": true,
+              "invariant_support": true,
+              "unit_rank": "5204923958729694208",
+              "burnside_untrimmed": "5210428054139821449",
+              "burnside_trimmed": "5204923958729694208",
+              "orbit_index_round_trips": 26,
+              "sampled_rejected_masks": 163,
+              "local_identity_coefficients": 1944,
+              "exact_unit_entries": {
+                "samples": 12,
+                "targets_one": 4,
+                "mismatches": 0,
+                "passed": true,
+                "exact": true
+              },
+              "end_to_end_q1": {
+                "q": 1,
+                "m": 7,
+                "group_order": 21,
+                "products": 50,
+                "terms": 19953,
+                "variables_per_mode": 50,
+                "float_exact_bound": 256259,
+                "nonzero_entries": 50,
+                "expected_nonzero_entries": 50,
+                "wrong_entries": 0,
+                "passed": true
+              }
+            }
+          ]
+        },
+        "stderr_tail": ""
+      }
+    },
+    {
+      "n": "16777216",
+      "old_rank": "38504147814171982542",
+      "new_rank": "34823836618237487104",
+      "research_target": "35200738357813261504",
+      "source": "wild_asymptotic C1",
+      "recipe": "<8;336> x (2 x U_Z7(8) + 24 x R(2^21)), R(2^21) = 149723399202013184",
+      "full_n": "16777216",
+      "root_object": "50c9b326373707d0519bbb046180c7ff60d5719412adac6b89430a426241ed7e",
+      "old_exponent": 2.7109019862362658,
+      "new_exponent": 2.704862873311372,
+      "verification": {
+        "command": "python -m cwschemes verify 16777216",
+        "passed": true,
+        "wall_seconds": 44.1,
+        "summary": {
+          "n": "16777216",
+          "rank": "34823836618237487104",
+          "mode": "integrity, support, count and coefficient checks",
+          "dependencies": 1,
+          "new_support_audits": 2,
+          "sub_2_7": false,
+          "coefficient_queries": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "strassen_packet_checks": [
+            {
+              "q": 8,
+              "power": 18,
+              "products": 336,
+              "packet_rank": "149723399202013184",
+              "exact_packet_entries": true
+            }
+          ],
+          "strassen_quotient_checks": [
+            {
+              "q": 8,
+              "m": 7,
+              "power": 21,
+              "group_order": 7,
+              "group_generators": [
+                [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  0
+                ]
+              ],
+              "support_rows": 1092,
+              "products": 156,
+              "inner_side": "2097152",
+              "weight_classes": [
+                0,
+                21,
+                147,
+                378,
+                378,
+                147,
+                21,
+                0
+              ],
+              "free_action": true,
+              "invariant_support": true,
+              "unit_rank": "15615237518694585344",
+              "burnside_untrimmed": "15631284161644623369",
+              "burnside_trimmed": "15615237518694585344",
+              "orbit_index_round_trips": 26,
+              "sampled_rejected_masks": 162,
+              "local_identity_coefficients": 1944,
+              "exact_unit_entries": {
+                "samples": 12,
+                "targets_one": 4,
+                "mismatches": 0,
+                "passed": true,
+                "exact": true
+              },
+              "end_to_end_q1": {
+                "q": 1,
+                "m": 7,
+                "group_order": 7,
+                "products": 156,
+                "terms": 59852,
+                "variables_per_mode": 156,
+                "float_exact_bound": 191920,
+                "nonzero_entries": 156,
+                "expected_nonzero_entries": 156,
+                "wrong_entries": 0,
+                "passed": true
+              }
+            }
+          ]
+        },
+        "stderr_tail": ""
+      }
+    },
+    {
+      "n": "240619650",
+      "old_rank": "42618086121773987519250",
+      "new_rank": "42444722434461570067565",
+      "research_target": "42501298345826806923264",
+      "source": "rs_corner C4",
+      "recipe": "LITA(42) x (8 x P24(7) + P24(7)|1851 rows), padded from 42*7^8",
+      "full_n": "242121642",
+      "root_object": "466eeafbdd452d68f7f0bba447714b3b30c39ff6e655ce6d678613fdca450cfd",
+      "old_exponent": 2.6999999997212156,
+      "new_exponent": 2.6997887868750805,
+      "verification": {
+        "command": "python -m cwschemes verify 240619650",
+        "passed": true,
+        "wall_seconds": 0.4,
+        "summary": {
+          "n": "240619650",
+          "rank": "42444722434461570067565",
+          "mode": "integrity, support, count and coefficient checks",
+          "dependencies": 1,
+          "new_support_audits": 2,
+          "sub_2_7": true,
+          "coefficient_queries": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "strassen_packet_checks": [
+            {
+              "q": 7,
+              "power": 24,
+              "products": 3550,
+              "packet_rank": "4717942531059918768993",
+              "exact_packet_entries": true
+            },
+            {
+              "q": 7,
+              "power": 24,
+              "products": 1851,
+              "packet_rank": "4701182185982219915621",
+              "exact_packet_entries": true
+            }
+          ]
+        },
+        "stderr_tail": ""
+      }
+    },
+    {
+      "n": "240945152",
+      "old_rank": "42618086121773987519250",
+      "new_rank": "42444722434461570067565",
+      "research_target": "42501298345826806923264",
+      "source": "rs_corner C4",
+      "recipe": "LITA(42) x (8 x P24(7) + P24(7)|1851 rows), padded from 42*7^8",
+      "full_n": "242121642",
+      "root_object": "1a20f86c4aa3833cb982f06f5233d91285e0c17970a3ff8f0f3fb750c4c30f01",
+      "old_exponent": 2.6998108813824415,
+      "new_exponent": 2.699599683330463,
+      "verification": {
+        "command": "python -m cwschemes verify 240945152",
+        "passed": true,
+        "wall_seconds": 0.4,
+        "summary": {
+          "n": "240945152",
+          "rank": "42444722434461570067565",
+          "mode": "integrity, support, count and coefficient checks",
+          "dependencies": 1,
+          "new_support_audits": 2,
+          "sub_2_7": true,
+          "coefficient_queries": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "strassen_packet_checks": [
+            {
+              "q": 7,
+              "power": 24,
+              "products": 3550,
+              "packet_rank": "4717942531059918768993",
+              "exact_packet_entries": true
+            },
+            {
+              "q": 7,
+              "power": 24,
+              "products": 1851,
+              "packet_rank": "4701182185982219915621",
+              "exact_packet_entries": true
+            }
+          ]
+        },
+        "stderr_tail": ""
+      }
+    },
+    {
+      "n": "528108169",
+      "old_rank": "355833665201619305486442",
+      "new_rank": "318929108606472998092800",
+      "research_target": "319065772307490039453444",
+      "source": "rs_corner C3",
+      "recipe": "<32;14196> x (3 x P24(8) + P24(8)|3546 rows)",
+      "full_n": "536870912",
+      "root_object": "8feaa6e0a4be7a0932a6e0738f392b2107f8ec4ba353978b135ead09a09e2299",
+      "old_exponent": 2.6999879903862527,
+      "new_exponent": 2.6945363813405,
+      "verification": {
+        "command": "python -m cwschemes verify 528108169",
+        "passed": true,
+        "wall_seconds": 0.6,
+        "summary": {
+          "n": "528108169",
+          "rank": "318929108606472998092800",
+          "mode": "integrity, support, count and coefficient checks",
+          "dependencies": 1,
+          "new_support_audits": 2,
+          "sub_2_7": true,
+          "coefficient_queries": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "strassen_packet_checks": [
+            {
+              "q": 8,
+              "power": 24,
+              "products": 3550,
+              "packet_rank": "79732283854241132445696",
+              "exact_packet_entries": true
+            },
+            {
+              "q": 8,
+              "power": 24,
+              "products": 3546,
+              "packet_rank": "79732257043749600755712",
+              "exact_packet_entries": true
+            }
+          ]
+        },
+        "stderr_tail": ""
+      }
+    },
+    {
+      "n": "536870912",
+      "old_rank": "355833665201619305486442",
+      "new_rank": "318929108606472998092800",
+      "research_target": "319065772307490039453444",
+      "source": "rs_corner C3",
+      "recipe": "<32;14196> x (3 x P24(8) + P24(8)|3546 rows)",
+      "full_n": "536870912",
+      "root_object": "b6bf477fe36ce09bde3f962f3ecdec45aacf5ea0d8723119c2490bca68997e22",
+      "old_exponent": 2.6977775583431565,
+      "new_exponent": 2.69233041243256,
+      "verification": {
+        "command": "python -m cwschemes verify 536870912",
+        "passed": true,
+        "wall_seconds": 0.7,
+        "summary": {
+          "n": "536870912",
+          "rank": "318929108606472998092800",
+          "mode": "integrity, support, count and coefficient checks",
+          "dependencies": 1,
+          "new_support_audits": 2,
+          "sub_2_7": true,
+          "coefficient_queries": [
+            "0",
+            "-14126/13",
+            "0",
+            "57/784",
+            "0",
+            "716175/5096"
+          ],
+          "strassen_packet_checks": [
+            {
+              "q": 8,
+              "power": 24,
+              "products": 3550,
+              "packet_rank": "79732283854241132445696",
+              "exact_packet_entries": true
+            },
+            {
+              "q": 8,
+              "power": 24,
+              "products": 3546,
+              "packet_rank": "79732257043749600755712",
+              "exact_packet_entries": true
+            }
+          ]
+        },
+        "stderr_tail": ""
+      }
+    },
+    {
+      "n": "5125781250",
+      "old_rank": "141527608453420992406066758",
+      "new_rank": "140709678612683631942951207",
+      "research_target": "140709678612683631942951207",
+      "source": "cw_large C4",
+      "recipe": "LITA(30) x (2 x P21cw(15) + 159 x [LITA(36) x (17 x S21(9) + 558 x [LITA(30) x (99 x P120(20) + 9 x [<16> x (18 x P120(10) + 76 x [<3;23> x (3 x Z4(15) + 2 x R(3456)|3375)])])])])",
+      "full_n": "5125781250",
+      "root_object": "2fd7784b9e65eab3c0d3dde48d3b777db2829a079b8218bcbb13c280bb47c211",
+      "old_exponent": 2.6932530757245687,
+      "new_exponent": 2.6929938317397437,
+      "verification": {
+        "command": "python -m cwschemes verify 5125781250",
+        "passed": true,
+        "wall_seconds": 221.4,
+        "summary": {
+          "n": "5125781250",
+          "rank": "140709678612683631942951207",
+          "mode": "integrity, support, count and coefficient checks",
+          "dependencies": 1,
+          "new_support_audits": 3,
+          "sub_2_7": true,
+          "coefficient_queries": [
+            "-4373/1644534832763671875",
+            "0",
+            "1673/548178277587890625",
+            "0",
+            "-14/126502679443359375",
+            "0"
+          ],
+          "strassen_packet_checks": [
+            {
+              "q": 9,
+              "power": 21,
+              "products": 1124,
+              "packet_rank": "999465853499490406959",
+              "exact_packet_entries": true
+            }
+          ],
+          "z4_quotient_checks": [
+            {
+              "q": 12,
+              "unit_rank": "4534165656",
+              "packet": true
+            },
+            {
+              "q": 15,
+              "unit_rank": "26925758325",
+              "packet": true
+            }
+          ]
+        },
+        "stderr_tail": ""
+      }
+    },
+    {
+      "n": "5873299070",
+      "old_rank": "218462923665918232159736019",
+      "new_rank": "174404567472119647874056192",
+      "research_target": "174449211009120179071170507",
+      "source": "rs_corner C6",
+      "recipe": "LITA(44) x (2 x P27(8) + P27(8)|9850 rows)",
+      "full_n": "5905580032",
+      "root_object": "9e1281420895e49a1cd49358cc697a12c1245a0d7410639862ad99577fe99042",
+      "old_exponent": 2.696253003081259,
+      "new_exponent": 2.6862395864126505,
+      "verification": {
+        "command": "python -m cwschemes verify 5873299070",
+        "passed": true,
+        "wall_seconds": 1.0,
+        "summary": {
+          "n": "5873299070",
+          "rank": "174404567472119647874056192",
+          "mode": "integrity, support, count and coefficient checks",
+          "dependencies": 1,
+          "new_support_audits": 2,
+          "sub_2_7": true,
+          "coefficient_queries": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "strassen_packet_checks": [
+            {
+              "q": 8,
+              "power": 27,
+              "products": 12314,
+              "packet_rank": "58140228998046438588940288",
+              "exact_packet_entries": true
+            },
+            {
+              "q": 8,
+              "power": 27,
+              "products": 9850,
+              "packet_rank": "58124109476026770696175616",
+              "exact_packet_entries": true
+            }
+          ]
+        },
+        "stderr_tail": ""
+      }
+    },
+    {
+      "n": "5905580032",
+      "old_rank": "218462923665918232159736019",
+      "new_rank": "174404567472119647874056192",
+      "research_target": "174449211009120179071170507",
+      "source": "rs_corner C6",
+      "recipe": "LITA(44) x (2 x P27(8) + P27(8)|9850 rows)",
+      "full_n": "5905580032",
+      "root_object": "e47f5b917fce3a018ea875268658170f2caf288a18e5147027bb25eebb4b5bb7",
+      "old_exponent": 2.69559615058113,
+      "new_exponent": 2.685585173348942,
+      "verification": {
+        "command": "python -m cwschemes verify 5905580032",
+        "passed": true,
+        "wall_seconds": 3.3,
+        "summary": {
+          "n": "5905580032",
+          "rank": "174404567472119647874056192",
+          "mode": "integrity, support, count and coefficient checks",
+          "dependencies": 1,
+          "new_support_audits": 2,
+          "sub_2_7": true,
+          "coefficient_queries": [
+            "0",
+            "-857/80",
+            "0",
+            "0",
+            "0",
+            "149/1600"
+          ],
+          "strassen_packet_checks": [
+            {
+              "q": 8,
+              "power": 27,
+              "products": 12314,
+              "packet_rank": "58140228998046438588940288",
+              "exact_packet_entries": true
+            },
+            {
+              "q": 8,
+              "power": 27,
+              "products": 9850,
+              "packet_rank": "58124109476026770696175616",
+              "exact_packet_entries": true
+            }
+          ]
+        },
+        "stderr_tail": ""
+      }
+    },
+    {
+      "n": "8053063680",
+      "old_rank": "468523431475285365452988598",
+      "new_rank": "406961896519605624865030144",
+      "research_target": "407048159021280417832731183",
+      "source": "rs_corner C5",
+      "recipe": "LITA(60) x (6 x P27(8) + P27(8)|9290 rows)",
+      "full_n": "8053063680",
+      "root_object": "48166f8742f00ae7b9ce499f12d2032b3ac73d9c5d228bbb0d232afe2daf74f9",
+      "old_exponent": 2.692392081543771,
+      "new_exponent": 2.6862162480167355,
+      "verification": {
+        "command": "python -m cwschemes verify 8053063680",
+        "passed": true,
+        "wall_seconds": 8.2,
+        "summary": {
+          "n": "8053063680",
+          "rank": "406961896519605624865030144",
+          "mode": "integrity, support, count and coefficient checks",
+          "dependencies": 1,
+          "new_support_audits": 2,
+          "sub_2_7": true,
+          "coefficient_queries": [
+            "0",
+            "0",
+            "0",
+            "53/112",
+            "0",
+            "-53/112"
+          ],
+          "strassen_packet_checks": [
+            {
+              "q": 8,
+              "power": 27,
+              "products": 12314,
+              "packet_rank": "58140228998046438588940288",
+              "exact_packet_entries": true
+            },
+            {
+              "q": 8,
+              "power": 27,
+              "products": 9290,
+              "packet_rank": "58120522531326993331388416",
+              "exact_packet_entries": true
+            }
+          ]
+        },
+        "stderr_tail": ""
+      }
+    },
+    {
+      "n": "10847773692",
+      "old_rank": "999890642088501413992105581",
+      "new_rank": "999771863764525176292185069",
+      "research_target": "999890642088501413992105580",
+      "source": "rs_corner supports, re-priced",
+      "recipe": "LITA(28) x P27(9)|9846 rows",
+      "full_n": "10847773692",
+      "root_object": "1ded43e08579cf51d408721897d352c14c146a25585ca0f5077b526933cab5a6",
+      "old_exponent": 2.6904869038546475,
+      "new_exponent": 2.6904817626761908,
+      "verification": {
+        "command": "python -m cwschemes verify 10847773692",
+        "passed": true,
+        "wall_seconds": 1.3,
+        "summary": {
+          "n": "10847773692",
+          "rank": "999771863764525176292185069",
+          "mode": "integrity, support, count and coefficient checks",
+          "dependencies": 1,
+          "new_support_audits": 1,
+          "sub_2_7": true,
+          "coefficient_queries": [
+            "0",
+            "-126739/18",
+            "0",
+            "0",
+            "0",
+            "17/24"
+          ],
+          "strassen_packet_checks": [
+            {
+              "q": 9,
+              "power": 27,
+              "products": 9846,
+              "packet_rank": "999771863764525176292185069",
+              "exact_packet_entries": true
+            }
+          ]
+        },
+        "stderr_tail": ""
+      }
+    },
+    {
+      "n": "12310160190",
+      "old_rank": "1459677509200058173953355584",
+      "new_rank": "1237564727390028645984447610",
+      "research_target": "1237940039285380274899124224",
+      "source": "rs_corner C7",
+      "recipe": "LITA(44) x P30(7)|34478 rows, padded from 44*7^10",
+      "full_n": "12428910956",
+      "root_object": "93f151ba76c0af653595684f14bcab29c62337a086306eeb33dedd660462a9e2",
+      "old_exponent": 2.692125568995815,
+      "new_exponent": 2.6850207999064217,
+      "verification": {
+        "command": "python -m cwschemes verify 12310160190",
+        "passed": true,
+        "wall_seconds": 2.4,
+        "summary": {
+          "n": "12310160190",
+          "rank": "1237564727390028645984447610",
+          "mode": "integrity, support, count and coefficient checks",
+          "dependencies": 1,
+          "new_support_audits": 1,
+          "sub_2_7": true,
+          "coefficient_queries": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "strassen_packet_checks": [
+            {
+              "q": 7,
+              "power": 30,
+              "products": 34478,
+              "packet_rank": "1237564727390028645984447610",
+              "exact_packet_entries": true
+            }
+          ]
+        },
+        "stderr_tail": ""
+      }
+    },
+    {
+      "n": "13468840704",
+      "old_rank": "1999777625038419124331158713",
+      "new_rank": "1999532761836534411962432202",
+      "research_target": "1999777625038419124331158712",
+      "source": "rs_corner supports, re-priced",
+      "recipe": "LITA(36) x 2 x P27(9)|9833 rows",
+      "full_n": "13947137604",
+      "root_object": "986ec36b3e022ad278abbe3f4be5ebece25e5e2fd9502c5bad9bf43b0ecc665d",
+      "old_exponent": 2.695240565884229,
+      "new_exponent": 2.6952353157308497,
+      "verification": {
+        "command": "python -m cwschemes verify 13468840704",
+        "passed": true,
+        "wall_seconds": 0.8,
+        "summary": {
+          "n": "13468840704",
+          "rank": "1999532761836534411962432202",
+          "mode": "integrity, support, count and coefficient checks",
+          "dependencies": 1,
+          "new_support_audits": 1,
+          "sub_2_7": true,
+          "coefficient_queries": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "strassen_packet_checks": [
+            {
+              "q": 9,
+              "power": 27,
+              "products": 9833,
+              "packet_rank": "999766380918267205981216101",
+              "exact_packet_entries": true
+            }
+          ]
+        },
+        "stderr_tail": ""
+      }
+    },
+    {
+      "n": "13947137604",
+      "old_rank": "1999777625038419124331158713",
+      "new_rank": "1999532761836534411962432202",
+      "research_target": "1999777625038419124331158712",
+      "source": "rs_corner supports, re-priced",
+      "recipe": "LITA(36) x 2 x P27(9)|9833 rows",
+      "full_n": "13947137604",
+      "root_object": "0653957c5068e57b80db3e4fa9de5f17110d1096e58ac3eea7cd49a2f723c4c3",
+      "old_exponent": 2.691214139916986,
+      "new_exponent": 2.691208897606823,
+      "verification": {
+        "command": "python -m cwschemes verify 13947137604",
+        "passed": true,
+        "wall_seconds": 1.8,
+        "summary": {
+          "n": "13947137604",
+          "rank": "1999532761836534411962432202",
+          "mode": "integrity, support, count and coefficient checks",
+          "dependencies": 1,
+          "new_support_audits": 1,
+          "sub_2_7": true,
+          "coefficient_queries": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "-2141/1024"
+          ],
+          "strassen_packet_checks": [
+            {
+              "q": 9,
+              "power": 27,
+              "products": 9833,
+              "packet_rank": "999766380918267205981216101",
+              "exact_packet_entries": true
+            }
+          ]
+        },
+        "stderr_tail": ""
+      }
+    },
+    {
+      "n": "6597069766656",
+      "old_rank": "22527768312183649740712054999744512",
+      "new_rank": "22527473348546685784582493736796160",
+      "research_target": "22527768312183649740712054999744511",
+      "source": "rs_corner supports, re-priced",
+      "recipe": "LITA(96) x P36(8)|323156 rows",
+      "full_n": "6597069766656",
+      "root_object": "bde8cf3b4a5f13e9727d65a585534eb34c26a8ee410c4b1b14800bd3baeba6ec",
+      "old_exponent": 2.679754845996209,
+      "new_exponent": 2.6797544024167554,
+      "verification": {
+        "command": "python -m cwschemes verify 6597069766656",
+        "passed": true,
+        "wall_seconds": 80.3,
+        "summary": {
+          "n": "6597069766656",
+          "rank": "22527473348546685784582493736796160",
+          "mode": "integrity, support, count and coefficient checks",
+          "dependencies": 1,
+          "new_support_audits": 1,
+          "sub_2_7": true,
+          "coefficient_queries": [
+            "0",
+            "0",
+            "0",
+            "-1",
+            "0",
+            "0"
+          ],
+          "strassen_packet_checks": [
+            {
+              "q": 8,
+              "power": 36,
+              "products": 323156,
+              "packet_rank": "22527473348546685784582493736796160",
+              "exact_packet_entries": true
+            }
+          ]
+        },
+        "stderr_tail": ""
+      }
+    },
+    {
+      "n": "27113235502176",
+      "old_rank": "999989287389515119218241063598638155",
+      "new_rank": "999983337566999269151749376754559926",
+      "research_target": "999989287389515119218241063598638154",
+      "source": "rs_corner supports, re-priced",
+      "recipe": "LITA(96) x P36(9)|323156 rows",
+      "full_n": "27113235502176",
+      "root_object": "237671c468a6141fa26e6c4187db8b79c75a8e7b706d22eec5febe5aabac58c2",
+      "old_exponent": 2.6799307192731727,
+      "new_exponent": 2.6799305269128983,
+      "verification": {
+        "command": "python -m cwschemes verify 27113235502176",
+        "passed": true,
+        "wall_seconds": 80.3,
+        "summary": {
+          "n": "27113235502176",
+          "rank": "999983337566999269151749376754559926",
+          "mode": "integrity, support, count and coefficient checks",
+          "dependencies": 1,
+          "new_support_audits": 1,
+          "sub_2_7": true,
+          "coefficient_queries": [
+            "0",
+            "0",
+            "0",
+            "-1",
+            "0",
+            "0"
+          ],
+          "strassen_packet_checks": [
+            {
+              "q": 9,
+              "power": 36,
+              "products": 323156,
+              "packet_rank": "999983337566999269151749376754559926",
+              "exact_packet_entries": true
+            }
+          ]
+        },
+        "stderr_tail": ""
+      }
+    }
+  ],
+  "tests": {
+    "new_file": {
+      "command": "python -m pytest -q tests/test_dec12_large.py",
+      "outcome": "8 passed in 21.90s",
+      "slowest": "test_real_quotient_units_and_round_trips 16.8 s"
+    },
+    "full_suite": {
+      "command": "python -m pytest -q",
+      "outcome": "3 failed, 83 passed in 469.76s",
+      "failures_expected": [
+        {
+          "test": "tests/test_release.py::test_catalogue_and_exact_threshold",
+          "reason": "hard-codes 240,619,650 as the exact sub-2.7 threshold (n-1)^27 <= R^10; its rank is now lower (padding of 42*7^8), the new threshold size of that rank is 240,256,665"
+        },
+        {
+          "test": "tests/test_nov16_improvements.py::test_new_milestone_thresholds",
+          "reason": "same hard-coded threshold at 240,619,650"
+        },
+        {
+          "test": "tests/test_strassen_packet.py::test_published_strassen_entries",
+          "reason": "hard-codes the November rank and 39-packet structure of 8,388,608 and the [10172, 9494] packets of 13,468,840,704"
+        }
+      ]
+    }
+  },
+  "commands": [
+    "PYTHONPATH=src python checks/dec12_large/build_dec12_large.py --rs ~/maths2612/rs_corner/final --write   (atlas, core 42, 194 s, PASS)",
+    "python checks/dec12_large/verify_dec12_large.py --jobs 3   (atlas, cores 42-44; runs python -m cwschemes verify <n> for the 18 entries; all PASS)",
+    "python -m pytest -q tests/test_dec12_large.py ; python -m pytest -q   (atlas)"
+  ]
+}

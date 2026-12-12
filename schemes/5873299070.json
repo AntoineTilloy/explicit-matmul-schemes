@@ -1,12 +1,13 @@
 {
   "format": "cwschemes-catalogue-entry-v1",
   "n": "5873299070",
-  "rank": "218462923665918232159736019",
+  "rank": "174404567472119647874056192",
   "field": "Q",
-  "root_object": "cd48a07970452cfe25dc86bdedd734bb6829ef9de63aec88aa33a3fb68224254",
-  "effective_exponent": 2.696253003081259,
+  "root_object": "9e1281420895e49a1cd49358cc697a12c1245a0d7410639862ad99577fe99042",
+  "effective_exponent": 2.6862395864126505,
   "provenance": {
-    "construction": "Exact finite CW composition: current LITA size-22 outer (rank 5,141) with 1 power-21 packet (q=16, 5,110 rows) and 31 improved size-268,435,456 leaves"
+    "construction": "Padding of the size-5,905,580,032 Strassen-tensor S_q packets: current LITA size-44 outer (rank 34,478) in 2 full and 1 boundary-pruned zero-trimmed power-27 S_8 packets (12,314-product RS support)",
+    "packet_support": "Tripartite Ruzsa-Szemeredi sets per weight class (RS(36)=372, RS(84)=1716, RS(126)=4032) with zero-trimmed-v1"
   },
-  "verification": "Exact finite witnesses and rational coefficient access included; independent support/composition checks recorded in checks/oct10.json. See docs/verification.md for check scope."
+  "verification": "Exact finite S_q packet supports and rational coefficient access included; cwschemes verify replays the support audit, exact local identity, packet counts and sampled exact packet entries. Independent checks recorded in checks/dec12_large.json. See docs/dec12_large.md for check scope."
 }

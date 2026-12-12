@@ -1,12 +1,13 @@
 {
   "format": "cwschemes-catalogue-entry-v1",
   "n": "5125781250",
-  "rank": "141527608453420992406066758",
+  "rank": "140709678577782536854974087",
   "field": "Q",
-  "root_object": "29ce44a27e218397e9ae04932d7ba8be56d2fc87f0885312d53b35fb5c64cbcb",
-  "effective_exponent": 2.6932530757245687,
+  "root_object": "7d311c24622a0b1ab30af595712798b349cd363b3150db4e273b7da7ae8da08a",
+  "effective_exponent": 2.6929938317286495,
   "provenance": {
-    "construction": "Exact finite CW composition: current LITA size-30 outer (rank 11,889) with 2 power-21 packets (q=15, 5,865 rows) and 159 improved size-170,859,375 leaves"
+    "construction": "Exact finite CW composition: current LITA size-30 outer (rank 11,889) with 2 power-21 CW packets (q=15, 5,865 rows) and 159 size-170,859,375 leaves, rebuilt from zero-trimmed power-21 S_9 packets, 120-row power-12 Pair-Schur packets (q=20, 10) and Z4(15) units (re-priced on the merged catalogue's size-3,456 leaf)",
+    "packet_support": "Catalogue power-21 CW support; leaves: 1,124-row power-21 S_q support (zero-trimmed-v1), 120-row A4-regular power-12 CW support (pair-schur-v1), Z4 units"
   },
-  "verification": "Exact finite witnesses and rational coefficient access included; independent support/composition checks recorded in checks/oct10.json. See docs/verification.md for check scope."
+  "verification": "Exact finite witnesses and rational coefficient access included; cwschemes verify replays the support audits and packet counts. See docs/dec12_large.md and checks/dec12_large.json."
 }

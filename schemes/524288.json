@@ -1,12 +1,13 @@
 {
   "format": "cwschemes-catalogue-entry-v1",
   "n": "524288",
-  "rank": "3553475611226568",
+  "rank": "3426890305183713",
   "field": "Q",
-  "root_object": "a078eb0e4783034e0e803755db898da9cd50cd304d7e9b2c1ea54addcb307dd0",
-  "effective_exponent": 2.7188501168901,
+  "root_object": "49700430a946b1b32093da8bc0ee50903377c8bdbe2319e7c4f1f945505c4d28",
+  "effective_exponent": 2.716095865011269,
   "provenance": {
-    "construction": "Exact finite CW composition: <8;336> outer with 3 Pair-Schur power-12 packets (q=16, 109 rows) and 9 size-65,536 leaves"
+    "construction": "Exact finite CW composition: <8;336> outer with 3 Pair-Schur power-12 packets on the 120-row A4-regular support (q=16), no leaf",
+    "packet_support": "Balanced power-12 CW support with 120 rows (regular A4 symmetry) and pair-schur-v1"
   },
-  "verification": "Exact finite witnesses and rational coefficient access included; independent support/composition checks recorded in checks/oct10.json. See docs/verification.md for check scope."
+  "verification": "Exact finite witnesses and rational coefficient access included; cwschemes verify replays the support audits and packet counts. See docs/dec12_large.md and checks/dec12_large.json."
 }

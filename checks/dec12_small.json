@@ -1,0 +1,6669 @@
+{
+ "campaign": "dec12_small",
+ "description": "Rectangular LITA family G(D;t) (restrictions of odd LITA, sources/lita_rect_current.py, engine op lita_rect_family) and the square entries rebuilt with it by an incremental re-closure of the November L=1024 table (L=512, warm start, merged family ranks, no dependency reduction).",
+ "entries": [
+  {
+   "n": 65,
+   "old_rank": null,
+   "new_rank": 106284,
+   "saving": null,
+   "root_object": "a55bd1956c80bbf69824edab5277de84baa88db7db0070d1493bc84e5fc469c1",
+   "recipe": {
+    "root_operation": "uneven_strassen_sq",
+    "root_meta": "33,33,33:32,32,32",
+    "dag_nodes": 9,
+    "node_operations": {
+     "uneven_strassen": 1,
+     "qcsr": 1,
+     "permute": 4,
+     "lita_rect_family": 2,
+     "lita_odd_current": 1
+    },
+    "family_leaves": [
+     {
+      "D": 16,
+      "t": [
+       0,
+       0,
+       1
+      ],
+      "tensor": [
+       32,
+       32,
+       33
+      ],
+      "rank": 14769
+     },
+     {
+      "D": 16,
+      "t": [
+       0,
+       1,
+       1
+      ],
+      "tensor": [
+       32,
+       33,
+       33
+      ],
+      "rank": 15346
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 106284
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 2.9,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 69,
+   "old_rank": null,
+   "new_rank": 125234,
+   "saving": null,
+   "root_object": "a7db929e716a6558869530cf8eb3f22b83fba4adbf7bda8a438353df7f543327",
+   "recipe": {
+    "root_operation": "uneven_strassen_sq",
+    "root_meta": "35,35,35:34,34,34",
+    "dag_nodes": 9,
+    "node_operations": {
+     "uneven_strassen": 1,
+     "qcsr": 1,
+     "permute": 4,
+     "lita_rect_family": 2,
+     "lita_odd_current": 1
+    },
+    "family_leaves": [
+     {
+      "D": 17,
+      "t": [
+       0,
+       0,
+       1
+      ],
+      "tensor": [
+       34,
+       34,
+       35
+      ],
+      "rank": 17426
+     },
+     {
+      "D": 17,
+      "t": [
+       0,
+       1,
+       1
+      ],
+      "tensor": [
+       34,
+       35,
+       35
+      ],
+      "rank": 18073
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 125234
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 3.5,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 73,
+   "old_rank": null,
+   "new_rank": 146304,
+   "saving": null,
+   "root_object": "f6b9262bb279bf41af408c02413b89e93692f383f8f7f2b8ecaf3283116b1ba7",
+   "recipe": {
+    "root_operation": "uneven_strassen_sq",
+    "root_meta": "37,37,37:36,36,36",
+    "dag_nodes": 9,
+    "node_operations": {
+     "uneven_strassen": 1,
+     "qcsr": 1,
+     "permute": 4,
+     "lita_rect_family": 2,
+     "lita_odd_current": 1
+    },
+    "family_leaves": [
+     {
+      "D": 18,
+      "t": [
+       0,
+       0,
+       1
+      ],
+      "tensor": [
+       36,
+       36,
+       37
+      ],
+      "rank": 20383
+     },
+     {
+      "D": 18,
+      "t": [
+       0,
+       1,
+       1
+      ],
+      "tensor": [
+       36,
+       37,
+       37
+      ],
+      "rank": 21104
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 146304
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 4.1,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 77,
+   "old_rank": null,
+   "new_rank": 169606,
+   "saving": null,
+   "root_object": "e83059a89918792fc469bc05d3d093515ce6787ea11b313e409d6ae6dfffbff3",
+   "recipe": {
+    "root_operation": "uneven_strassen_sq",
+    "root_meta": "39,39,39:38,38,38",
+    "dag_nodes": 9,
+    "node_operations": {
+     "uneven_strassen": 1,
+     "qcsr": 1,
+     "permute": 4,
+     "lita_rect_family": 2,
+     "lita_odd_current": 1
+    },
+    "family_leaves": [
+     {
+      "D": 19,
+      "t": [
+       0,
+       0,
+       1
+      ],
+      "tensor": [
+       38,
+       38,
+       39
+      ],
+      "rank": 23656
+     },
+     {
+      "D": 19,
+      "t": [
+       0,
+       1,
+       1
+      ],
+      "tensor": [
+       38,
+       39,
+       39
+      ],
+      "rank": 24455
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 169606
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 4.8,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 81,
+   "old_rank": 200124,
+   "new_rank": 195252,
+   "saving": 4872,
+   "root_object": "5b0dd8fa4c80433b04eec3ec02c89e232ebc440fc8ca2a99e1cee96a31729d53",
+   "recipe": {
+    "root_operation": "uneven_strassen_sq",
+    "root_meta": "41,41,41:40,40,40",
+    "dag_nodes": 9,
+    "node_operations": {
+     "uneven_strassen": 1,
+     "qcsr": 1,
+     "permute": 4,
+     "lita_rect_family": 2,
+     "lita_odd_current": 1
+    },
+    "family_leaves": [
+     {
+      "D": 20,
+      "t": [
+       0,
+       0,
+       1
+      ],
+      "tensor": [
+       40,
+       40,
+       41
+      ],
+      "rank": 27261
+     },
+     {
+      "D": 20,
+      "t": [
+       0,
+       1,
+       1
+      ],
+      "tensor": [
+       40,
+       41,
+       41
+      ],
+      "rank": 28142
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 195252
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 5.6,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 85,
+   "old_rank": 228721,
+   "new_rank": 223354,
+   "saving": 5367,
+   "root_object": "b22d5a747c8fb65f0397d47c1cd32ac1d56f3eae28e44b7516c13dd31a43f6ac",
+   "recipe": {
+    "root_operation": "uneven_strassen_sq",
+    "root_meta": "43,43,43:42,42,42",
+    "dag_nodes": 9,
+    "node_operations": {
+     "uneven_strassen": 1,
+     "qcsr": 1,
+     "permute": 4,
+     "lita_rect_family": 2,
+     "lita_odd_current": 1
+    },
+    "family_leaves": [
+     {
+      "D": 21,
+      "t": [
+       0,
+       0,
+       1
+      ],
+      "tensor": [
+       42,
+       42,
+       43
+      ],
+      "rank": 31214
+     },
+     {
+      "D": 21,
+      "t": [
+       0,
+       1,
+       1
+      ],
+      "tensor": [
+       42,
+       43,
+       43
+      ],
+      "rank": 32181
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 223354
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 6.6,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 89,
+   "old_rank": 259910,
+   "new_rank": 254024,
+   "saving": 5886,
+   "root_object": "29405c7ca1b9417bdeeb41f04227fd089447a598ad6de9d95b15972d30750fdf",
+   "recipe": {
+    "root_operation": "uneven_strassen_sq",
+    "root_meta": "45,45,45:44,44,44",
+    "dag_nodes": 9,
+    "node_operations": {
+     "uneven_strassen": 1,
+     "qcsr": 1,
+     "permute": 4,
+     "lita_rect_family": 2,
+     "lita_odd_current": 1
+    },
+    "family_leaves": [
+     {
+      "D": 22,
+      "t": [
+       0,
+       0,
+       1
+      ],
+      "tensor": [
+       44,
+       44,
+       45
+      ],
+      "rank": 35531
+     },
+     {
+      "D": 22,
+      "t": [
+       0,
+       1,
+       1
+      ],
+      "tensor": [
+       44,
+       45,
+       45
+      ],
+      "rank": 36588
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 254024
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 7.6,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 93,
+   "old_rank": 293803,
+   "new_rank": 287374,
+   "saving": 6429,
+   "root_object": "f7adff0495d6900ac3338843a04201792e9105c0d345828f69c3525eac0f4185",
+   "recipe": {
+    "root_operation": "uneven_strassen_sq",
+    "root_meta": "47,47,47:46,46,46",
+    "dag_nodes": 9,
+    "node_operations": {
+     "uneven_strassen": 1,
+     "qcsr": 1,
+     "permute": 4,
+     "lita_rect_family": 2,
+     "lita_odd_current": 1
+    },
+    "family_leaves": [
+     {
+      "D": 23,
+      "t": [
+       0,
+       0,
+       1
+      ],
+      "tensor": [
+       46,
+       46,
+       47
+      ],
+      "rank": 40228
+     },
+     {
+      "D": 23,
+      "t": [
+       0,
+       1,
+       1
+      ],
+      "tensor": [
+       46,
+       47,
+       47
+      ],
+      "rank": 41379
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 287374
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 8.7,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 97,
+   "old_rank": 330512,
+   "new_rank": 323516,
+   "saving": 6996,
+   "root_object": "dd54ebb6a8ce9099892e391451907f6edf45f94107ce44d39d31e8cec2e0ef52",
+   "recipe": {
+    "root_operation": "uneven_strassen_sq",
+    "root_meta": "49,49,49:48,48,48",
+    "dag_nodes": 9,
+    "node_operations": {
+     "uneven_strassen": 1,
+     "qcsr": 1,
+     "permute": 4,
+     "lita_rect_family": 2,
+     "lita_odd_current": 1
+    },
+    "family_leaves": [
+     {
+      "D": 24,
+      "t": [
+       0,
+       0,
+       1
+      ],
+      "tensor": [
+       48,
+       48,
+       49
+      ],
+      "rank": 45321
+     },
+     {
+      "D": 24,
+      "t": [
+       0,
+       1,
+       1
+      ],
+      "tensor": [
+       48,
+       49,
+       49
+      ],
+      "rank": 46570
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 323516
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 10.0,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 101,
+   "old_rank": 370149,
+   "new_rank": 362562,
+   "saving": 7587,
+   "root_object": "e3f55b96b3add91cff37a2699d6fefb957d5e8c9d62c2a11ccf8411494da50c1",
+   "recipe": {
+    "root_operation": "uneven_strassen_sq",
+    "root_meta": "51,51,51:50,50,50",
+    "dag_nodes": 9,
+    "node_operations": {
+     "uneven_strassen": 1,
+     "qcsr": 1,
+     "permute": 4,
+     "lita_rect_family": 2,
+     "lita_odd_current": 1
+    },
+    "family_leaves": [
+     {
+      "D": 25,
+      "t": [
+       0,
+       0,
+       1
+      ],
+      "tensor": [
+       50,
+       50,
+       51
+      ],
+      "rank": 50826
+     },
+     {
+      "D": 25,
+      "t": [
+       0,
+       1,
+       1
+      ],
+      "tensor": [
+       50,
+       51,
+       51
+      ],
+      "rank": 52177
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 362562
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 11.4,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 105,
+   "old_rank": 412826,
+   "new_rank": 404624,
+   "saving": 8202,
+   "root_object": "28ac450da58717ea4c11e3e653b0d9f35784dabe0aa00aedbd32b7ce462d570e",
+   "recipe": {
+    "root_operation": "uneven_strassen_sq",
+    "root_meta": "53,53,53:52,52,52",
+    "dag_nodes": 9,
+    "node_operations": {
+     "uneven_strassen": 1,
+     "qcsr": 1,
+     "permute": 4,
+     "lita_rect_family": 2,
+     "lita_odd_current": 1
+    },
+    "family_leaves": [
+     {
+      "D": 26,
+      "t": [
+       0,
+       0,
+       1
+      ],
+      "tensor": [
+       52,
+       52,
+       53
+      ],
+      "rank": 56759
+     },
+     {
+      "D": 26,
+      "t": [
+       0,
+       1,
+       1
+      ],
+      "tensor": [
+       52,
+       53,
+       53
+      ],
+      "rank": 58216
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 404624
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 13.0,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 106,
+   "old_rank": 424690,
+   "new_rank": 417893,
+   "saving": 6797,
+   "root_object": "a162a4f12e1b9bf8178d727ae27445f59e22183abbe72c1daac1bce6c603eada",
+   "recipe": {
+    "root_operation": "nov",
+    "root_meta": "-",
+    "dag_nodes": 3,
+    "node_operations": {
+     "uneven_strassen": 1,
+     "qcsr": 1,
+     "lita_odd_current": 1
+    },
+    "family_leaves": [],
+    "source": "November-table recipe (not packaged in November)"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 417893
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 0.6,
+    "family_objects": null,
+    "family_ranks_counted": null
+   }
+  },
+  {
+   "n": 109,
+   "old_rank": 458655,
+   "new_rank": 449814,
+   "saving": 8841,
+   "root_object": "a93b69230c0e5759321f340c75ed3ddfe784ea159337d2891d67bba711b72ace",
+   "recipe": {
+    "root_operation": "uneven_strassen_sq",
+    "root_meta": "55,55,55:54,54,54",
+    "dag_nodes": 9,
+    "node_operations": {
+     "uneven_strassen": 1,
+     "qcsr": 1,
+     "permute": 4,
+     "lita_rect_family": 2,
+     "lita_odd_current": 1
+    },
+    "family_leaves": [
+     {
+      "D": 27,
+      "t": [
+       0,
+       0,
+       1
+      ],
+      "tensor": [
+       54,
+       54,
+       55
+      ],
+      "rank": 63136
+     },
+     {
+      "D": 27,
+      "t": [
+       0,
+       1,
+       1
+      ],
+      "tensor": [
+       54,
+       55,
+       55
+      ],
+      "rank": 64703
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 449814
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 14.7,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 113,
+   "old_rank": 507748,
+   "new_rank": 498244,
+   "saving": 9504,
+   "root_object": "cdbc34d41d0a92cd39ffa88075a1920598f374cd5cf7004778f3a71e572b2a49",
+   "recipe": {
+    "root_operation": "uneven_strassen_sq",
+    "root_meta": "57,57,57:56,56,56",
+    "dag_nodes": 9,
+    "node_operations": {
+     "uneven_strassen": 1,
+     "qcsr": 1,
+     "permute": 4,
+     "lita_rect_family": 2,
+     "lita_odd_current": 1
+    },
+    "family_leaves": [
+     {
+      "D": 28,
+      "t": [
+       0,
+       0,
+       1
+      ],
+      "tensor": [
+       56,
+       56,
+       57
+      ],
+      "rank": 69973
+     },
+     {
+      "D": 28,
+      "t": [
+       0,
+       1,
+       1
+      ],
+      "tensor": [
+       56,
+       57,
+       57
+      ],
+      "rank": 71654
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 498244
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 16.7,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 117,
+   "old_rank": 560217,
+   "new_rank": 550026,
+   "saving": 10191,
+   "root_object": "46e517cc6fdd55ed71213d8202aa50ca54b6596d607a248ff65201e1f8dba10f",
+   "recipe": {
+    "root_operation": "uneven_strassen_sq",
+    "root_meta": "59,59,59:58,58,58",
+    "dag_nodes": 9,
+    "node_operations": {
+     "uneven_strassen": 1,
+     "qcsr": 1,
+     "permute": 4,
+     "lita_rect_family": 2,
+     "lita_odd_current": 1
+    },
+    "family_leaves": [
+     {
+      "D": 29,
+      "t": [
+       0,
+       0,
+       1
+      ],
+      "tensor": [
+       58,
+       58,
+       59
+      ],
+      "rank": 77286
+     },
+     {
+      "D": 29,
+      "t": [
+       0,
+       1,
+       1
+      ],
+      "tensor": [
+       58,
+       59,
+       59
+      ],
+      "rank": 79085
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 550026
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 18.7,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 125,
+   "old_rank": 675304,
+   "new_rank": 664094,
+   "saving": 11210,
+   "root_object": "8f009dd3964077ed672d9538226701930a6cf5858602ba4a8d5972432a2a98df",
+   "recipe": {
+    "root_operation": "uneven_strassen_sq",
+    "root_meta": "63,63,63:62,62,62",
+    "dag_nodes": 9,
+    "node_operations": {
+     "uneven_strassen": 1,
+     "qcsr": 1,
+     "permute": 4,
+     "lita_rect_family": 2,
+     "lita_odd_current": 1
+    },
+    "family_leaves": [
+     {
+      "D": 31,
+      "t": [
+       0,
+       0,
+       1
+      ],
+      "tensor": [
+       62,
+       62,
+       63
+      ],
+      "rank": 93404
+     },
+     {
+      "D": 31,
+      "t": [
+       0,
+       1,
+       1
+      ],
+      "tensor": [
+       62,
+       63,
+       63
+      ],
+      "rank": 95451
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 664094
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 22.9,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 133,
+   "old_rank": 798832,
+   "new_rank": 792914,
+   "saving": 5918,
+   "root_object": "690efb26e5917b02ed6ff5fdfc2f7692a4b6eba3121d9320ea72a8ecb5adab06",
+   "recipe": {
+    "root_operation": "uneven_strassen_sq",
+    "root_meta": "67,67,67:66,66,66",
+    "dag_nodes": 9,
+    "node_operations": {
+     "uneven_strassen": 1,
+     "qcsr": 1,
+     "permute": 4,
+     "lita_rect_family": 2,
+     "lita_odd_current": 1
+    },
+    "family_leaves": [
+     {
+      "D": 33,
+      "t": [
+       0,
+       0,
+       1
+      ],
+      "tensor": [
+       66,
+       66,
+       67
+      ],
+      "rank": 111618
+     },
+     {
+      "D": 33,
+      "t": [
+       0,
+       1,
+       1
+      ],
+      "tensor": [
+       66,
+       67,
+       67
+      ],
+      "rank": 113929
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 792914
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 28.4,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 137,
+   "old_rank": 861480,
+   "new_rank": 853292,
+   "saving": 8188,
+   "root_object": "e53964bb157bdd13eb65baafa2a4dbfa9058a0fd396e5ff25b3d901918eb0c2c",
+   "recipe": {
+    "root_operation": "uneven_gen",
+    "root_meta": "4:35,34,34,34:35,34,34,34:35,34,34,34",
+    "dag_nodes": 10,
+    "node_operations": {
+     "general_uneven": 1,
+     "qcsr": 1,
+     "permute": 4,
+     "lita_rect_family": 2,
+     "lita_current": 1,
+     "lita_odd_current": 1
+    },
+    "family_leaves": [
+     {
+      "D": 17,
+      "t": [
+       0,
+       0,
+       1
+      ],
+      "tensor": [
+       34,
+       34,
+       35
+      ],
+      "rank": 17426
+     },
+     {
+      "D": 17,
+      "t": [
+       0,
+       1,
+       1
+      ],
+      "tensor": [
+       34,
+       35,
+       35
+      ],
+      "rank": 18073
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 853292
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 3.5,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 141,
+   "old_rank": 936536,
+   "new_rank": 934504,
+   "saving": 2032,
+   "root_object": "b4e1cd957b2d9586c94d5bab06b29d8bdea09e4e983f5a5c96f3164c9b76d633",
+   "recipe": {
+    "root_operation": "uneven_gen",
+    "root_meta": "3:36,35,35,35:36,35,35,35:35,35,36,35",
+    "dag_nodes": 7,
+    "node_operations": {
+     "general_uneven": 1,
+     "qcsr": 1,
+     "lita_current": 1,
+     "permute": 1,
+     "lita_rect_family": 2,
+     "lita_odd_current": 1
+    },
+    "family_leaves": [
+     {
+      "D": 18,
+      "t": [
+       -1,
+       -1,
+       0
+      ],
+      "tensor": [
+       35,
+       35,
+       36
+      ],
+      "rank": 19532
+     },
+     {
+      "D": 18,
+      "t": [
+       -1,
+       0,
+       0
+      ],
+      "tensor": [
+       35,
+       36,
+       36
+      ],
+      "rank": 19606
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 934504
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 5.6,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 145,
+   "old_rank": 1006608,
+   "new_rank": 998112,
+   "saving": 8496,
+   "root_object": "b59802d274686be8919680d1033011af6767ce799432343a4b7617ac4f3eeba5",
+   "recipe": {
+    "root_operation": "uneven_gen",
+    "root_meta": "4:37,36,36,36:37,36,36,36:37,36,36,36",
+    "dag_nodes": 10,
+    "node_operations": {
+     "general_uneven": 1,
+     "qcsr": 1,
+     "permute": 4,
+     "lita_rect_family": 2,
+     "lita_current": 1,
+     "lita_odd_current": 1
+    },
+    "family_leaves": [
+     {
+      "D": 18,
+      "t": [
+       0,
+       0,
+       1
+      ],
+      "tensor": [
+       36,
+       36,
+       37
+      ],
+      "rank": 20383
+     },
+     {
+      "D": 18,
+      "t": [
+       0,
+       1,
+       1
+      ],
+      "tensor": [
+       36,
+       37,
+       37
+      ],
+      "rank": 21104
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 998112
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 4.1,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 146,
+   "old_rank": 1038699,
+   "new_rank": 1023190,
+   "saving": 15509,
+   "root_object": "a01958db5d2a9ae15d98b096c3b2502f609340e8908722a805df26afac2bfd43",
+   "recipe": {
+    "root_operation": "rect_sq",
+    "root_meta": "-",
+    "dag_nodes": 12,
+    "node_operations": {
+     "uneven_strassen": 1,
+     "qcsr": 2,
+     "permute": 4,
+     "product": 2,
+     "lita_rect_family": 2,
+     "lita_current": 1
+    },
+    "family_leaves": [
+     {
+      "D": 18,
+      "t": [
+       0,
+       0,
+       1
+      ],
+      "tensor": [
+       36,
+       36,
+       37
+      ],
+      "rank": 20383
+     },
+     {
+      "D": 18,
+      "t": [
+       0,
+       1,
+       1
+      ],
+      "tensor": [
+       36,
+       37,
+       37
+      ],
+      "rank": 21104
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 1023190
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 19.6,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 149,
+   "old_rank": 1089184,
+   "new_rank": 1087048,
+   "saving": 2136,
+   "root_object": "bf5499b128abe5c3b1d046edef4ccf1a9582591d2a891e44c6f5ac4c8663072d",
+   "recipe": {
+    "root_operation": "uneven_gen",
+    "root_meta": "3:38,37,37,37:38,37,37,37:37,37,38,37",
+    "dag_nodes": 7,
+    "node_operations": {
+     "general_uneven": 1,
+     "qcsr": 1,
+     "lita_current": 1,
+     "permute": 1,
+     "lita_rect_family": 2,
+     "lita_odd_current": 1
+    },
+    "family_leaves": [
+     {
+      "D": 19,
+      "t": [
+       -1,
+       -1,
+       0
+      ],
+      "tensor": [
+       37,
+       37,
+       38
+      ],
+      "rank": 22720
+     },
+     {
+      "D": 19,
+      "t": [
+       -1,
+       0,
+       0
+      ],
+      "tensor": [
+       37,
+       38,
+       38
+      ],
+      "rank": 22798
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 1087048
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 6.7,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 153,
+   "old_rank": 1167096,
+   "new_rank": 1158412,
+   "saving": 8684,
+   "root_object": "1fc50a57fb68242a72c821575864acd7893cc90d3d8378c149174ee9e1ec8413",
+   "recipe": {
+    "root_operation": "uneven_gen",
+    "root_meta": "4:39,38,38,38:39,38,38,38:39,38,38,38",
+    "dag_nodes": 10,
+    "node_operations": {
+     "general_uneven": 1,
+     "qcsr": 1,
+     "permute": 4,
+     "lita_rect_family": 2,
+     "lita_current": 1,
+     "lita_odd_current": 1
+    },
+    "family_leaves": [
+     {
+      "D": 19,
+      "t": [
+       0,
+       0,
+       1
+      ],
+      "tensor": [
+       38,
+       38,
+       39
+      ],
+      "rank": 23656
+     },
+     {
+      "D": 19,
+      "t": [
+       0,
+       1,
+       1
+      ],
+      "tensor": [
+       38,
+       39,
+       39
+      ],
+      "rank": 24455
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 1158412
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 4.9,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 154,
+   "old_rank": 1203382,
+   "new_rank": 1187242,
+   "saving": 16140,
+   "root_object": "790a2b1b844723b265fb2ea756145d16b58440e7c870e8cf6fafcff40fa4d963",
+   "recipe": {
+    "root_operation": "uneven_gen",
+    "root_meta": "4:39,39,38,38:39,39,38,38:39,39,38,38",
+    "dag_nodes": 9,
+    "node_operations": {
+     "general_uneven": 1,
+     "qcsr": 1,
+     "permute": 4,
+     "lita_rect_family": 2,
+     "lita_odd_current": 1
+    },
+    "family_leaves": [
+     {
+      "D": 19,
+      "t": [
+       0,
+       0,
+       1
+      ],
+      "tensor": [
+       38,
+       38,
+       39
+      ],
+      "rank": 23656
+     },
+     {
+      "D": 19,
+      "t": [
+       0,
+       1,
+       1
+      ],
+      "tensor": [
+       38,
+       39,
+       39
+      ],
+      "rank": 24455
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 1187242
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 4.8,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 157,
+   "old_rank": 1257544,
+   "new_rank": 1255304,
+   "saving": 2240,
+   "root_object": "efe050706bb2b8e0c24062eaaca5dbc813fbda5bfcc37a1f13a2625914d5e4fb",
+   "recipe": {
+    "root_operation": "uneven_gen",
+    "root_meta": "3:40,39,39,39:40,39,39,39:39,39,40,39",
+    "dag_nodes": 7,
+    "node_operations": {
+     "general_uneven": 1,
+     "qcsr": 1,
+     "lita_current": 1,
+     "permute": 1,
+     "lita_rect_family": 2,
+     "lita_odd_current": 1
+    },
+    "family_leaves": [
+     {
+      "D": 20,
+      "t": [
+       -1,
+       -1,
+       0
+      ],
+      "tensor": [
+       39,
+       39,
+       40
+      ],
+      "rank": 26236
+     },
+     {
+      "D": 20,
+      "t": [
+       -1,
+       0,
+       0
+      ],
+      "tensor": [
+       39,
+       40,
+       40
+      ],
+      "rank": 26318
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 1255304
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 8.0,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 161,
+   "old_rank": 1343712,
+   "new_rank": 1334976,
+   "saving": 8736,
+   "root_object": "ce9df5823d274b0545bdae3ed514e7ef9b734c0c720e9b3b917d7cf67b8787a1",
+   "recipe": {
+    "root_operation": "uneven_gen",
+    "root_meta": "4:41,40,40,40:41,40,40,40:41,40,40,40",
+    "dag_nodes": 10,
+    "node_operations": {
+     "general_uneven": 1,
+     "qcsr": 1,
+     "permute": 4,
+     "lita_rect_family": 2,
+     "lita_current": 1,
+     "lita_odd_current": 1
+    },
+    "family_leaves": [
+     {
+      "D": 20,
+      "t": [
+       0,
+       0,
+       1
+      ],
+      "tensor": [
+       40,
+       40,
+       41
+      ],
+      "rank": 27261
+     },
+     {
+      "D": 20,
+      "t": [
+       0,
+       1,
+       1
+      ],
+      "tensor": [
+       40,
+       41,
+       41
+      ],
+      "rank": 28142
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 1334976
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 5.7,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 162,
+   "old_rank": 1384573,
+   "new_rank": 1366764,
+   "saving": 17809,
+   "root_object": "1bb50d4093ff4c7e4137bf86eeb6c27516635f443fc6363b545d14ef509635fe",
+   "recipe": {
+    "root_operation": "uneven_gen",
+    "root_meta": "4:41,41,40,40:41,41,40,40:41,41,40,40",
+    "dag_nodes": 9,
+    "node_operations": {
+     "general_uneven": 1,
+     "qcsr": 1,
+     "permute": 4,
+     "lita_rect_family": 2,
+     "lita_odd_current": 1
+    },
+    "family_leaves": [
+     {
+      "D": 20,
+      "t": [
+       0,
+       0,
+       1
+      ],
+      "tensor": [
+       40,
+       40,
+       41
+      ],
+      "rank": 27261
+     },
+     {
+      "D": 20,
+      "t": [
+       0,
+       1,
+       1
+      ],
+      "tensor": [
+       40,
+       41,
+       41
+      ],
+      "rank": 28142
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 1366764
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 5.8,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 165,
+   "old_rank": 1442384,
+   "new_rank": 1440040,
+   "saving": 2344,
+   "root_object": "db88c9ab4e49a519409582f78dd8f3a2258d810d332925292758cd63bc1f454f",
+   "recipe": {
+    "root_operation": "uneven_gen",
+    "root_meta": "3:42,41,41,41:42,41,41,41:41,41,42,41",
+    "dag_nodes": 7,
+    "node_operations": {
+     "general_uneven": 1,
+     "qcsr": 1,
+     "lita_current": 1,
+     "permute": 1,
+     "lita_rect_family": 2,
+     "lita_odd_current": 1
+    },
+    "family_leaves": [
+     {
+      "D": 21,
+      "t": [
+       -1,
+       -1,
+       0
+      ],
+      "tensor": [
+       41,
+       41,
+       42
+      ],
+      "rank": 30096
+     },
+     {
+      "D": 21,
+      "t": [
+       -1,
+       0,
+       0
+      ],
+      "tensor": [
+       41,
+       42,
+       42
+      ],
+      "rank": 30182
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 1440040
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 9.2,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 169,
+   "old_rank": 1537224,
+   "new_rank": 1528588,
+   "saving": 8636,
+   "root_object": "1cdebaa67a62e14c762b770a66ac5aa8a2cb3329fe87b0ca4db9d2437a592a8c",
+   "recipe": {
+    "root_operation": "uneven_gen",
+    "root_meta": "4:43,42,42,42:43,42,42,42:43,42,42,42",
+    "dag_nodes": 10,
+    "node_operations": {
+     "general_uneven": 1,
+     "qcsr": 1,
+     "permute": 4,
+     "lita_rect_family": 2,
+     "lita_current": 1,
+     "lita_odd_current": 1
+    },
+    "family_leaves": [
+     {
+      "D": 21,
+      "t": [
+       0,
+       0,
+       1
+      ],
+      "tensor": [
+       42,
+       42,
+       43
+      ],
+      "rank": 31214
+     },
+     {
+      "D": 21,
+      "t": [
+       0,
+       1,
+       1
+      ],
+      "tensor": [
+       42,
+       43,
+       43
+      ],
+      "rank": 32181
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 1528588
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 6.7,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 171,
+   "old_rank": 1641699,
+   "new_rank": 1592112,
+   "saving": 49587,
+   "root_object": "b214f551e67ca5cc1a018b9bb981493696dc9c7487ca59c32b160324d2505fd5",
+   "recipe": {
+    "root_operation": "nov",
+    "root_meta": "-",
+    "dag_nodes": 3,
+    "node_operations": {
+     "general_uneven": 1,
+     "qcsr": 1,
+     "lita_odd_current": 1
+    },
+    "family_leaves": [],
+    "source": "November-table recipe (not packaged in November)"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 1592112
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 0.5,
+    "family_objects": null,
+    "family_ranks_counted": null
+   }
+  },
+  {
+   "n": 173,
+   "old_rank": 1644472,
+   "new_rank": 1642024,
+   "saving": 2448,
+   "root_object": "a43ff9a8a73eecd244a67d7b67b2adb6e311dfd0960e071b0a17a211df8188ea",
+   "recipe": {
+    "root_operation": "uneven_gen",
+    "root_meta": "3:44,43,43,43:44,43,43,43:43,43,44,43",
+    "dag_nodes": 7,
+    "node_operations": {
+     "general_uneven": 1,
+     "qcsr": 1,
+     "lita_current": 1,
+     "permute": 1,
+     "lita_rect_family": 2,
+     "lita_odd_current": 1
+    },
+    "family_leaves": [
+     {
+      "D": 22,
+      "t": [
+       -1,
+       -1,
+       0
+      ],
+      "tensor": [
+       43,
+       43,
+       44
+      ],
+      "rank": 34316
+     },
+     {
+      "D": 22,
+      "t": [
+       -1,
+       0,
+       0
+      ],
+      "tensor": [
+       43,
+       44,
+       44
+      ],
+      "rank": 34406
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 1642024
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 10.7,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 177,
+   "old_rank": 1748400,
+   "new_rank": 1740032,
+   "saving": 8368,
+   "root_object": "65a2b5703edaabdcc9625806db4325a622c24dbc1d6b4a63fbfa3f1f19933e4e",
+   "recipe": {
+    "root_operation": "uneven_gen",
+    "root_meta": "4:45,44,44,44:45,44,44,44:45,44,44,44",
+    "dag_nodes": 10,
+    "node_operations": {
+     "general_uneven": 1,
+     "qcsr": 1,
+     "permute": 4,
+     "lita_rect_family": 2,
+     "lita_current": 1,
+     "lita_odd_current": 1
+    },
+    "family_leaves": [
+     {
+      "D": 22,
+      "t": [
+       0,
+       0,
+       1
+      ],
+      "tensor": [
+       44,
+       44,
+       45
+      ],
+      "rank": 35531
+     },
+     {
+      "D": 22,
+      "t": [
+       0,
+       1,
+       1
+      ],
+      "tensor": [
+       44,
+       45,
+       45
+      ],
+      "rank": 36588
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 1740032
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 7.7,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 178,
+   "old_rank": 1798990,
+   "new_rank": 1778168,
+   "saving": 20822,
+   "root_object": "cbe2e578fed6d6174d4f7267d85d8c2fa7882b92e50b9376e5989825cb3d6742",
+   "recipe": {
+    "root_operation": "uneven_gen",
+    "root_meta": "4:45,45,44,44:45,45,44,44:45,45,44,44",
+    "dag_nodes": 9,
+    "node_operations": {
+     "general_uneven": 1,
+     "qcsr": 1,
+     "permute": 4,
+     "lita_rect_family": 2,
+     "lita_odd_current": 1
+    },
+    "family_leaves": [
+     {
+      "D": 22,
+      "t": [
+       0,
+       0,
+       1
+      ],
+      "tensor": [
+       44,
+       44,
+       45
+      ],
+      "rank": 35531
+     },
+     {
+      "D": 22,
+      "t": [
+       0,
+       1,
+       1
+      ],
+      "tensor": [
+       44,
+       45,
+       45
+      ],
+      "rank": 36588
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 1778168
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 7.7,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 181,
+   "old_rank": 1864576,
+   "new_rank": 1862024,
+   "saving": 2552,
+   "root_object": "c4ece9e944062c0172d05c147b98ec57bda051ea31a264d98216704ffbb70c05",
+   "recipe": {
+    "root_operation": "uneven_gen",
+    "root_meta": "3:46,45,45,45:46,45,45,45:45,45,46,45",
+    "dag_nodes": 7,
+    "node_operations": {
+     "general_uneven": 1,
+     "qcsr": 1,
+     "lita_current": 1,
+     "permute": 1,
+     "lita_rect_family": 2,
+     "lita_odd_current": 1
+    },
+    "family_leaves": [
+     {
+      "D": 23,
+      "t": [
+       -1,
+       -1,
+       0
+      ],
+      "tensor": [
+       45,
+       45,
+       46
+      ],
+      "rank": 38912
+     },
+     {
+      "D": 23,
+      "t": [
+       -1,
+       0,
+       0
+      ],
+      "tensor": [
+       45,
+       46,
+       46
+      ],
+      "rank": 39006
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 1862024
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 12.5,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 185,
+   "old_rank": 1978008,
+   "new_rank": 1970092,
+   "saving": 7916,
+   "root_object": "5543594ebd925e282ede1b8ead7c156635182839f3e16e4a31cb3debee74d977",
+   "recipe": {
+    "root_operation": "uneven_gen",
+    "root_meta": "4:47,46,46,46:47,46,46,46:47,46,46,46",
+    "dag_nodes": 10,
+    "node_operations": {
+     "general_uneven": 1,
+     "qcsr": 1,
+     "permute": 4,
+     "lita_rect_family": 2,
+     "lita_current": 1,
+     "lita_odd_current": 1
+    },
+    "family_leaves": [
+     {
+      "D": 23,
+      "t": [
+       0,
+       0,
+       1
+      ],
+      "tensor": [
+       46,
+       46,
+       47
+      ],
+      "rank": 40228
+     },
+     {
+      "D": 23,
+      "t": [
+       0,
+       1,
+       1
+      ],
+      "tensor": [
+       46,
+       47,
+       47
+      ],
+      "rank": 41379
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 1970092
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 8.8,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 186,
+   "old_rank": 2033284,
+   "new_rank": 2011618,
+   "saving": 21666,
+   "root_object": "613862ce7eb7787895c743fda0fb93a826073f33a70f82328092221c9d4a31c5",
+   "recipe": {
+    "root_operation": "uneven_gen",
+    "root_meta": "4:47,47,46,46:47,47,46,46:47,47,46,46",
+    "dag_nodes": 9,
+    "node_operations": {
+     "general_uneven": 1,
+     "qcsr": 1,
+     "permute": 4,
+     "lita_rect_family": 2,
+     "lita_odd_current": 1
+    },
+    "family_leaves": [
+     {
+      "D": 23,
+      "t": [
+       0,
+       0,
+       1
+      ],
+      "tensor": [
+       46,
+       46,
+       47
+      ],
+      "rank": 40228
+     },
+     {
+      "D": 23,
+      "t": [
+       0,
+       1,
+       1
+      ],
+      "tensor": [
+       46,
+       47,
+       47
+      ],
+      "rank": 41379
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 2011618
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 8.9,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 187,
+   "old_rank": 2104959,
+   "new_rank": 2042544,
+   "saving": 62415,
+   "root_object": "da5d45f14ed853a6538da43c5a054e95ea4fdddbd32f9069dadd51f2f753fac2",
+   "recipe": {
+    "root_operation": "nov",
+    "root_meta": "-",
+    "dag_nodes": 3,
+    "node_operations": {
+     "general_uneven": 1,
+     "qcsr": 1,
+     "lita_odd_current": 1
+    },
+    "family_leaves": [],
+    "source": "November-table recipe (not packaged in November)"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 2042544
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 0.6,
+    "family_objects": null,
+    "family_ranks_counted": null
+   }
+  },
+  {
+   "n": 189,
+   "old_rank": 2103464,
+   "new_rank": 2100808,
+   "saving": 2656,
+   "root_object": "f2113a0724ec40a8d8525acdb7c079161bb7d57c75f5bd6369efc69ee7d1bae1",
+   "recipe": {
+    "root_operation": "uneven_gen",
+    "root_meta": "3:48,47,47,47:48,47,47,47:47,47,48,47",
+    "dag_nodes": 7,
+    "node_operations": {
+     "general_uneven": 1,
+     "qcsr": 1,
+     "lita_current": 1,
+     "permute": 1,
+     "lita_rect_family": 2,
+     "lita_odd_current": 1
+    },
+    "family_leaves": [
+     {
+      "D": 24,
+      "t": [
+       -1,
+       -1,
+       0
+      ],
+      "tensor": [
+       47,
+       47,
+       48
+      ],
+      "rank": 43900
+     },
+     {
+      "D": 24,
+      "t": [
+       -1,
+       0,
+       0
+      ],
+      "tensor": [
+       47,
+       48,
+       48
+      ],
+      "rank": 43998
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 2100808
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 14.7,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 193,
+   "old_rank": 2226816,
+   "new_rank": 2219552,
+   "saving": 7264,
+   "root_object": "58e544b8f4fa37fe18fcbf28f6d3ae78128a927e61a536f91ad295d58a5c7f87",
+   "recipe": {
+    "root_operation": "uneven_gen",
+    "root_meta": "4:49,48,48,48:49,48,48,48:49,48,48,48",
+    "dag_nodes": 10,
+    "node_operations": {
+     "general_uneven": 1,
+     "qcsr": 1,
+     "permute": 4,
+     "lita_rect_family": 2,
+     "lita_current": 1,
+     "lita_odd_current": 1
+    },
+    "family_leaves": [
+     {
+      "D": 24,
+      "t": [
+       0,
+       0,
+       1
+      ],
+      "tensor": [
+       48,
+       48,
+       49
+      ],
+      "rank": 45321
+     },
+     {
+      "D": 24,
+      "t": [
+       0,
+       1,
+       1
+      ],
+      "tensor": [
+       48,
+       49,
+       49
+      ],
+      "rank": 46570
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 2219552
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 10.3,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 194,
+   "old_rank": 2286898,
+   "new_rank": 2264612,
+   "saving": 22286,
+   "root_object": "c647cdb9e438e73f8ce7fd08a95ef70050815b7e9ea9947e8f9272e01538dbfd",
+   "recipe": {
+    "root_operation": "uneven_gen",
+    "root_meta": "4:49,49,48,48:49,49,48,48:49,49,48,48",
+    "dag_nodes": 9,
+    "node_operations": {
+     "general_uneven": 1,
+     "qcsr": 1,
+     "permute": 4,
+     "lita_rect_family": 2,
+     "lita_odd_current": 1
+    },
+    "family_leaves": [
+     {
+      "D": 24,
+      "t": [
+       0,
+       0,
+       1
+      ],
+      "tensor": [
+       48,
+       48,
+       49
+      ],
+      "rank": 45321
+     },
+     {
+      "D": 24,
+      "t": [
+       0,
+       1,
+       1
+      ],
+      "tensor": [
+       48,
+       49,
+       49
+      ],
+      "rank": 46570
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 2264612
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 10.1,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 195,
+   "old_rank": 2364873,
+   "new_rank": 2296464,
+   "saving": 68409,
+   "root_object": "9eebb0981a36c0bac563f65d0b24d679deec528640fec4bdeafdbcd533893dd4",
+   "recipe": {
+    "root_operation": "nov",
+    "root_meta": "-",
+    "dag_nodes": 3,
+    "node_operations": {
+     "general_uneven": 1,
+     "qcsr": 1,
+     "lita_odd_current": 1
+    },
+    "family_leaves": [],
+    "source": "November-table recipe (not packaged in November)"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 2296464
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 0.6,
+    "family_objects": null,
+    "family_ranks_counted": null
+   }
+  },
+  {
+   "n": 197,
+   "old_rank": 2361904,
+   "new_rank": 2359144,
+   "saving": 2760,
+   "root_object": "761147f081d7a57844fc2440dc89b2b227d3a273e7c3593d52a03f7c9429b83e",
+   "recipe": {
+    "root_operation": "uneven_gen",
+    "root_meta": "3:50,49,49,49:50,49,49,49:49,49,50,49",
+    "dag_nodes": 7,
+    "node_operations": {
+     "general_uneven": 1,
+     "qcsr": 1,
+     "lita_current": 1,
+     "permute": 1,
+     "lita_rect_family": 2,
+     "lita_odd_current": 1
+    },
+    "family_leaves": [
+     {
+      "D": 25,
+      "t": [
+       -1,
+       -1,
+       0
+      ],
+      "tensor": [
+       49,
+       49,
+       50
+      ],
+      "rank": 49296
+     },
+     {
+      "D": 25,
+      "t": [
+       -1,
+       0,
+       0
+      ],
+      "tensor": [
+       49,
+       50,
+       50
+      ],
+      "rank": 49398
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 2359144
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 16.4,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 201,
+   "old_rank": 2495592,
+   "new_rank": 2489196,
+   "saving": 6396,
+   "root_object": "421344b60207b1eda001e0d25d4916e670bf2d693dd0346a45d78efb59e7c853",
+   "recipe": {
+    "root_operation": "uneven_gen",
+    "root_meta": "4:51,50,50,50:51,50,50,50:51,50,50,50",
+    "dag_nodes": 10,
+    "node_operations": {
+     "general_uneven": 1,
+     "qcsr": 1,
+     "permute": 4,
+     "lita_rect_family": 2,
+     "lita_current": 1,
+     "lita_odd_current": 1
+    },
+    "family_leaves": [
+     {
+      "D": 25,
+      "t": [
+       0,
+       0,
+       1
+      ],
+      "tensor": [
+       50,
+       50,
+       51
+      ],
+      "rank": 50826
+     },
+     {
+      "D": 25,
+      "t": [
+       0,
+       1,
+       1
+      ],
+      "tensor": [
+       50,
+       51,
+       51
+      ],
+      "rank": 52177
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 2489196
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 11.7,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 202,
+   "old_rank": 2560780,
+   "new_rank": 2537620,
+   "saving": 23160,
+   "root_object": "d0f49c699610142c7a05828649f71042bacc2faa73a5014ce965bc9d77d208fe",
+   "recipe": {
+    "root_operation": "uneven2",
+    "root_meta": "562:51,51,51:50,50,50",
+    "dag_nodes": 8,
+    "node_operations": {
+     "general_uneven": 1,
+     "qcsr": 1,
+     "lita_odd_current": 1,
+     "lita_rect_family": 2,
+     "permute": 3
+    },
+    "family_leaves": [
+     {
+      "D": 25,
+      "t": [
+       0,
+       0,
+       1
+      ],
+      "tensor": [
+       50,
+       50,
+       51
+      ],
+      "rank": 50826
+     },
+     {
+      "D": 25,
+      "t": [
+       0,
+       1,
+       1
+      ],
+      "tensor": [
+       50,
+       51,
+       51
+      ],
+      "rank": 52177
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 2537620
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 11.9,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 205,
+   "old_rank": 2640664,
+   "new_rank": 2637328,
+   "saving": 3336,
+   "root_object": "a283c6e6356e8c3947e5f219a2e33068752f23c561a760ec12a2a255fad0f5ab",
+   "recipe": {
+    "root_operation": "uneven2",
+    "root_meta": "1305:35,35,35:34,34,34",
+    "dag_nodes": 10,
+    "node_operations": {
+     "general_uneven": 1,
+     "qcsr": 1,
+     "lita_odd_current": 1,
+     "lita_current": 1,
+     "permute": 4,
+     "lita_rect_family": 2
+    },
+    "family_leaves": [
+     {
+      "D": 17,
+      "t": [
+       0,
+       0,
+       1
+      ],
+      "tensor": [
+       34,
+       34,
+       35
+      ],
+      "rank": 17426
+     },
+     {
+      "D": 17,
+      "t": [
+       0,
+       1,
+       1
+      ],
+      "tensor": [
+       34,
+       35,
+       35
+      ],
+      "rank": 18073
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 2637328
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 3.6,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 209,
+   "old_rank": 2785104,
+   "new_rank": 2779808,
+   "saving": 5296,
+   "root_object": "f6b0145b254bc12653ef199974ba7a805e87d373f3219149fd693f0011614720",
+   "recipe": {
+    "root_operation": "uneven_gen",
+    "root_meta": "4:53,52,52,52:53,52,52,52:53,52,52,52",
+    "dag_nodes": 10,
+    "node_operations": {
+     "general_uneven": 1,
+     "qcsr": 1,
+     "permute": 4,
+     "lita_rect_family": 2,
+     "lita_current": 1,
+     "lita_odd_current": 1
+    },
+    "family_leaves": [
+     {
+      "D": 26,
+      "t": [
+       0,
+       0,
+       1
+      ],
+      "tensor": [
+       52,
+       52,
+       53
+      ],
+      "rank": 56759
+     },
+     {
+      "D": 26,
+      "t": [
+       0,
+       1,
+       1
+      ],
+      "tensor": [
+       52,
+       53,
+       53
+      ],
+      "rank": 58216
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 2779808
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 13.4,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 211,
+   "old_rank": 2946273,
+   "new_rank": 2865552,
+   "saving": 80721,
+   "root_object": "68f7fb410aa16167066044bb637d839cebb7f43ce2d323d9e3e916e9ca98104f",
+   "recipe": {
+    "root_operation": "nov",
+    "root_meta": "-",
+    "dag_nodes": 3,
+    "node_operations": {
+     "general_uneven": 1,
+     "qcsr": 1,
+     "lita_odd_current": 1
+    },
+    "family_leaves": [],
+    "source": "November-table recipe (not packaged in November)"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 2865552
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 0.7,
+    "family_objects": null,
+    "family_ranks_counted": null
+   }
+  },
+  {
+   "n": 213,
+   "old_rank": 2940512,
+   "new_rank": 2937544,
+   "saving": 2968,
+   "root_object": "522df2db1d18aa9a02559f6be312a51dfa60e459cddcd5642b6888f100fdafdd",
+   "recipe": {
+    "root_operation": "uneven_gen",
+    "root_meta": "3:54,53,53,53:54,53,53,53:53,53,54,53",
+    "dag_nodes": 7,
+    "node_operations": {
+     "general_uneven": 1,
+     "qcsr": 1,
+     "lita_current": 1,
+     "permute": 1,
+     "lita_rect_family": 2,
+     "lita_odd_current": 1
+    },
+    "family_leaves": [
+     {
+      "D": 27,
+      "t": [
+       -1,
+       -1,
+       0
+      ],
+      "tensor": [
+       53,
+       53,
+       54
+      ],
+      "rank": 61376
+     },
+     {
+      "D": 27,
+      "t": [
+       -1,
+       0,
+       0
+      ],
+      "tensor": [
+       53,
+       54,
+       54
+      ],
+      "rank": 61486
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 2937544
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 22.1,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 217,
+   "old_rank": 3096120,
+   "new_rank": 3086420,
+   "saving": 9700,
+   "root_object": "b4e6b2446a9da3362bfe8338e7e6353c321c4f854684e115976d9bc75135a988",
+   "recipe": {
+    "root_operation": "uneven2",
+    "root_meta": "1305:37,37,37:36,36,36",
+    "dag_nodes": 10,
+    "node_operations": {
+     "general_uneven": 1,
+     "qcsr": 1,
+     "lita_odd_current": 1,
+     "lita_current": 1,
+     "permute": 4,
+     "lita_rect_family": 2
+    },
+    "family_leaves": [
+     {
+      "D": 18,
+      "t": [
+       0,
+       0,
+       1
+      ],
+      "tensor": [
+       36,
+       36,
+       37
+      ],
+      "rank": 20383
+     },
+     {
+      "D": 18,
+      "t": [
+       0,
+       1,
+       1
+      ],
+      "tensor": [
+       36,
+       37,
+       37
+      ],
+      "rank": 21104
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 3086420
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 4.2,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 218,
+   "old_rank": 3172036,
+   "new_rank": 3144108,
+   "saving": 27928,
+   "root_object": "ea260d63bd56614207adcb427ee2f966ec5cb2c098cbf8d806f9f60a3e7ab2f4",
+   "recipe": {
+    "root_operation": "uneven2",
+    "root_meta": "562:55,55,55:54,54,54",
+    "dag_nodes": 8,
+    "node_operations": {
+     "general_uneven": 1,
+     "qcsr": 1,
+     "lita_odd_current": 1,
+     "lita_rect_family": 2,
+     "permute": 3
+    },
+    "family_leaves": [
+     {
+      "D": 27,
+      "t": [
+       0,
+       0,
+       1
+      ],
+      "tensor": [
+       54,
+       54,
+       55
+      ],
+      "rank": 63136
+     },
+     {
+      "D": 27,
+      "t": [
+       0,
+       1,
+       1
+      ],
+      "tensor": [
+       54,
+       55,
+       55
+      ],
+      "rank": 64703
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 3144108
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 15.4,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 221,
+   "old_rank": 3262216,
+   "new_rank": 3259144,
+   "saving": 3072,
+   "root_object": "7efbe56d576c809f27853d051e8e500547938ec1f9979009554886af23fb046f",
+   "recipe": {
+    "root_operation": "uneven_gen",
+    "root_meta": "3:56,55,55,55:56,55,55,55:55,55,56,55",
+    "dag_nodes": 7,
+    "node_operations": {
+     "general_uneven": 1,
+     "qcsr": 1,
+     "lita_current": 1,
+     "permute": 1,
+     "lita_rect_family": 2,
+     "lita_odd_current": 1
+    },
+    "family_leaves": [
+     {
+      "D": 28,
+      "t": [
+       -1,
+       -1,
+       0
+      ],
+      "tensor": [
+       55,
+       55,
+       56
+      ],
+      "rank": 68092
+     },
+     {
+      "D": 28,
+      "t": [
+       -1,
+       0,
+       0
+      ],
+      "tensor": [
+       55,
+       56,
+       56
+      ],
+      "rank": 68206
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 3259144
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 24.6,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 225,
+   "old_rank": 3429408,
+   "new_rank": 3426168,
+   "saving": 3240,
+   "root_object": "0f7a9677e3e5e0bb80b8f203a245c2e6de622972ad5e289bb1ee79f2a402e871",
+   "recipe": {
+    "root_operation": "uneven2",
+    "root_meta": "549:57,57,57:56,56,56",
+    "dag_nodes": 8,
+    "node_operations": {
+     "general_uneven": 1,
+     "qcsr": 1,
+     "lita_odd_current": 1,
+     "lita_rect_family": 2,
+     "permute": 3
+    },
+    "family_leaves": [
+     {
+      "D": 28,
+      "t": [
+       0,
+       0,
+       1
+      ],
+      "tensor": [
+       56,
+       56,
+       57
+      ],
+      "rank": 69973
+     },
+     {
+      "D": 28,
+      "t": [
+       0,
+       1,
+       1
+      ],
+      "tensor": [
+       56,
+       57,
+       57
+      ],
+      "rank": 71654
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 3426168
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 17.2,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 226,
+   "old_rank": 3490607,
+   "new_rank": 3480520,
+   "saving": 10087,
+   "root_object": "71cda794633ad2e2784c61100a507f4b0c8d75948e4a469cbbeabdc7f7e3252d",
+   "recipe": {
+    "root_operation": "uneven2",
+    "root_meta": "562:57,57,57:56,56,56",
+    "dag_nodes": 8,
+    "node_operations": {
+     "general_uneven": 1,
+     "qcsr": 1,
+     "lita_odd_current": 1,
+     "lita_rect_family": 2,
+     "permute": 3
+    },
+    "family_leaves": [
+     {
+      "D": 28,
+      "t": [
+       0,
+       0,
+       1
+      ],
+      "tensor": [
+       56,
+       56,
+       57
+      ],
+      "rank": 69973
+     },
+     {
+      "D": 28,
+      "t": [
+       0,
+       1,
+       1
+      ],
+      "tensor": [
+       56,
+       57,
+       57
+      ],
+      "rank": 71654
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 3480520
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 17.1,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 229,
+   "old_rank": 3606544,
+   "new_rank": 3583680,
+   "saving": 22864,
+   "root_object": "a8d2f8f8ae0ecf0372a83cdf72a84ac0da78c01b99457db45c5935ec533bde39",
+   "recipe": {
+    "root_operation": "uneven2",
+    "root_meta": "1305:39,39,39:38,38,38",
+    "dag_nodes": 10,
+    "node_operations": {
+     "general_uneven": 1,
+     "qcsr": 1,
+     "lita_odd_current": 1,
+     "lita_current": 1,
+     "permute": 4,
+     "lita_rect_family": 2
+    },
+    "family_leaves": [
+     {
+      "D": 19,
+      "t": [
+       0,
+       0,
+       1
+      ],
+      "tensor": [
+       38,
+       38,
+       39
+      ],
+      "rank": 23656
+     },
+     {
+      "D": 19,
+      "t": [
+       0,
+       1,
+       1
+      ],
+      "tensor": [
+       38,
+       39,
+       39
+      ],
+      "rank": 24455
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 3583680
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 5.0,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 233,
+   "old_rank": 3785736,
+   "new_rank": 3781920,
+   "saving": 3816,
+   "root_object": "e29293c7347e8dd99675f444f63859e107ae7e07ac33e6503b09fddf0ac63e4e",
+   "recipe": {
+    "root_operation": "uneven2",
+    "root_meta": "549:59,59,59:58,58,58",
+    "dag_nodes": 8,
+    "node_operations": {
+     "general_uneven": 1,
+     "qcsr": 1,
+     "lita_odd_current": 1,
+     "lita_rect_family": 2,
+     "permute": 3
+    },
+    "family_leaves": [
+     {
+      "D": 29,
+      "t": [
+       0,
+       0,
+       1
+      ],
+      "tensor": [
+       58,
+       58,
+       59
+      ],
+      "rank": 77286
+     },
+     {
+      "D": 29,
+      "t": [
+       0,
+       1,
+       1
+      ],
+      "tensor": [
+       58,
+       59,
+       59
+      ],
+      "rank": 79085
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 3781920
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 19.2,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 234,
+   "old_rank": 3873196,
+   "new_rank": 3840068,
+   "saving": 33128,
+   "root_object": "9b3c263ea4e330f229d6a84b3d6bf7d3c17262c3675586e3a75053ac98c3e4a1",
+   "recipe": {
+    "root_operation": "uneven2",
+    "root_meta": "562:59,59,59:58,58,58",
+    "dag_nodes": 8,
+    "node_operations": {
+     "general_uneven": 1,
+     "qcsr": 1,
+     "lita_odd_current": 1,
+     "lita_rect_family": 2,
+     "permute": 3
+    },
+    "family_leaves": [
+     {
+      "D": 29,
+      "t": [
+       0,
+       0,
+       1
+      ],
+      "tensor": [
+       58,
+       58,
+       59
+      ],
+      "rank": 77286
+     },
+     {
+      "D": 29,
+      "t": [
+       0,
+       1,
+       1
+      ],
+      "tensor": [
+       58,
+       59,
+       59
+      ],
+      "rank": 79085
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 3840068
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 19.0,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 237,
+   "old_rank": 3974264,
+   "new_rank": 3970456,
+   "saving": 3808,
+   "root_object": "03d019a19625c2fe7e02b107328e931f43cec28356d2478c1cce4d09300b24c0",
+   "recipe": {
+    "root_operation": "uneven_gen",
+    "root_meta": "3:60,59,59,59:60,59,59,59:59,59,60,59",
+    "dag_nodes": 12,
+    "node_operations": {
+     "general_uneven": 1,
+     "qcsr": 2,
+     "lita_current": 2,
+     "permute": 2,
+     "uneven_strassen": 2,
+     "lita_rect_family": 2,
+     "lita_odd_current": 1
+    },
+    "family_leaves": [
+     {
+      "D": 15,
+      "t": [
+       -1,
+       -1,
+       0
+      ],
+      "tensor": [
+       29,
+       29,
+       30
+      ],
+      "rank": 11776
+     },
+     {
+      "D": 15,
+      "t": [
+       -1,
+       0,
+       0
+      ],
+      "tensor": [
+       29,
+       30,
+       30
+      ],
+      "rank": 11838
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 3970456
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 10.4,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 241,
+   "old_rank": 4165872,
+   "new_rank": 4131556,
+   "saving": 34316,
+   "root_object": "9afaeb4bc1c868460888d6870a0529baabdf0102d9f8a43de58025c5d24fa72a",
+   "recipe": {
+    "root_operation": "uneven2",
+    "root_meta": "1305:41,41,41:40,40,40",
+    "dag_nodes": 10,
+    "node_operations": {
+     "general_uneven": 1,
+     "qcsr": 1,
+     "lita_odd_current": 1,
+     "lita_current": 1,
+     "permute": 4,
+     "lita_rect_family": 2
+    },
+    "family_leaves": [
+     {
+      "D": 20,
+      "t": [
+       0,
+       0,
+       1
+      ],
+      "tensor": [
+       40,
+       40,
+       41
+      ],
+      "rank": 27261
+     },
+     {
+      "D": 20,
+      "t": [
+       0,
+       1,
+       1
+      ],
+      "tensor": [
+       40,
+       41,
+       41
+      ],
+      "rank": 28142
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 4131556
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 5.8,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 242,
+   "old_rank": 4246597,
+   "new_rank": 4223520,
+   "saving": 23077,
+   "root_object": "c9415aa80c5043c8878a4d991b981a72522aeb8a4eff84b8795ca3e2c960a4b8",
+   "recipe": {
+    "root_operation": "uneven2",
+    "root_meta": "562:61,61,61:60,60,60",
+    "dag_nodes": 8,
+    "node_operations": {
+     "general_uneven": 1,
+     "qcsr": 1,
+     "lita_odd_current": 1,
+     "lita_rect_family": 2,
+     "permute": 3
+    },
+    "family_leaves": [
+     {
+      "D": 30,
+      "t": [
+       0,
+       0,
+       1
+      ],
+      "tensor": [
+       60,
+       60,
+       61
+      ],
+      "rank": 85091
+     },
+     {
+      "D": 30,
+      "t": [
+       0,
+       1,
+       1
+      ],
+      "tensor": [
+       60,
+       61,
+       61
+      ],
+      "rank": 87012
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 4223520
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 21.2,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 245,
+   "old_rank": 4366144,
+   "new_rank": 4360792,
+   "saving": 5352,
+   "root_object": "e4be4fd30edd06fcdacb6209a7a068cdf22404ce3e36f7260b0043142bdbeeac",
+   "recipe": {
+    "root_operation": "uneven_gen",
+    "root_meta": "3:62,61,61,61:62,61,61,61:61,61,62,61",
+    "dag_nodes": 12,
+    "node_operations": {
+     "general_uneven": 1,
+     "qcsr": 2,
+     "lita_current": 1,
+     "permute": 2,
+     "lita_rect_family": 3,
+     "lita_odd_current": 2,
+     "uneven_strassen": 1
+    },
+    "family_leaves": [
+     {
+      "D": 15,
+      "t": [
+       0,
+       0,
+       1
+      ],
+      "tensor": [
+       30,
+       30,
+       31
+      ],
+      "rank": 12396
+     },
+     {
+      "D": 15,
+      "t": [
+       0,
+       1,
+       1
+      ],
+      "tensor": [
+       30,
+       31,
+       31
+      ],
+      "rank": 12907
+     },
+     {
+      "D": 31,
+      "t": [
+       -1,
+       0,
+       0
+      ],
+      "tensor": [
+       61,
+       62,
+       62
+      ],
+      "rank": 91262
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 4360792
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 24.5,
+    "family_objects": 3,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 249,
+   "old_rank": 4570584,
+   "new_rank": 4565520,
+   "saving": 5064,
+   "root_object": "fa078d0e12f15f72c36e93480f06637f9d37d5950babb6d49b110d38625da9ed",
+   "recipe": {
+    "root_operation": "uneven2",
+    "root_meta": "549:63,63,63:62,62,62",
+    "dag_nodes": 8,
+    "node_operations": {
+     "general_uneven": 1,
+     "qcsr": 1,
+     "lita_odd_current": 1,
+     "lita_rect_family": 2,
+     "permute": 3
+    },
+    "family_leaves": [
+     {
+      "D": 31,
+      "t": [
+       0,
+       0,
+       1
+      ],
+      "tensor": [
+       62,
+       62,
+       63
+      ],
+      "rank": 93404
+     },
+     {
+      "D": 31,
+      "t": [
+       0,
+       1,
+       1
+      ],
+      "tensor": [
+       62,
+       63,
+       63
+      ],
+      "rank": 95451
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 4565520
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 23.7,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 253,
+   "old_rank": 4755112,
+   "new_rank": 4732496,
+   "saving": 22616,
+   "root_object": "2805c769f9e53838a2eb1b1541b79c7c465a95b9ee48ed871a000a3f85a0269d",
+   "recipe": {
+    "root_operation": "uneven2",
+    "root_meta": "1305:43,43,43:42,42,42",
+    "dag_nodes": 10,
+    "node_operations": {
+     "general_uneven": 1,
+     "qcsr": 1,
+     "lita_odd_current": 1,
+     "lita_current": 1,
+     "permute": 4,
+     "lita_rect_family": 2
+    },
+    "family_leaves": [
+     {
+      "D": 21,
+      "t": [
+       0,
+       0,
+       1
+      ],
+      "tensor": [
+       42,
+       42,
+       43
+      ],
+      "rank": 31214
+     },
+     {
+      "D": 21,
+      "t": [
+       0,
+       1,
+       1
+      ],
+      "tensor": [
+       42,
+       43,
+       43
+      ],
+      "rank": 32181
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 4732496
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 6.7,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 257,
+   "old_rank": 4967232,
+   "new_rank": 4958412,
+   "saving": 8820,
+   "root_object": "7fa5dc0af7f500982056341e8ee17d839f696b333f8a8e6a6e032a0381d9ada9",
+   "recipe": {
+    "root_operation": "rect_sq",
+    "root_meta": "-",
+    "dag_nodes": 25,
+    "node_operations": {
+     "uneven_strassen": 5,
+     "qcsr": 3,
+     "permute": 9,
+     "lita_rect_family": 2,
+     "lita_current": 1,
+     "split": 1,
+     "general_uneven": 2,
+     "classical": 1,
+     "lita_odd_current": 1
+    },
+    "family_leaves": [
+     {
+      "D": 16,
+      "t": [
+       0,
+       0,
+       1
+      ],
+      "tensor": [
+       32,
+       32,
+       33
+      ],
+      "rank": 14769
+     },
+     {
+      "D": 16,
+      "t": [
+       0,
+       1,
+       1
+      ],
+      "tensor": [
+       32,
+       33,
+       33
+      ],
+      "rank": 15346
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 4958412
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 3.0,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 258,
+   "old_rank": 5061910,
+   "new_rank": 5044458,
+   "saving": 17452,
+   "root_object": "4f56a8517761f5e5923be5ed046d2bbdc6929c44a8ba291dbc6b90f39b474d04",
+   "recipe": {
+    "root_operation": "rect_sq",
+    "root_meta": "-",
+    "dag_nodes": 59,
+    "node_operations": {
+     "uneven_strassen": 3,
+     "qcsr": 4,
+     "permute": 23,
+     "product": 3,
+     "lita_rect_family": 2,
+     "lita_current": 2,
+     "split": 21,
+     "general_uneven": 1
+    },
+    "family_leaves": [
+     {
+      "D": 16,
+      "t": [
+       0,
+       0,
+       1
+      ],
+      "tensor": [
+       32,
+       32,
+       33
+      ],
+      "rank": 14769
+     },
+     {
+      "D": 16,
+      "t": [
+       0,
+       1,
+       1
+      ],
+      "tensor": [
+       32,
+       33,
+       33
+      ],
+      "rank": 15346
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 5044458
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 12.9,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 261,
+   "old_rank": 5225456,
+   "new_rank": 5210792,
+   "saving": 14664,
+   "root_object": "9b4d930db8792013276fda8ac4f2538159a9970b6ef43d2e25697f3d5dfdde97",
+   "recipe": {
+    "root_operation": "uneven_gen",
+    "root_meta": "3:66,65,65,65:66,65,65,65:65,65,66,65",
+    "dag_nodes": 15,
+    "node_operations": {
+     "general_uneven": 1,
+     "qcsr": 2,
+     "lita_current": 1,
+     "permute": 5,
+     "lita_rect_family": 3,
+     "uneven_strassen": 2,
+     "lita_odd_current": 1
+    },
+    "family_leaves": [
+     {
+      "D": 16,
+      "t": [
+       0,
+       0,
+       1
+      ],
+      "tensor": [
+       32,
+       32,
+       33
+      ],
+      "rank": 14769
+     },
+     {
+      "D": 16,
+      "t": [
+       0,
+       1,
+       1
+      ],
+      "tensor": [
+       32,
+       33,
+       33
+      ],
+      "rank": 15346
+     },
+     {
+      "D": 33,
+      "t": [
+       -1,
+       0,
+       0
+      ],
+      "tensor": [
+       65,
+       66,
+       66
+      ],
+      "rank": 109206
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 5210792
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 30.3,
+    "family_objects": 3,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 265,
+   "old_rank": 5456808,
+   "new_rank": 5388948,
+   "saving": 67860,
+   "root_object": "0338b707fc0967d37f7a1183ba9bbf4e856dbcac0d9daa9ed00ddf3b359e1ddb",
+   "recipe": {
+    "root_operation": "uneven2",
+    "root_meta": "1305:45,45,45:44,44,44",
+    "dag_nodes": 10,
+    "node_operations": {
+     "general_uneven": 1,
+     "qcsr": 1,
+     "lita_odd_current": 1,
+     "lita_current": 1,
+     "permute": 4,
+     "lita_rect_family": 2
+    },
+    "family_leaves": [
+     {
+      "D": 22,
+      "t": [
+       0,
+       0,
+       1
+      ],
+      "tensor": [
+       44,
+       44,
+       45
+      ],
+      "rank": 35531
+     },
+     {
+      "D": 22,
+      "t": [
+       0,
+       1,
+       1
+      ],
+      "tensor": [
+       44,
+       45,
+       45
+      ],
+      "rank": 36588
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 5388948
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 7.8,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 266,
+   "old_rank": 5561936,
+   "new_rank": 5503086,
+   "saving": 58850,
+   "root_object": "861eea1445fad6d947fb90c97a46bd868eba67d05310e0c2ab35c6677b8aee01",
+   "recipe": {
+    "root_operation": "uneven2",
+    "root_meta": "1367:45,45,45:44,44,44",
+    "dag_nodes": 10,
+    "node_operations": {
+     "general_uneven": 1,
+     "qcsr": 1,
+     "permute": 4,
+     "lita_rect_family": 2,
+     "lita_current": 1,
+     "lita_odd_current": 1
+    },
+    "family_leaves": [
+     {
+      "D": 22,
+      "t": [
+       0,
+       0,
+       1
+      ],
+      "tensor": [
+       44,
+       44,
+       45
+      ],
+      "rank": 35531
+     },
+     {
+      "D": 22,
+      "t": [
+       0,
+       1,
+       1
+      ],
+      "tensor": [
+       44,
+       45,
+       45
+      ],
+      "rank": 36588
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 5503086
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 7.8,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 267,
+   "old_rank": 5633862,
+   "new_rank": 5581104,
+   "saving": 52758,
+   "root_object": "34a08de9b35f2250cfebc702af8cbe769a7ca777b0ff73c74ade6ae19c470765",
+   "recipe": {
+    "root_operation": "nov",
+    "root_meta": "-",
+    "dag_nodes": 3,
+    "node_operations": {
+     "general_uneven": 1,
+     "qcsr": 1,
+     "lita_odd_current": 1
+    },
+    "family_leaves": [],
+    "source": "November-table recipe (not packaged in November)"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 5581104
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 1.2,
+    "family_objects": null,
+    "family_ranks_counted": null
+   }
+  },
+  {
+   "n": 269,
+   "old_rank": 5629424,
+   "new_rank": 5623848,
+   "saving": 5576,
+   "root_object": "d4feb9e23ce6f9bdd3da8fc4e1e710de036efccaeccc750909992edb3c971c8c",
+   "recipe": {
+    "root_operation": "uneven_gen",
+    "root_meta": "3:68,67,67,67:68,67,67,67:67,67,68,67",
+    "dag_nodes": 12,
+    "node_operations": {
+     "general_uneven": 1,
+     "qcsr": 2,
+     "uneven_strassen": 3,
+     "lita_current": 1,
+     "permute": 2,
+     "lita_rect_family": 2,
+     "lita_odd_current": 1
+    },
+    "family_leaves": [
+     {
+      "D": 17,
+      "t": [
+       -1,
+       -1,
+       0
+      ],
+      "tensor": [
+       33,
+       33,
+       34
+      ],
+      "rank": 16656
+     },
+     {
+      "D": 17,
+      "t": [
+       -1,
+       0,
+       0
+      ],
+      "tensor": [
+       33,
+       34,
+       34
+      ],
+      "rank": 16726
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 5623848
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 4.7,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 273,
+   "old_rank": 5861856,
+   "new_rank": 5853668,
+   "saving": 8188,
+   "root_object": "a51407e27c706b2c17e1cb8412ef089fa37f0404982819c965d77a8d736050b6",
+   "recipe": {
+    "root_operation": "rect_sq",
+    "root_meta": "-",
+    "dag_nodes": 22,
+    "node_operations": {
+     "uneven_strassen": 1,
+     "qcsr": 3,
+     "permute": 8,
+     "split": 2,
+     "general_uneven": 2,
+     "lita_current": 1,
+     "classical": 2,
+     "lita_rect_family": 2,
+     "lita_odd_current": 1
+    },
+    "family_leaves": [
+     {
+      "D": 17,
+      "t": [
+       0,
+       0,
+       1
+      ],
+      "tensor": [
+       34,
+       34,
+       35
+      ],
+      "rank": 17426
+     },
+     {
+      "D": 17,
+      "t": [
+       0,
+       1,
+       1
+      ],
+      "tensor": [
+       34,
+       35,
+       35
+      ],
+      "rank": 18073
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 5853668
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 4.5,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 274,
+   "old_rank": 5969495,
+   "new_rank": 5948892,
+   "saving": 20603,
+   "root_object": "329f0b9c68e3802cff957a65cdd71fc57f918502d32472715b7773e2e590c834",
+   "recipe": {
+    "root_operation": "uneven2",
+    "root_meta": "562:69,69,69:68,68,68",
+    "dag_nodes": 17,
+    "node_operations": {
+     "general_uneven": 1,
+     "qcsr": 2,
+     "uneven_strassen": 3,
+     "permute": 7,
+     "lita_rect_family": 2,
+     "lita_odd_current": 1,
+     "lita_current": 1
+    },
+    "family_leaves": [
+     {
+      "D": 17,
+      "t": [
+       0,
+       0,
+       1
+      ],
+      "tensor": [
+       34,
+       34,
+       35
+      ],
+      "rank": 17426
+     },
+     {
+      "D": 17,
+      "t": [
+       0,
+       1,
+       1
+      ],
+      "tensor": [
+       34,
+       35,
+       35
+      ],
+      "rank": 18073
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 5948892
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 3.4,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 277,
+   "old_rank": 6190605,
+   "new_rank": 6103360,
+   "saving": 87245,
+   "root_object": "4174379e58c9b134fdc9aa673fc56bc3153093f608c733da0afcc516721e6edb",
+   "recipe": {
+    "root_operation": "uneven2",
+    "root_meta": "1305:47,47,47:46,46,46",
+    "dag_nodes": 10,
+    "node_operations": {
+     "general_uneven": 1,
+     "qcsr": 1,
+     "lita_odd_current": 1,
+     "lita_current": 1,
+     "permute": 4,
+     "lita_rect_family": 2
+    },
+    "family_leaves": [
+     {
+      "D": 23,
+      "t": [
+       0,
+       0,
+       1
+      ],
+      "tensor": [
+       46,
+       46,
+       47
+      ],
+      "rank": 40228
+     },
+     {
+      "D": 23,
+      "t": [
+       0,
+       1,
+       1
+      ],
+      "tensor": [
+       46,
+       47,
+       47
+      ],
+      "rank": 41379
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 6103360
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 9.0,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 281,
+   "old_rank": 6450552,
+   "new_rank": 6439832,
+   "saving": 10720,
+   "root_object": "b10c5a24afd86c6ad072c937ce4f89139089091571d9006c37d076abe1f8de7a",
+   "recipe": {
+    "root_operation": "uneven_gen",
+    "root_meta": "3:71,70,70,70:71,70,70,70:70,70,71,70",
+    "dag_nodes": 15,
+    "node_operations": {
+     "general_uneven": 1,
+     "qcsr": 2,
+     "uneven_strassen": 1,
+     "permute": 5,
+     "lita_rect_family": 4,
+     "lita_current": 2
+    },
+    "family_leaves": [
+     {
+      "D": 18,
+      "t": [
+       -1,
+       -1,
+       0
+      ],
+      "tensor": [
+       35,
+       35,
+       36
+      ],
+      "rank": 19532
+     },
+     {
+      "D": 18,
+      "t": [
+       -1,
+       0,
+       0
+      ],
+      "tensor": [
+       35,
+       36,
+       36
+      ],
+      "rank": 19606
+     },
+     {
+      "D": 35,
+      "t": [
+       0,
+       0,
+       1
+      ],
+      "tensor": [
+       70,
+       70,
+       71
+      ],
+      "rank": 132056
+     },
+     {
+      "D": 35,
+      "t": [
+       0,
+       1,
+       1
+      ],
+      "tensor": [
+       70,
+       71,
+       71
+      ],
+      "rank": 134647
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 6439832
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 39.6,
+    "family_objects": 4,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 282,
+   "old_rank": 6579849,
+   "new_rank": 6503544,
+   "saving": 76305,
+   "root_object": "70f0b8308d09d10fea9b7dd77e7b7a4db222ee5268fd4ff92d2d70e42f99c87a",
+   "recipe": {
+    "root_operation": "uneven2",
+    "root_meta": "553:72,71,71:70,70,70",
+    "dag_nodes": 39,
+    "node_operations": {
+     "general_uneven": 1,
+     "qcsr": 8,
+     "permute": 10,
+     "uneven_strassen": 2,
+     "lita_rect_family": 5,
+     "lita_current": 1,
+     "pad": 1,
+     "split": 11
+    },
+    "family_leaves": [
+     {
+      "D": 17,
+      "t": [
+       0,
+       0,
+       1
+      ],
+      "tensor": [
+       34,
+       34,
+       35
+      ],
+      "rank": 17426
+     },
+     {
+      "D": 18,
+      "t": [
+       -1,
+       -1,
+       0
+      ],
+      "tensor": [
+       35,
+       35,
+       36
+      ],
+      "rank": 19532
+     },
+     {
+      "D": 18,
+      "t": [
+       -1,
+       0,
+       0
+      ],
+      "tensor": [
+       35,
+       36,
+       36
+      ],
+      "rank": 19606
+     },
+     {
+      "D": 35,
+      "t": [
+       0,
+       0,
+       1
+      ],
+      "tensor": [
+       70,
+       70,
+       71
+      ],
+      "rank": 132056
+     },
+     {
+      "D": 35,
+      "t": [
+       0,
+       1,
+       1
+      ],
+      "tensor": [
+       70,
+       71,
+       71
+      ],
+      "rank": 134647
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 6503544
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 50.7,
+    "family_objects": 5,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 285,
+   "old_rank": 6604664,
+   "new_rank": 6597248,
+   "saving": 7416,
+   "root_object": "8cec0371a73afdc7a7fb9bf7535819e98199667a1155009b7c2af10b36fdf673",
+   "recipe": {
+    "root_operation": "uneven_gen",
+    "root_meta": "3:72,71,71,71:72,71,71,71:71,71,72,71",
+    "dag_nodes": 15,
+    "node_operations": {
+     "general_uneven": 1,
+     "qcsr": 2,
+     "uneven_strassen": 4,
+     "lita_current": 1,
+     "permute": 5,
+     "lita_rect_family": 2
+    },
+    "family_leaves": [
+     {
+      "D": 18,
+      "t": [
+       -1,
+       -1,
+       0
+      ],
+      "tensor": [
+       35,
+       35,
+       36
+      ],
+      "rank": 19532
+     },
+     {
+      "D": 18,
+      "t": [
+       -1,
+       0,
+       0
+      ],
+      "tensor": [
+       35,
+       36,
+       36
+      ],
+      "rank": 19606
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 6597248
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 8.4,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 289,
+   "old_rank": 6857472,
+   "new_rank": 6848976,
+   "saving": 8496,
+   "root_object": "6ffaf1bea77aa7c985c0449cb5f5fd9ac93545734d0f41e852ccd2749b4b6cca",
+   "recipe": {
+    "root_operation": "rect_sq",
+    "root_meta": "-",
+    "dag_nodes": 22,
+    "node_operations": {
+     "uneven_strassen": 1,
+     "qcsr": 3,
+     "permute": 8,
+     "split": 2,
+     "general_uneven": 2,
+     "lita_current": 1,
+     "classical": 2,
+     "lita_rect_family": 2,
+     "lita_odd_current": 1
+    },
+    "family_leaves": [
+     {
+      "D": 18,
+      "t": [
+       0,
+       0,
+       1
+      ],
+      "tensor": [
+       36,
+       36,
+       37
+      ],
+      "rank": 20383
+     },
+     {
+      "D": 18,
+      "t": [
+       0,
+       1,
+       1
+      ],
+      "tensor": [
+       36,
+       37,
+       37
+      ],
+      "rank": 21104
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 6848976
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 7.4,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 290,
+   "old_rank": 6989715,
+   "new_rank": 6953128,
+   "saving": 36587,
+   "root_object": "b7ba0a351ad85270eccdb08d6f8dbd4c7e1b87b09cd135f1d444bba00121d263",
+   "recipe": {
+    "root_operation": "uneven2",
+    "root_meta": "562:73,73,73:72,72,72",
+    "dag_nodes": 17,
+    "node_operations": {
+     "general_uneven": 1,
+     "qcsr": 2,
+     "uneven_strassen": 3,
+     "permute": 7,
+     "lita_rect_family": 2,
+     "lita_odd_current": 1,
+     "lita_current": 1
+    },
+    "family_leaves": [
+     {
+      "D": 18,
+      "t": [
+       0,
+       0,
+       1
+      ],
+      "tensor": [
+       36,
+       36,
+       37
+      ],
+      "rank": 20383
+     },
+     {
+      "D": 18,
+      "t": [
+       0,
+       1,
+       1
+      ],
+      "tensor": [
+       36,
+       37,
+       37
+      ],
+      "rank": 21104
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 6953128
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 7.8,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 291,
+   "old_rank": 7121634,
+   "new_rank": 7022592,
+   "saving": 99042,
+   "root_object": "185ca8b32ba96b0800a468d3790abea1a04f94ea8eaed689f659a1fef2f2cb67",
+   "recipe": {
+    "root_operation": "pad",
+    "root_meta": "-",
+    "dag_nodes": 12,
+    "node_operations": {
+     "pad": 1,
+     "product": 1,
+     "uneven_strassen": 1,
+     "qcsr": 2,
+     "permute": 4,
+     "lita_rect_family": 2,
+     "lita_odd_current": 1
+    },
+    "family_leaves": [
+     {
+      "D": 18,
+      "t": [
+       0,
+       0,
+       1
+      ],
+      "tensor": [
+       36,
+       36,
+       37
+      ],
+      "rank": 20383
+     },
+     {
+      "D": 18,
+      "t": [
+       0,
+       1,
+       1
+      ],
+      "tensor": [
+       36,
+       37,
+       37
+      ],
+      "rank": 21104
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 7022592
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 4.3,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 292,
+   "old_rank": 7176079,
+   "new_rank": 7022592,
+   "saving": 153487,
+   "root_object": "09a147bbebee395826c25e7edb41c903dbfa716141ad96f1cf3beac16f07a374",
+   "recipe": {
+    "root_operation": "tensor",
+    "root_meta": "-",
+    "dag_nodes": 11,
+    "node_operations": {
+     "product": 1,
+     "uneven_strassen": 1,
+     "qcsr": 2,
+     "permute": 4,
+     "lita_rect_family": 2,
+     "lita_odd_current": 1
+    },
+    "family_leaves": [
+     {
+      "D": 18,
+      "t": [
+       0,
+       0,
+       1
+      ],
+      "tensor": [
+       36,
+       36,
+       37
+      ],
+      "rank": 20383
+     },
+     {
+      "D": 18,
+      "t": [
+       0,
+       1,
+       1
+      ],
+      "tensor": [
+       36,
+       37,
+       37
+      ],
+      "rank": 21104
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 7022592
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 4.6,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 293,
+   "old_rank": 7267792,
+   "new_rank": 7200664,
+   "saving": 67128,
+   "root_object": "6fe83c446ea8ce7a70ff95bb612052324926f909b86645d8aa97f222d35193d8",
+   "recipe": {
+    "root_operation": "uneven_gen",
+    "root_meta": "3:74,73,73,73:74,73,73,73:73,73,74,73",
+    "dag_nodes": 15,
+    "node_operations": {
+     "general_uneven": 1,
+     "qcsr": 2,
+     "lita_current": 1,
+     "permute": 5,
+     "uneven_strassen": 3,
+     "lita_odd_current": 1,
+     "lita_rect_family": 2
+    },
+    "family_leaves": [
+     {
+      "D": 18,
+      "t": [
+       0,
+       0,
+       1
+      ],
+      "tensor": [
+       36,
+       36,
+       37
+      ],
+      "rank": 20383
+     },
+     {
+      "D": 18,
+      "t": [
+       0,
+       1,
+       1
+      ],
+      "tensor": [
+       36,
+       37,
+       37
+      ],
+      "rank": 21104
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 7200664
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 20.7,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 297,
+   "old_rank": 7552291,
+   "new_rank": 7528840,
+   "saving": 23451,
+   "root_object": "adce48173335a2ec8452cea3560807940feb766172a5920457690bd08fbbaaaf",
+   "recipe": {
+    "root_operation": "uneven_gen",
+    "root_meta": "3:75,74,74,74:75,74,74,74:74,74,75,74",
+    "dag_nodes": 15,
+    "node_operations": {
+     "general_uneven": 1,
+     "qcsr": 2,
+     "uneven_strassen": 1,
+     "permute": 5,
+     "lita_rect_family": 4,
+     "lita_current": 2
+    },
+    "family_leaves": [
+     {
+      "D": 19,
+      "t": [
+       -1,
+       -1,
+       0
+      ],
+      "tensor": [
+       37,
+       37,
+       38
+      ],
+      "rank": 22720
+     },
+     {
+      "D": 19,
+      "t": [
+       -1,
+       0,
+       0
+      ],
+      "tensor": [
+       37,
+       38,
+       38
+      ],
+      "rank": 22798
+     },
+     {
+      "D": 37,
+      "t": [
+       0,
+       0,
+       1
+      ],
+      "tensor": [
+       74,
+       74,
+       75
+      ],
+      "rank": 154846
+     },
+     {
+      "D": 37,
+      "t": [
+       0,
+       1,
+       1
+      ],
+      "tensor": [
+       74,
+       75,
+       75
+      ],
+      "rank": 157733
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 7528840
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 73.2,
+    "family_objects": 4,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 298,
+   "old_rank": 7558835,
+   "new_rank": 7553975,
+   "saving": 4860,
+   "root_object": "1260ad14c07cf8ea30f95c9b9e8069bc5e81761c6be842c946c1fa50a475b9f8",
+   "recipe": {
+    "root_operation": "uneven2",
+    "root_meta": "1491:50,50,50:49,49,49",
+    "dag_nodes": 7,
+    "node_operations": {
+     "general_uneven": 1,
+     "qcsr": 1,
+     "lita_current": 1,
+     "permute": 2,
+     "lita_rect_family": 1,
+     "lita_odd_current": 1
+    },
+    "family_leaves": [
+     {
+      "D": 25,
+      "t": [
+       -1,
+       0,
+       0
+      ],
+      "tensor": [
+       49,
+       50,
+       50
+      ],
+      "rank": 49398
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 7553975
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 13.2,
+    "family_objects": 1,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 305,
+   "old_rank": 7959456,
+   "new_rank": 7950772,
+   "saving": 8684,
+   "root_object": "9526358f9e8d97a5f107e6d66804e33ddaf80f833f1a164f89e83ccb67a2b371",
+   "recipe": {
+    "root_operation": "rect_sq",
+    "root_meta": "-",
+    "dag_nodes": 22,
+    "node_operations": {
+     "uneven_strassen": 1,
+     "qcsr": 3,
+     "permute": 8,
+     "split": 2,
+     "general_uneven": 2,
+     "lita_current": 1,
+     "classical": 2,
+     "lita_rect_family": 2,
+     "lita_odd_current": 1
+    },
+    "family_leaves": [
+     {
+      "D": 19,
+      "t": [
+       0,
+       0,
+       1
+      ],
+      "tensor": [
+       38,
+       38,
+       39
+      ],
+      "rank": 23656
+     },
+     {
+      "D": 19,
+      "t": [
+       0,
+       1,
+       1
+      ],
+      "tensor": [
+       38,
+       39,
+       39
+      ],
+      "rank": 24455
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 7950772
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 8.3,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 306,
+   "old_rank": 8107558,
+   "new_rank": 8064116,
+   "saving": 43442,
+   "root_object": "7a81977a57874fe56af26403ec4f8ead106bbfe0cbde18dbc9486cf494b0cc00",
+   "recipe": {
+    "root_operation": "uneven2",
+    "root_meta": "562:77,77,77:76,76,76",
+    "dag_nodes": 17,
+    "node_operations": {
+     "general_uneven": 1,
+     "qcsr": 2,
+     "uneven_strassen": 3,
+     "permute": 7,
+     "lita_rect_family": 2,
+     "lita_odd_current": 1,
+     "lita_current": 1
+    },
+    "family_leaves": [
+     {
+      "D": 19,
+      "t": [
+       0,
+       0,
+       1
+      ],
+      "tensor": [
+       38,
+       38,
+       39
+      ],
+      "rank": 23656
+     },
+     {
+      "D": 19,
+      "t": [
+       0,
+       1,
+       1
+      ],
+      "tensor": [
+       38,
+       39,
+       39
+      ],
+      "rank": 24455
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 8064116
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 5.2,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 313,
+   "old_rank": 8666008,
+   "new_rank": 8618836,
+   "saving": 47172,
+   "root_object": "c2e95ce8f43a45246b477cf43919856762d59486981a1acd33c307ecde40bad3",
+   "recipe": {
+    "root_operation": "uneven2",
+    "root_meta": "1305:53,53,53:52,52,52",
+    "dag_nodes": 10,
+    "node_operations": {
+     "general_uneven": 1,
+     "qcsr": 1,
+     "lita_odd_current": 1,
+     "lita_current": 1,
+     "permute": 4,
+     "lita_rect_family": 2
+    },
+    "family_leaves": [
+     {
+      "D": 26,
+      "t": [
+       0,
+       0,
+       1
+      ],
+      "tensor": [
+       52,
+       52,
+       53
+      ],
+      "rank": 56759
+     },
+     {
+      "D": 26,
+      "t": [
+       0,
+       1,
+       1
+      ],
+      "tensor": [
+       52,
+       53,
+       53
+      ],
+      "rank": 58216
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 8618836
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 14.0,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 314,
+   "old_rank": 8792400,
+   "new_rank": 8776202,
+   "saving": 16198,
+   "root_object": "d531e7cdc9b1746e9997375a16c25fc1f0e5f07cad670ba1a88741f2a00fc246",
+   "recipe": {
+    "root_operation": "uneven2",
+    "root_meta": "1367:53,53,53:52,52,52",
+    "dag_nodes": 10,
+    "node_operations": {
+     "general_uneven": 1,
+     "qcsr": 1,
+     "permute": 4,
+     "lita_rect_family": 2,
+     "lita_current": 1,
+     "lita_odd_current": 1
+    },
+    "family_leaves": [
+     {
+      "D": 26,
+      "t": [
+       0,
+       0,
+       1
+      ],
+      "tensor": [
+       52,
+       52,
+       53
+      ],
+      "rank": 56759
+     },
+     {
+      "D": 26,
+      "t": [
+       0,
+       1,
+       1
+      ],
+      "tensor": [
+       52,
+       53,
+       53
+      ],
+      "rank": 58216
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 8776202
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 13.9,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 315,
+   "old_rank": 8848521,
+   "new_rank": 8834208,
+   "saving": 14313,
+   "root_object": "2f7f9a19ef2800539c1db7b10a7aa822f753811e04f69ae4eaa38fb4ed61e37c",
+   "recipe": {
+    "root_operation": "pad",
+    "root_meta": "-",
+    "dag_nodes": 12,
+    "node_operations": {
+     "pad": 1,
+     "product": 1,
+     "uneven_strassen": 1,
+     "qcsr": 2,
+     "permute": 4,
+     "lita_rect_family": 2,
+     "lita_current": 1
+    },
+    "family_leaves": [
+     {
+      "D": 20,
+      "t": [
+       -1,
+       -1,
+       0
+      ],
+      "tensor": [
+       39,
+       39,
+       40
+      ],
+      "rank": 26236
+     },
+     {
+      "D": 20,
+      "t": [
+       -1,
+       0,
+       0
+      ],
+      "tensor": [
+       39,
+       40,
+       40
+      ],
+      "rank": 26318
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 8834208
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 8.2,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 316,
+   "old_rank": 8848992,
+   "new_rank": 8834208,
+   "saving": 14784,
+   "root_object": "027e738ebff8e823edb71cf84f2121ca46688c1c3643008025e170f13ece4b01",
+   "recipe": {
+    "root_operation": "tensor",
+    "root_meta": "-",
+    "dag_nodes": 11,
+    "node_operations": {
+     "product": 1,
+     "uneven_strassen": 1,
+     "qcsr": 2,
+     "permute": 4,
+     "lita_rect_family": 2,
+     "lita_current": 1
+    },
+    "family_leaves": [
+     {
+      "D": 20,
+      "t": [
+       -1,
+       -1,
+       0
+      ],
+      "tensor": [
+       39,
+       39,
+       40
+      ],
+      "rank": 26236
+     },
+     {
+      "D": 20,
+      "t": [
+       -1,
+       0,
+       0
+      ],
+      "tensor": [
+       39,
+       40,
+       40
+      ],
+      "rank": 26318
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 8834208
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 8.1,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 321,
+   "old_rank": 9173184,
+   "new_rank": 9164448,
+   "saving": 8736,
+   "root_object": "47e7c379ad8e6f63e9209dc1d16006735c6e5636697a105b03d86a60a9da5199",
+   "recipe": {
+    "root_operation": "rect_sq",
+    "root_meta": "-",
+    "dag_nodes": 22,
+    "node_operations": {
+     "uneven_strassen": 1,
+     "qcsr": 3,
+     "permute": 8,
+     "split": 2,
+     "general_uneven": 2,
+     "lita_current": 1,
+     "classical": 2,
+     "lita_rect_family": 2,
+     "lita_odd_current": 1
+    },
+    "family_leaves": [
+     {
+      "D": 20,
+      "t": [
+       0,
+       0,
+       1
+      ],
+      "tensor": [
+       40,
+       40,
+       41
+      ],
+      "rank": 27261
+     },
+     {
+      "D": 20,
+      "t": [
+       0,
+       1,
+       1
+      ],
+      "tensor": [
+       40,
+       41,
+       41
+      ],
+      "rank": 28142
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 9164448
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 7.5,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 331,
+   "old_rank": 10147102,
+   "new_rank": 10132080,
+   "saving": 15022,
+   "root_object": "91755cf31abac44324d77914ca04dfa9b228fdd612a02c92d77de3c0fe00f7b1",
+   "recipe": {
+    "root_operation": "pad",
+    "root_meta": "-",
+    "dag_nodes": 12,
+    "node_operations": {
+     "pad": 1,
+     "product": 1,
+     "uneven_strassen": 1,
+     "qcsr": 2,
+     "permute": 4,
+     "lita_rect_family": 2,
+     "lita_current": 1
+    },
+    "family_leaves": [
+     {
+      "D": 21,
+      "t": [
+       -1,
+       -1,
+       0
+      ],
+      "tensor": [
+       41,
+       41,
+       42
+      ],
+      "rank": 30096
+     },
+     {
+      "D": 21,
+      "t": [
+       -1,
+       0,
+       0
+      ],
+      "tensor": [
+       41,
+       42,
+       42
+      ],
+      "rank": 30182
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 10132080
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 9.8,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 332,
+   "old_rank": 10147596,
+   "new_rank": 10132080,
+   "saving": 15516,
+   "root_object": "fd988697be2206b8e12b6920908be5f620f6a5fba4e29af4894e11c32ffad6fc",
+   "recipe": {
+    "root_operation": "tensor",
+    "root_meta": "-",
+    "dag_nodes": 11,
+    "node_operations": {
+     "product": 1,
+     "uneven_strassen": 1,
+     "qcsr": 2,
+     "permute": 4,
+     "lita_rect_family": 2,
+     "lita_current": 1
+    },
+    "family_leaves": [
+     {
+      "D": 21,
+      "t": [
+       -1,
+       -1,
+       0
+      ],
+      "tensor": [
+       41,
+       41,
+       42
+      ],
+      "rank": 30096
+     },
+     {
+      "D": 21,
+      "t": [
+       -1,
+       0,
+       0
+      ],
+      "tensor": [
+       41,
+       42,
+       42
+      ],
+      "rank": 30182
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 10132080
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 9.6,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 337,
+   "old_rank": 10504032,
+   "new_rank": 10495396,
+   "saving": 8636,
+   "root_object": "d46e5cfae7196e7e7b853ad2a1a4a45ecbc68c868c8016c31e73efbd4ed9ce67",
+   "recipe": {
+    "root_operation": "rect_sq",
+    "root_meta": "-",
+    "dag_nodes": 22,
+    "node_operations": {
+     "uneven_strassen": 1,
+     "qcsr": 3,
+     "permute": 8,
+     "split": 2,
+     "general_uneven": 2,
+     "lita_current": 1,
+     "classical": 2,
+     "lita_rect_family": 2,
+     "lita_odd_current": 1
+    },
+    "family_leaves": [
+     {
+      "D": 21,
+      "t": [
+       0,
+       0,
+       1
+      ],
+      "tensor": [
+       42,
+       42,
+       43
+      ],
+      "rank": 31214
+     },
+     {
+      "D": 21,
+      "t": [
+       0,
+       1,
+       1
+      ],
+      "tensor": [
+       42,
+       43,
+       43
+      ],
+      "rank": 32181
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 10495396
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 8.6,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 338,
+   "old_rank": 10664091,
+   "new_rank": 10627852,
+   "saving": 36239,
+   "root_object": "9e94bc557c28a64f875d636478781729225a43247f1114f7fb25339e06c5f593",
+   "recipe": {
+    "root_operation": "uneven2",
+    "root_meta": "562:85,85,85:84,84,84",
+    "dag_nodes": 17,
+    "node_operations": {
+     "general_uneven": 1,
+     "qcsr": 2,
+     "uneven_strassen": 3,
+     "permute": 7,
+     "lita_rect_family": 2,
+     "lita_odd_current": 1,
+     "lita_current": 1
+    },
+    "family_leaves": [
+     {
+      "D": 21,
+      "t": [
+       0,
+       0,
+       1
+      ],
+      "tensor": [
+       42,
+       42,
+       43
+      ],
+      "rank": 31214
+     },
+     {
+      "D": 21,
+      "t": [
+       0,
+       1,
+       1
+      ],
+      "tensor": [
+       42,
+       43,
+       43
+      ],
+      "rank": 32181
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 10627852
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 6.6,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 339,
+   "old_rank": 10859514,
+   "new_rank": 10720992,
+   "saving": 138522,
+   "root_object": "5f4d39ef3f659596c39f94ac42c3ff7e111a1816809902c39ef4370facdd5dcc",
+   "recipe": {
+    "root_operation": "pad",
+    "root_meta": "-",
+    "dag_nodes": 12,
+    "node_operations": {
+     "pad": 1,
+     "product": 1,
+     "uneven_strassen": 1,
+     "qcsr": 2,
+     "permute": 4,
+     "lita_rect_family": 2,
+     "lita_odd_current": 1
+    },
+    "family_leaves": [
+     {
+      "D": 21,
+      "t": [
+       0,
+       0,
+       1
+      ],
+      "tensor": [
+       42,
+       42,
+       43
+      ],
+      "rank": 31214
+     },
+     {
+      "D": 21,
+      "t": [
+       0,
+       1,
+       1
+      ],
+      "tensor": [
+       42,
+       43,
+       43
+      ],
+      "rank": 32181
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 10720992
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 6.8,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 345,
+   "old_rank": 11442976,
+   "new_rank": 11429856,
+   "saving": 13120,
+   "root_object": "edbe2985fd79b7c476dc0bcedc25f1e6c38a4f154e2df01123dd1c5a82cf31bc",
+   "recipe": {
+    "root_operation": "uneven_gen",
+    "root_meta": "3:87,86,86,86:87,86,86,86:86,86,87,86",
+    "dag_nodes": 16,
+    "node_operations": {
+     "general_uneven": 1,
+     "qcsr": 2,
+     "uneven_strassen": 4,
+     "permute": 5,
+     "lita_rect_family": 2,
+     "lita_current": 1,
+     "lita_odd_current": 1
+    },
+    "family_leaves": [
+     {
+      "D": 22,
+      "t": [
+       -1,
+       -1,
+       0
+      ],
+      "tensor": [
+       43,
+       43,
+       44
+      ],
+      "rank": 34316
+     },
+     {
+      "D": 22,
+      "t": [
+       -1,
+       0,
+       0
+      ],
+      "tensor": [
+       43,
+       44,
+       44
+      ],
+      "rank": 34406
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 11429856
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 9.0,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 346,
+   "old_rank": 11493186,
+   "new_rank": 11476303,
+   "saving": 16883,
+   "root_object": "d7e911d917e040d49fd1890a55d63750c0437746f82788260f545e82acf17657",
+   "recipe": {
+    "root_operation": "uneven_gen",
+    "root_meta": "36:2lev:k=10,p=22,q=21",
+    "dag_nodes": 10,
+    "node_operations": {
+     "general_uneven": 1,
+     "qcsr": 1,
+     "lita_current": 1,
+     "permute": 4,
+     "lita_rect_family": 2,
+     "lita_odd_current": 1
+    },
+    "family_leaves": [
+     {
+      "D": 11,
+      "t": [
+       -1,
+       -1,
+       0
+      ],
+      "tensor": [
+       21,
+       21,
+       22
+      ],
+      "rank": 5056
+     },
+     {
+      "D": 11,
+      "t": [
+       -1,
+       0,
+       0
+      ],
+      "tensor": [
+       21,
+       22,
+       22
+      ],
+      "rank": 5102
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 11476303
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 3.4,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 347,
+   "old_rank": 11494748,
+   "new_rank": 11485099,
+   "saving": 9649,
+   "root_object": "9aa356027006462e2420d0849e3f0495911392a0fc30d13fd3d9a51a059a73d4",
+   "recipe": {
+    "root_operation": "uneven_gen",
+    "root_meta": "36:2lev:k=11,p=22,q=21",
+    "dag_nodes": 8,
+    "node_operations": {
+     "general_uneven": 1,
+     "qcsr": 1,
+     "lita_current": 1,
+     "permute": 3,
+     "lita_rect_family": 2
+    },
+    "family_leaves": [
+     {
+      "D": 11,
+      "t": [
+       -1,
+       -1,
+       0
+      ],
+      "tensor": [
+       21,
+       21,
+       22
+      ],
+      "rank": 5056
+     },
+     {
+      "D": 11,
+      "t": [
+       -1,
+       0,
+       0
+      ],
+      "tensor": [
+       21,
+       22,
+       22
+      ],
+      "rank": 5102
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 11485099
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 2.4,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 348,
+   "old_rank": 11494748,
+   "new_rank": 11489866,
+   "saving": 4882,
+   "root_object": "a1c158ee1dd1d7ad89e09a693440cb977c98e05db80f42b40edea46f3e31dfff",
+   "recipe": {
+    "root_operation": "uneven_gen",
+    "root_meta": "36:2lev:k=12,p=22,q=21",
+    "dag_nodes": 8,
+    "node_operations": {
+     "general_uneven": 1,
+     "qcsr": 1,
+     "lita_current": 1,
+     "permute": 3,
+     "lita_rect_family": 2
+    },
+    "family_leaves": [
+     {
+      "D": 11,
+      "t": [
+       -1,
+       -1,
+       0
+      ],
+      "tensor": [
+       21,
+       21,
+       22
+      ],
+      "rank": 5056
+     },
+     {
+      "D": 11,
+      "t": [
+       -1,
+       0,
+       0
+      ],
+      "tensor": [
+       21,
+       22,
+       22
+      ],
+      "rank": 5102
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 11489866
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 2.3,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 369,
+   "old_rank": 13538592,
+   "new_rank": 13530676,
+   "saving": 7916,
+   "root_object": "ab4870af4eeb4c8e7ea726e8adc52b566a011a043b620710ae764e6cf7b68e73",
+   "recipe": {
+    "root_operation": "rect_sq",
+    "root_meta": "-",
+    "dag_nodes": 22,
+    "node_operations": {
+     "uneven_strassen": 1,
+     "qcsr": 3,
+     "permute": 8,
+     "split": 2,
+     "general_uneven": 2,
+     "lita_current": 1,
+     "classical": 2,
+     "lita_rect_family": 2,
+     "lita_odd_current": 1
+    },
+    "family_leaves": [
+     {
+      "D": 23,
+      "t": [
+       0,
+       0,
+       1
+      ],
+      "tensor": [
+       46,
+       46,
+       47
+      ],
+      "rank": 40228
+     },
+     {
+      "D": 23,
+      "t": [
+       0,
+       1,
+       1
+      ],
+      "tensor": [
+       46,
+       47,
+       47
+      ],
+      "rank": 41379
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 13530676
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 11.5,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 370,
+   "old_rank": 13756983,
+   "new_rank": 13683108,
+   "saving": 73875,
+   "root_object": "a8e89c9246bbeb50dccf33546ddb685528f69e6433f0bc49b5b9637e992aba9f",
+   "recipe": {
+    "root_operation": "uneven2",
+    "root_meta": "562:93,93,93:92,92,92",
+    "dag_nodes": 17,
+    "node_operations": {
+     "general_uneven": 1,
+     "qcsr": 2,
+     "uneven_strassen": 3,
+     "permute": 7,
+     "lita_rect_family": 2,
+     "lita_odd_current": 1,
+     "lita_current": 1
+    },
+    "family_leaves": [
+     {
+      "D": 23,
+      "t": [
+       0,
+       0,
+       1
+      ],
+      "tensor": [
+       46,
+       46,
+       47
+      ],
+      "rank": 40228
+     },
+     {
+      "D": 23,
+      "t": [
+       0,
+       1,
+       1
+      ],
+      "tensor": [
+       46,
+       47,
+       47
+      ],
+      "rank": 41379
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 13683108
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 8.7,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 371,
+   "old_rank": 13962126,
+   "new_rank": 13793952,
+   "saving": 168174,
+   "root_object": "8ee99d501ddc699040162ce454b03ad9926cf5b8754d0187ae979f64a8dcdf98",
+   "recipe": {
+    "root_operation": "pad",
+    "root_meta": "-",
+    "dag_nodes": 12,
+    "node_operations": {
+     "pad": 1,
+     "product": 1,
+     "uneven_strassen": 1,
+     "qcsr": 2,
+     "permute": 4,
+     "lita_rect_family": 2,
+     "lita_odd_current": 1
+    },
+    "family_leaves": [
+     {
+      "D": 23,
+      "t": [
+       0,
+       0,
+       1
+      ],
+      "tensor": [
+       46,
+       46,
+       47
+      ],
+      "rank": 40228
+     },
+     {
+      "D": 23,
+      "t": [
+       0,
+       1,
+       1
+      ],
+      "tensor": [
+       46,
+       47,
+       47
+      ],
+      "rank": 41379
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 13793952
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 9.0,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 379,
+   "old_rank": 14506569,
+   "new_rank": 14496198,
+   "saving": 10371,
+   "root_object": "af3c721c9ef89dd236a3d91606254e44412b354cfacd0f8335987efa416989a6",
+   "recipe": {
+    "root_operation": "uneven_gen",
+    "root_meta": "36:2lev:k=11,p=24,q=23",
+    "dag_nodes": 8,
+    "node_operations": {
+     "general_uneven": 1,
+     "qcsr": 1,
+     "lita_current": 1,
+     "permute": 3,
+     "lita_rect_family": 2
+    },
+    "family_leaves": [
+     {
+      "D": 12,
+      "t": [
+       -1,
+       -1,
+       0
+      ],
+      "tensor": [
+       23,
+       23,
+       24
+      ],
+      "rank": 6396
+     },
+     {
+      "D": 12,
+      "t": [
+       -1,
+       0,
+       0
+      ],
+      "tensor": [
+       23,
+       24,
+       24
+      ],
+      "rank": 6446
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 14496198
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 2.7,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 380,
+   "old_rank": 14506569,
+   "new_rank": 14501340,
+   "saving": 5229,
+   "root_object": "0ae7d6b4aa46fb0fdb5b0e9ab2c6a3b247e95a8417c688e94e7bbccefac60430",
+   "recipe": {
+    "root_operation": "uneven_gen",
+    "root_meta": "36:2lev:k=12,p=24,q=23",
+    "dag_nodes": 8,
+    "node_operations": {
+     "general_uneven": 1,
+     "qcsr": 1,
+     "lita_current": 1,
+     "permute": 3,
+     "lita_rect_family": 2
+    },
+    "family_leaves": [
+     {
+      "D": 12,
+      "t": [
+       -1,
+       -1,
+       0
+      ],
+      "tensor": [
+       23,
+       23,
+       24
+      ],
+      "rank": 6396
+     },
+     {
+      "D": 12,
+      "t": [
+       -1,
+       0,
+       0
+      ],
+      "tensor": [
+       23,
+       24,
+       24
+      ],
+      "rank": 6446
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 14501340
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 2.7,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 388,
+   "old_rank": 15563025,
+   "new_rank": 15528768,
+   "saving": 34257,
+   "root_object": "3b04a9dc580fd1eedc7377a2f6fdf496db1ffc069f3cb1903c426b2f74ef9855",
+   "recipe": {
+    "root_operation": "tensor",
+    "root_meta": "-",
+    "dag_nodes": 11,
+    "node_operations": {
+     "product": 1,
+     "uneven_strassen": 1,
+     "qcsr": 2,
+     "permute": 4,
+     "lita_rect_family": 2,
+     "lita_odd_current": 1
+    },
+    "family_leaves": [
+     {
+      "D": 24,
+      "t": [
+       0,
+       0,
+       1
+      ],
+      "tensor": [
+       48,
+       48,
+       49
+      ],
+      "rank": 45321
+     },
+     {
+      "D": 24,
+      "t": [
+       0,
+       1,
+       1
+      ],
+      "tensor": [
+       48,
+       49,
+       49
+      ],
+      "rank": 46570
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 15528768
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 10.2,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 405,
+   "old_rank": 17442322,
+   "new_rank": 17440640,
+   "saving": 1682,
+   "root_object": "ace626371f44afd6027b9de29d904385045ae54fc8eb15e192b1004ffc8a8fe1",
+   "recipe": {
+    "root_operation": "uneven2",
+    "root_meta": "14:204,102,102:201,99,99",
+    "dag_nodes": 19,
+    "node_operations": {
+     "general_uneven": 1,
+     "qcsr": 2,
+     "permute": 6,
+     "pad": 6,
+     "product": 2,
+     "lita_rect_family": 1,
+     "lita_current": 1
+    },
+    "family_leaves": [
+     {
+      "D": 17,
+      "t": [
+       -1,
+       0,
+       0
+      ],
+      "tensor": [
+       33,
+       34,
+       34
+      ],
+      "rank": 16726
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 17440640
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 2.9,
+    "family_objects": 1,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 410,
+   "old_rank": 17999316,
+   "new_rank": 17979795,
+   "saving": 19521,
+   "root_object": "69b2558f50b90946163f5522eac2970b62b278839495ac59cec8fa73b077b834",
+   "recipe": {
+    "root_operation": "uneven_gen",
+    "root_meta": "36:2lev:k=10,p=26,q=25",
+    "dag_nodes": 10,
+    "node_operations": {
+     "general_uneven": 1,
+     "qcsr": 1,
+     "lita_current": 1,
+     "permute": 4,
+     "lita_rect_family": 2,
+     "lita_odd_current": 1
+    },
+    "family_leaves": [
+     {
+      "D": 13,
+      "t": [
+       -1,
+       -1,
+       0
+      ],
+      "tensor": [
+       25,
+       25,
+       26
+      ],
+      "rank": 7952
+     },
+     {
+      "D": 13,
+      "t": [
+       -1,
+       0,
+       0
+      ],
+      "tensor": [
+       25,
+       26,
+       26
+      ],
+      "rank": 8006
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 17979795
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 3.1,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 411,
+   "old_rank": 18001361,
+   "new_rank": 17990273,
+   "saving": 11088,
+   "root_object": "95d7734a2cc9e67bb1916abcba1d6ddeec6e484ffb3709a484e104c083e970a7",
+   "recipe": {
+    "root_operation": "uneven_gen",
+    "root_meta": "36:2lev:k=11,p=26,q=25",
+    "dag_nodes": 8,
+    "node_operations": {
+     "general_uneven": 1,
+     "qcsr": 1,
+     "lita_current": 1,
+     "permute": 3,
+     "lita_rect_family": 2
+    },
+    "family_leaves": [
+     {
+      "D": 13,
+      "t": [
+       -1,
+       -1,
+       0
+      ],
+      "tensor": [
+       25,
+       25,
+       26
+      ],
+      "rank": 7952
+     },
+     {
+      "D": 13,
+      "t": [
+       -1,
+       0,
+       0
+      ],
+      "tensor": [
+       25,
+       26,
+       26
+      ],
+      "rank": 8006
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 17990273
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 3.2,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 412,
+   "old_rank": 18001361,
+   "new_rank": 17995790,
+   "saving": 5571,
+   "root_object": "03266d7a743a3fcca1ddbbe99d9a903d99ca62bb9092f0f86c9dcc10c8c1779a",
+   "recipe": {
+    "root_operation": "uneven_gen",
+    "root_meta": "36:2lev:k=12,p=26,q=25",
+    "dag_nodes": 8,
+    "node_operations": {
+     "general_uneven": 1,
+     "qcsr": 1,
+     "lita_current": 1,
+     "permute": 3,
+     "lita_rect_family": 2
+    },
+    "family_leaves": [
+     {
+      "D": 13,
+      "t": [
+       -1,
+       -1,
+       0
+      ],
+      "tensor": [
+       25,
+       25,
+       26
+      ],
+      "rank": 7952
+     },
+     {
+      "D": 13,
+      "t": [
+       -1,
+       0,
+       0
+      ],
+      "tensor": [
+       25,
+       26,
+       26
+      ],
+      "rank": 8006
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 17995790
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 3.2,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 685,
+   "old_rank": 70079906,
+   "new_rank": 70074681,
+   "saving": 5225,
+   "root_object": "739c6ba116a9aa7ab9344e889759ddff06454814c480e68ab63c5fd515958e2c",
+   "recipe": {
+    "root_operation": "pad",
+    "root_meta": "-",
+    "dag_nodes": 97,
+    "node_operations": {
+     "general_uneven": 2,
+     "qcsr": 14,
+     "lita_current": 1,
+     "pad": 4,
+     "product": 2,
+     "lita_rect_family": 2,
+     "permute": 24,
+     "split": 41,
+     "classical": 4,
+     "serendipitous": 3
+    },
+    "family_leaves": [
+     {
+      "D": 21,
+      "t": [
+       0,
+       0,
+       1
+      ],
+      "tensor": [
+       42,
+       42,
+       43
+      ],
+      "rank": 31214
+     },
+     {
+      "D": 22,
+      "t": [
+       -1,
+       0,
+       0
+      ],
+      "tensor": [
+       43,
+       44,
+       44
+      ],
+      "rank": 34406
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 70074681
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 14.1,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  },
+  {
+   "n": 686,
+   "old_rank": 70079906,
+   "new_rank": 70074681,
+   "saving": 5225,
+   "root_object": "0e77e408ffc4586319fdc32042b104421268d0f3fde730586b0ac4b0affda7cb",
+   "recipe": {
+    "root_operation": "fq686",
+    "root_meta": "175,168",
+    "dag_nodes": 97,
+    "node_operations": {
+     "general_uneven": 2,
+     "qcsr": 14,
+     "lita_current": 1,
+     "pad": 4,
+     "product": 2,
+     "lita_rect_family": 2,
+     "permute": 24,
+     "split": 41,
+     "classical": 4,
+     "serendipitous": 3
+    },
+    "family_leaves": [
+     {
+      "D": 21,
+      "t": [
+       0,
+       0,
+       1
+      ],
+      "tensor": [
+       42,
+       42,
+       43
+      ],
+      "rank": 31214
+     },
+     {
+      "D": 22,
+      "t": [
+       -1,
+       0,
+       0
+      ],
+      "tensor": [
+       43,
+       44,
+       44
+      ],
+      "rank": 34406
+     }
+    ],
+    "source": "family improvement"
+   },
+   "end_to_end": {
+    "passed": true,
+    "multiplications": 70074681
+   },
+   "cli_verify": {
+    "passed": true,
+    "seconds": 13.9,
+    "family_objects": 2,
+    "family_ranks_counted": true
+   }
+  }
+ ],
+ "family_exact_certification": {
+  "command": "certify_family.py 5 6",
+  "result_file": "small_work/certify_family.json",
+  "cases": 54,
+  "outcome": "all 27 types at D=5 and D=6: full tensor identity over Q (CRT, rigorous bound) and count == closed form"
+ },
+ "new_primitive_files": {
+  "command": "check_primitives.py (3 outer bases 4x4x4:48, 4x4x4:49, 6x6x6:153)",
+  "outcome": "full exact tensor check over Q passed"
+ },
+ "commands": [
+  "reclose wave1_1024.txt merged 12 512 --warm nov512 --u2max 128 --extra seeds_merged.txt  (converged pass 3, 893 s, core 39)",
+  "novfetch run1024.recipes nov_wanted.txt  (51 November log lines for 21 table nodes outside the November pruned DAG)",
+  "build_recipes.py merged <110 sizes>; build_fq686.py merged  (all exported, no failures)",
+  "package_small.py <108 sizes>",
+  "e2e_verify.py <batches of 6, failures from memory rerun one by one>  (C++ evaluation mod 2^31-1, product count == rank): all 110 entries PASS",
+  "python -m cwschemes verify <n> for all 110 entries: all PASS (297 rerun after bounding audit memory)",
+  "pytest -q: tests/test_dec12_small.py 41 passed (25 s); whole suite: all other tests pass except 3 in existing tests are hard-coded catalogue counts or replaced ranks (test_release.py::test_catalogue_and_exact_threshold 309 != 305, test_release.py::test_new_rectangular_catalogue_entries rank of 106, test_nov16_improvements.py::test_general_uneven_and_below1024_entries rank of 81)"
+ ],
+ "not_integrated": {
+  "329": {
+   "claimed": 10005360,
+   "catalogue": 10010139,
+   "reason": "needs dependency-reduced -1 leaves; with merged ranks no gain"
+  },
+  "409": {
+   "claimed": 17952123,
+   "catalogue": 17954936,
+   "reason": "same"
+  }
+ },
+ "dependency_reduction_used": false
+}

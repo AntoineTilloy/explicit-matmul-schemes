@@ -151,3 +151,10 @@ gives approximately `5.85 × 10⁶⁴` (`13,446.8×` smaller than the preceding
 minimality check `(n - 1)^53 <= R^20`. Complete decimal integers and SHA-256
 proof hashes are in `catalogue.json` and
 [checks/nov16_above1024.json](../checks/nov16_above1024.json).
+
+This section describes the November 2026 entry. In December 2026 a certified
+balanced-shape node count replaced the interpolation factor 6,700 by 3,155
+(`R = 3 * 3155 * 7^198`, exponent `2.643964` at the same natural side), which
+moved the cropped crossing of this packet to about `4.40 × 10⁶⁴`; a new `(23, 7)`
+graded construction gives the catalogue's strict sub-2.65 crossing at about
+`9.68 × 10⁶¹`. See [dec12_graded.md](dec12_graded.md).

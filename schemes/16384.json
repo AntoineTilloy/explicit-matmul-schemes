@@ -1,12 +1,12 @@
 {
   "format": "cwschemes-catalogue-entry-v1",
   "n": "16384",
-  "rank": "317773192464",
+  "rank": "291745663488",
   "field": "Q",
-  "root_object": "28d8192bedf082046a8793024a71af643f6592eb1fbd6c17e4dea37cbf4464ce",
-  "effective_exponent": 2.7292290333547746,
+  "root_object": "9f5e3576284c71792ce70190f1cfb606f274bced8267f94255d76d070bdc1afe",
+  "effective_exponent": 2.7204228754008466,
   "provenance": {
-    "construction": "Z4-quotient product composition: Strassen <2;7> tensored with the coordinate-8 refined, odd-character, Strassen-gauged size-8,192 Z4 scheme (q=16)"
+    "construction": "<4;48> outer with six eight-product Z4 units (32-row support, q=16, odd input character)"
   },
-  "verification": "Exact rational relations, square-only zero-factor replay on the child Z4 square, and exact product coefficient access verified by cwschemes verify."
+  "verification": "Support audit (group, free rows, outer tensor of every block triple, kernels, Moebius coefficients, Burnside = partition-class count), exact twisted tensor at q=2, standard-coordinate random products and exact sampled tensor entries at the entry q; Z4 units: support/relation audit, exact packet entries, orbit lemma. See docs/dec12_mid.md."
 }

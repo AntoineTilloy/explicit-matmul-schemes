@@ -1,12 +1,12 @@
 {
   "format": "cwschemes-catalogue-entry-v1",
   "n": "4000",
-  "rank": "7373878600",
+  "rank": "7235499194",
   "field": "Q",
-  "root_object": "d69dcb3ffd672ec58754c724e45b5f776a4e397785a24a4ade9cc2f421ef43be",
-  "effective_exponent": 2.7394590892627075,
+  "root_object": "549726aa8c6a779743460ea6be4e90dbdb55b9dbd7a179628adf5964431b538b",
+  "effective_exponent": 2.7371749840971344,
   "provenance": {
-    "construction": "CW finite exact restriction and coordinate-refined rational composition (power 9, 24 rows, coordinates [6, 7, 8] at q=10)"
+    "construction": "Second-order packet closure: Strassen <2;7> tensored with the size-2,000 scheme (second-order S_3 x S_3 packet (power 9) at q=10, one multiplication per group orbit)"
   },
-  "verification": "Exact witnesses included; see docs/verification.md for check levels."
+  "verification": "Support audit (group, free rows, outer tensor of every block triple, kernels, Moebius coefficients, Burnside = partition-class count), exact twisted tensor at q=2, standard-coordinate random products and exact sampled tensor entries at the entry q; Z4 units: support/relation audit, exact packet entries, orbit lemma. See docs/dec12_mid.md."
 }
